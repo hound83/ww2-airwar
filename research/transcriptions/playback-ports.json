@@ -1,0 +1,107 @@
+{
+  "Kirkwall": {
+    "lat": 58.983,
+    "lng": -2.967,
+    "source": "NGA World Port Index 32440",
+    "url": "https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/World_Port_Index/FeatureServer/0/45",
+    "note": "The marker identifies the port area."
+  },
+  "Freetown": {
+    "lat": 8.5,
+    "lng": -13.233,
+    "source": "NGA World Port Index 45862",
+    "url": "https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/World_Port_Index/FeatureServer/0/392",
+    "note": "The marker identifies the port area."
+  },
+  "Halifax": {
+    "lat": 44.65,
+    "lng": -63.583,
+    "source": "NGA World Port Index 6340",
+    "url": "https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/World_Port_Index/FeatureServer/0/596",
+    "note": "The marker identifies the port area."
+  },
+  "Archangel": {
+    "lat": 64.533,
+    "lng": 40.533,
+    "source": "NGA World Port Index 62800",
+    "url": "https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/World_Port_Index/FeatureServer/0/993",
+    "note": "The marker identifies the port area."
+  },
+  "Murmansk": {
+    "lat": 68.983,
+    "lng": 33.05,
+    "source": "NGA World Port Index 62950",
+    "url": "https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/World_Port_Index/FeatureServer/0/1271",
+    "note": "The marker identifies the port area."
+  },
+  "Liverpool": {
+    "lat": 53.417,
+    "lng": -3,
+    "source": "NGA World Port Index 34690",
+    "url": "https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/World_Port_Index/FeatureServer/0/2038",
+    "note": "The marker identifies the port area."
+  },
+  "Reykjavik": {
+    "lat": 64.15,
+    "lng": -21.933,
+    "source": "NGA World Port Index 100",
+    "url": "https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/World_Port_Index/FeatureServer/0/2379",
+    "note": "The marker identifies the port area."
+  },
+  "Seidisfiord": {
+    "lat": 65.267,
+    "lng": -14,
+    "source": "NGA World Port Index 400",
+    "url": "https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/World_Port_Index/FeatureServer/0/2630",
+    "note": "The marker identifies the port area."
+  },
+  "New York": {
+    "lat": 40.7,
+    "lng": -74.017,
+    "source": "NGA World Port Index 7640",
+    "url": "https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/World_Port_Index/FeatureServer/0/2873",
+    "note": "The marker identifies the port area."
+  },
+  "Liverpool, etc.": {
+    "lat": 53.417,
+    "lng": -3,
+    "source": "NGA World Port Index 34690",
+    "url": "https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/World_Port_Index/FeatureServer/0/2038",
+    "note": "The marker identifies Liverpool, one of the arrival ports named collectively."
+  },
+  "Scapa": {
+    "lat": 58.899,
+    "lng": -3.045,
+    "source": "GeoNames · 2638425",
+    "url": "https://www.geonames.org/2638425/",
+    "note": "The marker identifies the waterway, rather than a reported berth."
+  },
+  "Loch Ewe": {
+    "lat": 57.809,
+    "lng": -5.63,
+    "source": "GeoNames · 2649826",
+    "url": "https://www.geonames.org/2649826/",
+    "note": "The marker identifies the waterway, rather than a reported berth."
+  },
+  "Clyde": {
+    "lat": 55.667,
+    "lng": -5.0,
+    "source": "GeoNames · 2652732",
+    "url": "https://www.geonames.org/2652732/",
+    "note": "The marker identifies the waterway, rather than a reported berth."
+  },
+  "Hvalfjord": {
+    "lat": 64.35,
+    "lng": -21.65,
+    "source": "Arctic Convoys · Atlas location register",
+    "url": "./campaign-expansion.html#arctic-convoys",
+    "note": "The marker identifies the waterway."
+  },
+  "Kola Inlet": {
+    "lat": 69.12,
+    "lng": 33.41,
+    "source": "Arctic Convoys · Atlas location register",
+    "url": "./campaign-expansion.html#arctic-convoys",
+    "note": "The marker identifies the waterway."
+  }
+}

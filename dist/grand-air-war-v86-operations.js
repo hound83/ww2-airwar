@@ -108,13 +108,14 @@ function sync(){
  document.querySelector?.('.mainstage')?.classList.toggle('operation-layout',visible&&!!operation);
  $('normandy-operations').hidden=!visible;
  if(!visible){operation=null;focusPlace=null;}
+ A.syncMapLinks?.(A.selected(), operation?.id);
  $('operation-dossier').hidden=!visible||!operation;
  $('campaign-dossier').hidden=visible&&!!operation;
  $('operation-evidence').hidden=!visible||!operation;
  document.querySelectorAll('[data-operation]').forEach(b=>{const selected=b.dataset.operation===operation?.id;b.setAttribute('aria-pressed',String(selected));b.classList.toggle('selected',selected);});
 }
 function clear(){operation=null;focusPlace=null;sync();A.refreshMap();if(window.location?.hash?.startsWith('#operation='))window.history?.replaceState(null,'',window.location.pathname+window.location.search);}
-function choose(id,index=0){
+function choose(id,index=0,{fit=true,share=true}={}){
  const dataset=datasets.find(dataset=>dataset.operations.some(op=>op.id===id));
  const next=dataset?.operations.find(op=>op.id===id);if(!next)return false;
  const value=Number(index);if(!Number.isInteger(value)||value<0||value>=next.snapshots.length)return false;
@@ -128,14 +129,14 @@ function choose(id,index=0){
  }finally{navigating=false;}
  render();A.refreshMap();
  const map=A.map(),L=window.L;
- if(map&&L){
+ if(fit&&map&&L){
   // One settled view per snapshot. The chapter fit used to start a competing
   // flight, leaving coastlines and labels on different animation frames.
   map.stop?.();map.invalidateSize?.({pan:false});
   const s=operation.snapshots[step],points=s.points.map(k=>D.places[k].slice(1));
   if(points.length)map.fitBounds(L.latLngBounds(points).pad(.35),{maxZoom:operation.id==='dday'?10:12,animate:false});
  }
- if(window.history?.replaceState&&window.location)window.history.replaceState(null,'','#operation='+operation.id+'&step='+step);
+ if(share&&window.history?.replaceState&&window.location)window.history.replaceState(null,'','#operation='+operation.id+'&step='+step);
  return true;
 }
 function formationScope(op) {
@@ -236,7 +237,7 @@ function draw(state){
   while(occupied.some(q=>Math.abs(q.x-xy.x)<140&&Math.abs(q.y-(xy.y+offset))<30))offset+=32;
   occupied.push({x:xy.x,y:xy.y+offset});
   const left=xy.x>(map.getSize?.().x||900)-150;
-  const label=L.divIcon({className:'gaw-icon',html:'<span class="operation-place'+(left?' label-left':'')+(key===focusPlace?' focused':'')+'"><i></i>'+(offset?'<em class="operation-label-leader" style="height:'+offset+'px"></em>':'')+'<b style="transform:translateY('+offset+'px)">'+esc(p[0])+'</b></span>',iconSize:[16,16],iconAnchor:[8,8]});
+  const label=L.divIcon({className:'gaw-icon',html:'<span data-place="'+esc(key)+'" class="operation-place'+(left?' label-left':'')+(key===focusPlace?' focused':'')+'"><i></i>'+(offset?'<em class="operation-label-leader" style="height:'+offset+'px"></em>':'')+'<b style="transform:translateY('+offset+'px)">'+esc(p[0])+'</b></span>',iconSize:[16,16],iconAnchor:[8,8]});
   const marker=L.marker(p.slice(1),{icon:label,keyboard:true,title:p[0]+' · inspect '+operation.name,zIndexOffset:1100});marker.on('click',()=>placeDetail(key));marker.bindTooltip?.(p[0]+' · '+s.date);layer.addLayer(marker);
  }
  for(const f of D.airfields.filter(f=>operation.fields.includes(f.id)&&f.firstUse<=s.date)){

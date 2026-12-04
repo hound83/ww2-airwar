@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172622">
+  <meta name="description" content="Compare dated historical aerial photographs with maps of the same ground. Each registered image includes its archive, date and geographic scope.">
+  <title>Aerial photographs · European Air War Atlas</title>
+  <link rel="stylesheet" href="./dist/aerial-comparison.css">
+  <script defer src="./dist/historical-map-links.js"></script><script defer src="./dist/aerial-comparison-data.js"></script>
+  <script defer src="./dist/aerial-comparison.js"></script>
+</head>
+<body>
+<main>
+  <nav class="crumbs" aria-label="Atlas navigation"><a id="atlas-back" href="./grand-air-war-v80.html">Campaign Explorer</a><a id="coverage-link" href="./map-coverage.html">Map coverage</a></nav>
+  <header><h1>Aerial photographs</h1><p>Slide between an archive photograph and a map of the same ground.</p></header>
+  <section id="gap" class="notice" hidden><h2 id="gap-title"></h2><p id="gap-text"></p><p id="related-photos" hidden><a id="related-link"></a></p><a id="other-photos" href="./aerial-comparison.html">Browse the available photographs</a></section>
+  <section id="comparison" aria-label="Photograph comparison" hidden>
+    <div class="picker"><label for="plate">Photograph</label><select id="plate"></select><a id="all-photos" href="./aerial-comparison.html" hidden>All photographs</a></div>
+    <article>
+      <h2 id="plate-title"></h2>
+      <p class="context" id="context"></p>
+      <div id="frame" class="frame">
+        <img id="map-img" width="1080" height="720" alt="">
+        <div id="photograph-mask" class="mask"><img id="photo-img" width="1080" height="720" alt=""></div>
+        <span class="layer-name left" id="photo-label"></span><span class="layer-name right" id="map-label"></span>
+        <span id="landmark-pin" class="landmark-pin" hidden aria-hidden="true"></span>
+        <div class="divider" aria-hidden="true"><span>‹ ›</span></div>
+      </div>
+      <div class="compare-control"><label for="curtain">Photograph visible</label><input id="curtain" type="range" min="0" max="100" step="1" value="50"><output id="curtain-value" for="curtain">50%</output></div>
+      <p id="landmarks"></p>
+      <div id="landmark-choices" class="landmark-choices" role="group" aria-label="Highlight a landmark" hidden></div>
+      <details id="source-details"><summary>Sources and alignment</summary>
+        <dl><dt>Photograph</dt><dd id="photo-source"></dd><dt>Map</dt><dd id="map-source"></dd><dt>Alignment</dt><dd id="alignment"></dd><dt>Reuse</dt><dd id="rights"></dd></dl>
+        <ul id="additional-sources" hidden></ul>
+        <a href="./research/sources/aerial-comparison.md">Image register and registration checks</a>
+      </details>
+    </article>
+    <p id="image-error" role="status" hidden>The comparison image could not be loaded. The archive and map links are available under Sources and alignment.</p>
+  </section>
+  <noscript>Enable JavaScript to compare photographs, or read the <a href="./research/sources/aerial-comparison.md">image register</a>.</noscript>
+</main>
+</body></html>

@@ -1,0 +1,649 @@
+{
+  "fields": [
+    {
+      "id": "stalingrad-pitomnik",
+      "name": "Pitomnik",
+      "lat": 48.717,
+      "lon": 44.2,
+      "geoSource": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=675",
+      "geoLocator": "Pitomnik entry; approximate wartime location"
+    },
+    {
+      "id": "stalingrad-gumrak",
+      "name": "Gumrak",
+      "lat": 48.767,
+      "lon": 44.333,
+      "geoSource": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=674",
+      "geoLocator": "Gumrak entry; approximate wartime location"
+    },
+    {
+      "id": "tatsinskaya",
+      "name": "Tatsinskaya airfield complex",
+      "lat": 48.183,
+      "lon": 41.267,
+      "geoSource": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=718",
+      "geoLocator": "Tatsinskaya airfield complex entry; approximate wartime location"
+    },
+    {
+      "id": "anapa-i",
+      "name": "Anapa I",
+      "lat": 44.874,
+      "lon": 37.323,
+      "geoSource": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=30",
+      "geoLocator": "Anapa I entry; approximate wartime location"
+    },
+    {
+      "id": "cape-khersones",
+      "name": "Cape Khersones airfield",
+      "lat": 44.567,
+      "lon": 33.383,
+      "geoSource": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=133",
+      "geoLocator": "Cape Khersones airfield entry; approximate wartime location"
+    },
+    {
+      "id": "orel-ii",
+      "name": "Orel II (West)",
+      "lat": 52.937,
+      "lon": 36.006,
+      "geoSource": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=490",
+      "geoLocator": "Orel II (West) entry; approximate wartime location"
+    },
+    {
+      "id": "helsinki-malmi",
+      "name": "Helsinki–Malmi",
+      "lat": 60.249,
+      "lon": 25.049,
+      "geoSource": "https://ww2.dk/Airfields%20-%20Finland.pdf#page=4",
+      "geoLocator": "Helsinki–Malmi entry; approximate wartime location"
+    },
+    {
+      "id": "hyvinkaa",
+      "name": "Hyvinkää",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "immola",
+      "name": "Immola",
+      "lat": 61.25,
+      "lon": 28.9,
+      "geoSource": "https://ww2.dk/Airfields%20-%20Finland.pdf#page=5",
+      "geoLocator": "Immola entry; approximate wartime location"
+    },
+    {
+      "id": "budaors",
+      "name": "Budapest–Budaörs",
+      "lat": 47.451,
+      "lon": 18.983,
+      "geoSource": "https://ww2.dk/Airfields%20-%20Hungary.pdf#page=7",
+      "geoLocator": "Budapest–Budaörs entry; approximate wartime location"
+    },
+    {
+      "id": "ferihegy",
+      "name": "Budapest–Ferihegy",
+      "lat": 47.431,
+      "lon": 19.24,
+      "geoSource": "https://ww2.dk/Airfields%20-%20Hungary.pdf#page=8",
+      "geoLocator": "Budapest–Ferihegy entry; approximate wartime location"
+    },
+    {
+      "id": "matyasfold",
+      "name": "Budapest–Mátyásföld",
+      "lat": 47.503,
+      "lon": 19.206,
+      "geoSource": "https://ww2.dk/Airfields%20-%20Hungary.pdf#page=9",
+      "geoLocator": "Budapest–Mátyásföld entry; approximate wartime location"
+    },
+    {
+      "id": "vaenga",
+      "name": "Vaenga",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "leningrad-komendantsky",
+      "name": "Komendantsky",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "leningrad-smolnaya",
+      "name": "Smolnaya",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "novaya-ladoga",
+      "name": "Novaya Ladoga",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "cherepovets",
+      "name": "Cherepovets airfield area",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "khvoinaya",
+      "name": "Khvoinaya airlift base",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "st-eval",
+      "name": "St Eval",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "predannack",
+      "name": "Predannack",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "la-senia",
+      "name": "La Sénia",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "maison-blanche",
+      "name": "Maison Blanche",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "bone",
+      "name": "Bône",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "youks-les-bains",
+      "name": "Youks-les-Bains",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    }
+  ],
+  "observations": [
+    {
+      "field": "stalingrad-pitomnik",
+      "campaign": "stalingrad",
+      "from": "1942-08-31",
+      "to": "1942-08-31",
+      "kind": "capture",
+      "text": "German ground forces took the field.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=675",
+      "locator": "Pitomnik entry",
+      "precision": "day"
+    },
+    {
+      "field": "stalingrad-pitomnik",
+      "campaign": "stalingrad",
+      "from": "1942-09-03",
+      "to": "1942-09-03",
+      "kind": "use",
+      "text": "German aircraft were using Pitomnik by this date.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=675",
+      "locator": "Pitomnik entry",
+      "precision": "day"
+    },
+    {
+      "field": "stalingrad-pitomnik",
+      "campaign": "stalingrad",
+      "from": "1942-09-18",
+      "to": "1942-09-18",
+      "kind": "use",
+      "text": "The field continued operating during shelling.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=675",
+      "locator": "Pitomnik entry",
+      "precision": "day"
+    },
+    {
+      "field": "stalingrad-pitomnik",
+      "campaign": "stalingrad",
+      "from": "1943-01-15",
+      "to": "1943-01-16",
+      "kind": "withdrawal",
+      "text": "The remaining flyable aircraft left during the withdrawal.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=675",
+      "locator": "Pitomnik entry",
+      "precision": "window"
+    },
+    {
+      "field": "stalingrad-pitomnik",
+      "campaign": "stalingrad",
+      "from": "1943-01-16",
+      "to": "1943-01-16",
+      "kind": "capture",
+      "text": "De Zeng dates Soviet occupation to the morning of 16 January. Ziemke’s US Army history places the loss of Pitomnik on 12 January.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=677",
+      "locator": "Pitomnik, entry for 16 January",
+      "precision": "day"
+    },
+    {
+      "field": "stalingrad-gumrak",
+      "campaign": "stalingrad",
+      "from": "1942-12-01",
+      "to": "1942-12-31",
+      "kind": "use",
+      "text": "The monthly account identifies Gumrak as an alternate field for the airlift.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=674",
+      "locator": "Gumrak entry",
+      "precision": "window"
+    },
+    {
+      "field": "stalingrad-gumrak",
+      "campaign": "stalingrad",
+      "from": "1943-01-16",
+      "to": "1943-01-16",
+      "kind": "condition",
+      "text": "A report described a badly cratered runway before restoration work.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=674",
+      "locator": "Gumrak entry",
+      "precision": "day"
+    },
+    {
+      "field": "stalingrad-gumrak",
+      "campaign": "stalingrad",
+      "from": "1943-01-17",
+      "to": "1943-01-17",
+      "kind": "inspection",
+      "text": "Inspectors cleared a strip for night landings.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=674",
+      "locator": "Gumrak entry",
+      "precision": "day"
+    },
+    {
+      "field": "stalingrad-gumrak",
+      "campaign": "stalingrad",
+      "from": "1943-01-20",
+      "to": "1943-01-20",
+      "kind": "loss",
+      "text": "The loss account records a transport destroyed at the field.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=674",
+      "locator": "Gumrak entry",
+      "precision": "day"
+    },
+    {
+      "field": "stalingrad-gumrak",
+      "campaign": "stalingrad",
+      "from": "1943-01-22",
+      "to": "1943-01-22",
+      "kind": "closure",
+      "text": "The chronology dates the end of operations to this day.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=674",
+      "locator": "Gumrak entry",
+      "precision": "day"
+    },
+    {
+      "field": "stalingrad-gumrak",
+      "campaign": "stalingrad",
+      "from": "1943-01-23",
+      "to": "1943-01-23",
+      "kind": "capture",
+      "text": "The chronology places Soviet occupation on the day after operations ceased.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=674",
+      "locator": "Gumrak entry",
+      "precision": "day"
+    },
+    {
+      "field": "tatsinskaya",
+      "campaign": "stalingrad",
+      "from": "1942-11-23",
+      "to": "1942-11-23",
+      "kind": "use",
+      "text": "Tatsinskaya became a transport base for supply flights to the encirclement.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=718",
+      "locator": "Tatsinskaya airfield complex entry",
+      "precision": "day"
+    },
+    {
+      "field": "tatsinskaya",
+      "campaign": "stalingrad",
+      "from": "1942-12-24",
+      "to": "1942-12-24",
+      "kind": "capture",
+      "text": "Soviet forces overran the airfield complex. The record covers the complex as a whole.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=718",
+      "locator": "Tatsinskaya airfield complex entry",
+      "precision": "day"
+    },
+    {
+      "field": "anapa-i",
+      "campaign": "crimea-kuban",
+      "from": "1941-11-01",
+      "to": "1941-11-30",
+      "kind": "stationing",
+      "text": "The November roster places Soviet naval aviation units at this field.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=30",
+      "locator": "Anapa I entry",
+      "precision": "window"
+    },
+    {
+      "field": "anapa-i",
+      "campaign": "crimea-kuban",
+      "from": "1943-03-25",
+      "to": "1943-03-25",
+      "kind": "damage",
+      "text": "The chronology records two damaged aircraft of II./JG 52.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=30",
+      "locator": "Anapa I entry",
+      "precision": "day"
+    },
+    {
+      "field": "anapa-i",
+      "campaign": "crimea-kuban",
+      "from": "1943-09-01",
+      "to": "1943-09-30",
+      "kind": "arrival",
+      "text": "The Soviet naval 9th Fighter Aviation Regiment moved here from Gelendzhik during September.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=30",
+      "locator": "Anapa I entry",
+      "precision": "window"
+    },
+    {
+      "field": "cape-khersones",
+      "campaign": "crimea-kuban",
+      "from": "1942-06-30",
+      "to": "1942-06-30",
+      "kind": "withdrawal",
+      "text": "The remaining Soviet aircraft departed from this field at the end of the siege.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=133",
+      "locator": "Cape Khersones airfield entry",
+      "precision": "day"
+    },
+    {
+      "field": "cape-khersones",
+      "campaign": "crimea-kuban",
+      "from": "1944-04-16",
+      "to": "1944-04-16",
+      "kind": "loss",
+      "text": "The field chronology records German aircraft losses here in April 1944.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=133",
+      "locator": "Cape Khersones airfield entry",
+      "precision": "day"
+    },
+    {
+      "field": "cape-khersones",
+      "campaign": "crimea-kuban",
+      "from": "1944-05-09",
+      "to": "1944-05-09",
+      "kind": "loss",
+      "text": "The German losses recorded for this day include aircraft from JG 52 at the field.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=133",
+      "locator": "Cape Khersones airfield entry",
+      "precision": "day"
+    },
+    {
+      "field": "orel-ii",
+      "campaign": "kursk",
+      "from": "1943-08-07",
+      "to": "1943-08-07",
+      "kind": "condition",
+      "text": "Photographs taken on this date showed earlier demolition of the airfield. The observation dates the photographs.",
+      "source": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=490",
+      "locator": "Orel II (West) entry",
+      "precision": "day"
+    },
+    {
+      "field": "helsinki-malmi",
+      "campaign": "finland",
+      "from": "1944-02-01",
+      "to": "1944-02-29",
+      "kind": "arrival",
+      "text": "The city history places the arrival of a German night-fighter unit at Malmi in mid-February.",
+      "source": "https://historia.hel.fi/en/kaannekohdat/20th-century/the-great-raids-against-helsinki-1944",
+      "locator": "The great raids against Helsinki 1944, account of the February raids",
+      "precision": "window"
+    },
+    {
+      "field": "helsinki-malmi",
+      "campaign": "finland",
+      "from": "1944-09-21",
+      "to": "1944-09-21",
+      "kind": "withdrawal",
+      "text": "An airport worker recalled Finnish Fighter Squadron 30 relocating to Hyvinkää.",
+      "source": "https://www.pelastamalmi.org/en/news/control_commission.html",
+      "locator": "Pentti Salminen, airfield staff recollection",
+      "precision": "day"
+    },
+    {
+      "field": "helsinki-malmi",
+      "campaign": "finland",
+      "from": "1944-09-22",
+      "to": "1944-09-22",
+      "kind": "arrival",
+      "text": "The Allied Control Commission arrived in Finland through Malmi.",
+      "source": "https://www.pelastamalmi.org/en/news/control_commission.html",
+      "locator": "60 years ago, the Allied Control Commission arrived, opening paragraph",
+      "precision": "day"
+    },
+    {
+      "field": "hyvinkaa",
+      "campaign": "finland",
+      "from": "1944-09-21",
+      "to": "1944-09-21",
+      "kind": "arrival",
+      "text": "The receiving field for Finnish Fighter Squadron 30 is named in an airport employee’s account.",
+      "source": "https://www.pelastamalmi.org/en/news/control_commission.html",
+      "locator": "Pentti Salminen, airfield staff recollection",
+      "precision": "day"
+    },
+    {
+      "field": "immola",
+      "campaign": "finland",
+      "from": "1944-06-16",
+      "to": "1944-07-23",
+      "kind": "stationing",
+      "text": "Imatra’s memorial inventory dates the presence of Detachment Kuhlmey at Immola to this interval.",
+      "source": "https://www.imatra.fi/sites/default/files/atoms/files/muistomerkkiselvitys_2011%20Copy.pdf#page=40",
+      "locator": "Imatran muistomerkit, Lento-osasto Kuhlmey",
+      "precision": "interval"
+    },
+    {
+      "field": "budaors",
+      "campaign": "hungary",
+      "from": "1944-12-24",
+      "to": "1944-12-24",
+      "kind": "capture",
+      "text": "The Hungarian history dates the transfer of this airfield to Soviet control to this day.",
+      "source": "https://mek.oszk.hu/02100/02185/html/72.html",
+      "locator": "Budapest ostroma, paragraph on the air supply of the encircled troops",
+      "precision": "day"
+    },
+    {
+      "field": "ferihegy",
+      "campaign": "hungary",
+      "from": "1944-12-27",
+      "to": "1944-12-27",
+      "kind": "capture",
+      "text": "The Hungarian history dates the transfer of this airfield to Soviet control to this day.",
+      "source": "https://mek.oszk.hu/02100/02185/html/72.html",
+      "locator": "Budapest ostroma, paragraph on the air supply of the encircled troops",
+      "precision": "day"
+    },
+    {
+      "field": "matyasfold",
+      "campaign": "hungary",
+      "from": "1944-12-30",
+      "to": "1944-12-30",
+      "kind": "capture",
+      "text": "The Hungarian history dates the transfer of this airfield to Soviet control to this day.",
+      "source": "https://mek.oszk.hu/02100/02185/html/72.html",
+      "locator": "Budapest ostroma, paragraph on the air supply of the encircled troops",
+      "precision": "day"
+    },
+    {
+      "field": "vaenga",
+      "campaign": "arctic-convoys",
+      "from": "1941-09-07",
+      "to": "1941-09-07",
+      "kind": "arrival",
+      "text": "Hurricanes from HMS Argus flew to Vaenga during the British mission to northern Russia.",
+      "source": "https://www.rafmuseum.org.uk/documents/Research/RAF-Historical-Society-Journals/Journal-36-Misc-Pre-War-Squadron-Markings-Poles-at-Halton.pdf#page=95",
+      "locator": "RAF Historical Society Journal 36, p. 95",
+      "precision": "day"
+    },
+    {
+      "field": "leningrad-komendantsky",
+      "campaign": "leningrad",
+      "from": "1941-09-01",
+      "to": "1941-12-25",
+      "kind": "use",
+      "text": "The autumn transport accounts identify this receiving field as airbase no. 1. Its cargo role ended during November.",
+      "source": "https://journals.rudn.ru/russian-history/article/view/23774",
+      "locator": "Prigodich 2020, transport basing; notes 45–46",
+      "precision": "window"
+    },
+    {
+      "field": "leningrad-komendantsky",
+      "campaign": "leningrad",
+      "from": "1941-11-01",
+      "to": "1941-11-30",
+      "kind": "closure",
+      "text": "The airfield stopped accepting cargo in late November. The account gives no precise closure day.",
+      "source": "https://journals.rudn.ru/russian-history/article/view/23774",
+      "locator": "Prigodich 2020, paragraph after note 45",
+      "precision": "window"
+    },
+    {
+      "field": "leningrad-smolnaya",
+      "campaign": "leningrad",
+      "from": "1941-11-01",
+      "to": "1941-11-30",
+      "kind": "use",
+      "text": "Smolnaya became the principal city receiving field in late November as cargo handling shifted from Komendantsky.",
+      "source": "https://journals.rudn.ru/russian-history/article/view/23774",
+      "locator": "Prigodich 2020, paragraph after note 45",
+      "precision": "window"
+    },
+    {
+      "field": "novaya-ladoga",
+      "campaign": "leningrad",
+      "from": "1941-11-01",
+      "to": "1941-11-30",
+      "kind": "use",
+      "text": "The archival study places intermediate stops here during the move to shorter supply flights in late November.",
+      "source": "https://journals.rudn.ru/russian-history/article/view/23774",
+      "locator": "Prigodich 2020, following note 41",
+      "precision": "window"
+    },
+    {
+      "field": "cherepovets",
+      "campaign": "leningrad",
+      "from": "1941-11-10",
+      "to": "1941-11-10",
+      "kind": "stationing",
+      "text": "The account of the 10 November decision places the 39th separate bomber squadron in the airfield area.",
+      "source": "https://journals.rudn.ru/russian-history/article/view/23774",
+      "locator": "Prigodich 2020, note 40; location is the airfield area",
+      "precision": "day"
+    },
+    {
+      "field": "khvoinaya",
+      "campaign": "leningrad",
+      "from": "1941-11-09",
+      "to": "1941-11-09",
+      "kind": "command",
+      "text": "An order grouping transport squadrons located their headquarters at Khvoinaya. It records a command location rather than a landing.",
+      "source": "https://journals.rudn.ru/russian-history/article/view/23774",
+      "locator": "Prigodich 2020, notes 34–35",
+      "precision": "day"
+    },
+    {
+      "field": "st-eval",
+      "campaign": "north-africa",
+      "from": "1942-11-07",
+      "to": "1942-11-08",
+      "kind": "departure",
+      "text": "US transport aircraft departed from St Eval and Predannack during the night. The source does not apportion aircraft between the two fields.",
+      "source": "https://media.defense.gov/2010/May/25/2001330285/-1/-1/0/africa_to_the_alps.pdf#page=6",
+      "locator": "USAF, Africa to the Alps, Oran, Algiers and Tunisia, printed pp. 3–5",
+      "precision": "window"
+    },
+    {
+      "field": "predannack",
+      "campaign": "north-africa",
+      "from": "1942-11-07",
+      "to": "1942-11-08",
+      "kind": "departure",
+      "text": "The USAAF history names this field alongside St Eval as an embarkation base.",
+      "source": "https://media.defense.gov/2010/May/25/2001330285/-1/-1/0/africa_to_the_alps.pdf#page=6",
+      "locator": "USAF, Africa to the Alps, Oran, Algiers and Tunisia, printed pp. 3–5",
+      "precision": "window"
+    },
+    {
+      "field": "la-senia",
+      "campaign": "north-africa",
+      "from": "1942-11-09",
+      "to": "1942-11-09",
+      "kind": "withdrawal",
+      "text": "The last French aircraft left this field during the fighting for Oran.",
+      "source": "https://media.defense.gov/2010/May/25/2001330285/-1/-1/0/africa_to_the_alps.pdf#page=6",
+      "locator": "USAF, Africa to the Alps, Oran, Algiers and Tunisia, printed pp. 3–5",
+      "precision": "day"
+    },
+    {
+      "field": "maison-blanche",
+      "campaign": "north-africa",
+      "from": "1942-11-08",
+      "to": "1942-11-08",
+      "kind": "capture",
+      "text": "The Eastern Task Force took the airfield during the landings at Algiers.",
+      "source": "https://media.defense.gov/2010/May/25/2001330285/-1/-1/0/africa_to_the_alps.pdf#page=6",
+      "locator": "USAF, Africa to the Alps, Oran, Algiers and Tunisia, printed pp. 3–5",
+      "precision": "day"
+    },
+    {
+      "field": "bone",
+      "campaign": "north-africa",
+      "from": "1942-11-12",
+      "to": "1942-11-12",
+      "kind": "capture",
+      "text": "British airborne troops took Bône airfield.",
+      "source": "https://media.defense.gov/2010/May/25/2001330285/-1/-1/0/africa_to_the_alps.pdf#page=6",
+      "locator": "USAF, Africa to the Alps, Oran, Algiers and Tunisia, printed pp. 3–5",
+      "precision": "day"
+    },
+    {
+      "field": "youks-les-bains",
+      "campaign": "north-africa",
+      "from": "1942-11-15",
+      "to": "1942-11-15",
+      "kind": "arrival",
+      "text": "US airborne troops landed at the airfield, three days after the Bône landing.",
+      "source": "https://media.defense.gov/2010/May/25/2001330285/-1/-1/0/africa_to_the_alps.pdf#page=6",
+      "locator": "USAF, Africa to the Alps, Oran, Algiers and Tunisia, printed pp. 3–5",
+      "precision": "day"
+    }
+  ]
+}

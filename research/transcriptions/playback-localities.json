@@ -1,0 +1,502 @@
+{
+  "places": {
+    "2784294": {
+      "name": "Vroenhoven",
+      "lat": 50.826,
+      "lng": 5.64,
+      "geoUrl": "https://www.geonames.org/2784294/",
+      "geoLabel": "GeoNames · Vroenhoven vicinity"
+    },
+    "2789786": {
+      "name": "Ostend",
+      "lat": 51.216,
+      "lng": 2.927,
+      "geoUrl": "https://www.geonames.org/2789786/",
+      "geoLabel": "GeoNames · Ostend vicinity"
+    },
+    "630468": {
+      "name": "Bobruysk",
+      "lat": 53.147,
+      "lng": 29.205,
+      "geoUrl": "https://www.geonames.org/630468/",
+      "geoLabel": "GeoNames · Bobruysk vicinity"
+    },
+    "2834498": {
+      "name": "Schweinfurt",
+      "lat": 50.049,
+      "lng": 10.222,
+      "geoUrl": "https://www.geonames.org/2834498/",
+      "geoLabel": "GeoNames · Schweinfurt vicinity"
+    },
+    "2861650": {
+      "name": "Nuremberg",
+      "lat": 49.454,
+      "lng": 11.078,
+      "geoUrl": "https://www.geonames.org/2861650/",
+      "geoLabel": "GeoNames · Nuremberg vicinity"
+    },
+    "2879139": {
+      "name": "Leipzig",
+      "lat": 51.34,
+      "lng": 12.371,
+      "geoUrl": "https://www.geonames.org/2879139/",
+      "geoLabel": "GeoNames · Leipzig vicinity"
+    },
+    "2918752": {
+      "name": "Gotha",
+      "lat": 50.948,
+      "lng": 10.702,
+      "geoUrl": "https://www.geonames.org/2918752/",
+      "geoLabel": "GeoNames · Gotha vicinity"
+    },
+    "2950159": {
+      "name": "Berlin",
+      "lat": 52.524,
+      "lng": 13.411,
+      "geoUrl": "https://www.geonames.org/2950159/",
+      "geoLabel": "GeoNames · Berlin vicinity"
+    },
+    "3118241": {
+      "name": "Llimiana",
+      "lat": 42.075,
+      "lng": 0.916,
+      "geoUrl": "https://www.geonames.org/3118241/",
+      "geoLabel": "GeoNames · Llimiana vicinity"
+    },
+    "3127588": {
+      "name": "Brunete",
+      "lat": 40.405,
+      "lng": -3.998,
+      "geoUrl": "https://www.geonames.org/3127588/",
+      "geoLabel": "GeoNames · Brunete vicinity"
+    },
+    "2970725": {
+      "name": "Varengeville-sur-Mer",
+      "lat": 49.905,
+      "lng": 0.995,
+      "geoUrl": "https://www.geonames.org/2970725/",
+      "geoLabel": "GeoNames · Varengeville-sur-Mer vicinity"
+    },
+    "3005866": {
+      "name": "Laval",
+      "lat": 48.072,
+      "lng": -0.77,
+      "geoUrl": "https://www.geonames.org/3005866/",
+      "geoLabel": "GeoNames · Laval vicinity"
+    },
+    "3020810": {
+      "name": "Dreux",
+      "lat": 48.736,
+      "lng": 1.366,
+      "geoUrl": "https://www.geonames.org/3020810/",
+      "geoLabel": "GeoNames · Dreux vicinity"
+    },
+    "3021411": {
+      "name": "Dieppe",
+      "lat": 49.922,
+      "lng": 1.078,
+      "geoUrl": "https://www.geonames.org/3021411/",
+      "geoLabel": "GeoNames · Dieppe vicinity"
+    },
+    "3038789": {
+      "name": "Abbeville",
+      "lat": 50.105,
+      "lng": 1.835,
+      "geoUrl": "https://www.geonames.org/3038789/",
+      "geoLabel": "GeoNames · Abbeville vicinity"
+    },
+    "2643743": {
+      "name": "London",
+      "lat": 51.509,
+      "lng": -0.126,
+      "geoUrl": "https://www.geonames.org/2643743/",
+      "geoLabel": "GeoNames · London vicinity"
+    },
+    "2524155": {
+      "name": "Milazzo",
+      "lat": 38.22,
+      "lng": 15.24,
+      "geoUrl": "https://www.geonames.org/2524155/",
+      "geoLabel": "GeoNames · Milazzo vicinity"
+    },
+    "2524170": {
+      "name": "Messina",
+      "lat": 38.194,
+      "lng": 15.553,
+      "geoUrl": "https://www.geonames.org/2524170/",
+      "geoLabel": "GeoNames · Messina vicinity"
+    },
+    "2756591": {
+      "name": "Driel",
+      "lat": 51.959,
+      "lng": 5.814,
+      "geoUrl": "https://www.geonames.org/2756591/",
+      "geoLabel": "GeoNames · Driel vicinity"
+    },
+    "2759661": {
+      "name": "Arnhem",
+      "lat": 51.98,
+      "lng": 5.911,
+      "geoUrl": "https://www.geonames.org/2759661/",
+      "geoLabel": "GeoNames · Arnhem vicinity"
+    },
+    "3143244": {
+      "name": "Oslo",
+      "lat": 59.913,
+      "lng": 10.746,
+      "geoUrl": "https://www.geonames.org/3143244/",
+      "geoLabel": "GeoNames · Oslo vicinity"
+    },
+    "3144987": {
+      "name": "Narvik",
+      "lat": 68.438,
+      "lng": 17.427,
+      "geoUrl": "https://www.geonames.org/3144987/",
+      "geoLabel": "GeoNames · Narvik vicinity"
+    },
+    "3161732": {
+      "name": "Bergen",
+      "lat": 60.393,
+      "lng": 5.324,
+      "geoUrl": "https://www.geonames.org/3161732/",
+      "geoLabel": "GeoNames · Bergen vicinity"
+    },
+    "3163155": {
+      "name": "Åndalsnes",
+      "lat": 62.567,
+      "lng": 7.687,
+      "geoUrl": "https://www.geonames.org/3163155/",
+      "geoLabel": "GeoNames · Åndalsnes vicinity"
+    },
+    "756135": {
+      "name": "Warsaw",
+      "lat": 52.23,
+      "lng": 21.012,
+      "geoUrl": "https://www.geonames.org/756135/",
+      "geoLabel": "GeoNames · Warsaw vicinity"
+    },
+    "765876": {
+      "name": "Lublin",
+      "lat": 51.251,
+      "lng": 22.57,
+      "geoUrl": "https://www.geonames.org/765876/",
+      "geoLabel": "GeoNames · Lublin vicinity"
+    },
+    "770706": {
+      "name": "Jabłonna",
+      "lat": 52.379,
+      "lng": 20.917,
+      "geoUrl": "https://www.geonames.org/770706/",
+      "geoLabel": "GeoNames · Jabłonna vicinity"
+    },
+    "east-alytus-i": {
+      "name": "Alytus I (Olita), historical airfield",
+      "lat": 54.41472,
+      "lng": 24.05667,
+      "geoLabel": "Alytus I (Olita), ZNr. 10-897, 54°24′53″ N 24°03′24″ E; separate Alytus II satellite",
+      "geoUrl": "https://www.ww2.dk/Airfields%20-%20Baltic%20States%20-%20Estonia%2C%20Latvia%20and%20Lithuania.pdf"
+    },
+    "east-miroslawiec": {
+      "name": "Mirosławiec (Märkisch-Friedland), departure airfield",
+      "lat": 53.39306,
+      "lng": 16.08444,
+      "geoLabel": "Historical gazetteer excerpt from AFHRA airfield file, 53°23′35″ N 16°05′04″ E, north of Märkisch-Friedland",
+      "geoUrl": "https://forum.axishistory.com/viewtopic.php?p=1479531"
+    },
+    "med-montecorvino": {
+      "name": "Montecorvino Rovella",
+      "lat": 40.620833,
+      "lng": 14.913889,
+      "geoLabel": "Henry L. deZeng IV, Luftwaffe Airfields 1935–45: Italy, Sicily and Sardinia, Montecorvino Rovella entry, PDF p. 147",
+      "geoUrl": "https://www.ww2.dk/Airfields%20-%20Italy%20Sicily%20and%20Sardinia.pdf"
+    },
+    "down-ampney": {
+      "name": "Down Ampney",
+      "lat": 51.66694,
+      "lng": -1.83944,
+      "geoLabel": "Historic airfield coordinates in the location infobox.",
+      "geoUrl": "https://en.wikipedia.org/wiki/RAF_Down_Ampney"
+    },
+    "sint-denijs-westrem": {
+      "name": "Sint-Denijs-Westrem (Ghent B.61)",
+      "lat": 51.027,
+      "lng": 3.69,
+      "geoLabel": "Henry L. deZeng, Luftwaffe Airfields, Belgium and Luxembourg, Gent–Saint-Denis/Westrem entry.",
+      "geoUrl": "https://www.ww2.dk/Airfields%20-%20Belgium%20and%20Luxembourg.pdf"
+    },
+    "manston": {
+      "name": "Manston",
+      "lat": 51.342041,
+      "lng": 1.345919,
+      "geoLabel": "Airfields of Britain Conservation Trust, location of the Airfield marker on the site map.",
+      "geoUrl": "https://www.abct.org.uk/airfields/manston/"
+    },
+    "eindhoven": {
+      "name": "Eindhoven airfield",
+      "lat": 51.45,
+      "lng": 5.38,
+      "geoLabel": "Atlas v9.4 airfield ledger · B-78",
+      "geoUrl": "./research/transcriptions/bodenplatte-1945-01-01.json"
+    },
+    "asch": {
+      "name": "Asch airfield",
+      "lat": 50.95,
+      "lng": 5.6,
+      "geoLabel": "Atlas v9.4 airfield ledger · Y-29",
+      "geoUrl": "./research/transcriptions/bodenplatte-1945-01-01.json"
+    },
+    "pachino": {
+      "name": "Pachino landing ground",
+      "lat": 36.711,
+      "lng": 15.075,
+      "geoLabel": "Pachino · Sicily campaign map",
+      "geoUrl": "./sicily.html?case=pachino-operational#campaign"
+    },
+    "orne": {
+      "name": "Orne bridgehead",
+      "lat": 49.242,
+      "lng": -0.273,
+      "geoLabel": "Normandy operations · Orne crossing area",
+      "geoUrl": "./grand-air-war-v80.html#operation=dday&step=0"
+    }
+  },
+  "missions": {
+    "spain": [
+      {
+        "title": "Brunete drew Spanish, Italian and German fighters into the battle",
+        "point": "3127588",
+        "label": "Brunete battle area"
+      },
+      {
+        "title": "Soviet pilots in Republican service met night bombers at Brunete",
+        "point": "3127588",
+        "label": "Brunete battle area"
+      },
+      {
+        "title": "Tremp escort and the loss of the Natachas",
+        "point": "3118241",
+        "label": "Llimiana mission area"
+      }
+    ],
+    "poland": [
+      {
+        "title": "Warsaw’s defenders dispersed one formation while bombs reached Jabłonna",
+        "point": "770706",
+        "label": "Jabłonna, north of Warsaw · reported bombing area"
+      },
+      {
+        "title": "Interception over Warsaw and damage at Okęcie",
+        "point": "756135",
+        "label": "Warsaw · urban area of the Okęcie damage report"
+      },
+      {
+        "title": "Warsaw’s Pursuit Brigade withdrew to the Lublin area",
+        "point": "765876",
+        "label": "Lublin area · later brigade deployment"
+      }
+    ],
+    "norway": [
+      {
+        "title": "The Norwegian Army’s fighters met the invasion over Oslo",
+        "point": "3143244",
+        "label": "Oslo area · opening air defence"
+      },
+      {
+        "title": "Shore-based naval aircraft sank Königsberg in Bergen",
+        "point": "3161732",
+        "label": "Bergen harbour area · Königsberg"
+      },
+      {
+        "title": "Ark Royal fighters broke off a bomber’s attack near Åndalsnes",
+        "point": "3163155",
+        "label": "Åndalsnes area · patrol"
+      },
+      {
+        "title": "Land-based patrols during the recapture of Narvik",
+        "point": "3144987",
+        "label": "Narvik · area of the ground operation"
+      }
+    ],
+    "france1940": [
+      {
+        "title": "Three Belgian escorts met German fighters over Vroenhoven",
+        "point": "2784294",
+        "label": "Vroenhoven bridge area"
+      },
+      {
+        "title": "Polish fighters from Dreux challenged an escorted bomber raid",
+        "point": "3020810",
+        "label": "Dreux area · French unit base"
+      }
+    ],
+    "britain": [
+      {
+        "title": "Fighter escorts reached London while RAF units fought and guarded their bases",
+        "point": "2643743",
+        "label": "London · dock area affected"
+      },
+      {
+        "title": "Scramble orders, airborne reinforcements and a bomber at Victoria Station",
+        "point": "2643743",
+        "label": "London · city of the reported crash"
+      }
+    ],
+    "dieppe": [
+      {
+        "title": "No. 129 Squadron at the Varengeville battery",
+        "point": "2970725",
+        "label": "Varengeville-sur-Mer sector"
+      },
+      {
+        "title": "Smoke over the approaches at first light",
+        "point": "3021411",
+        "label": "Dieppe coastal approaches · regional marker"
+      },
+      {
+        "title": "What the attack on Abbeville changed",
+        "point": "3038789",
+        "label": "Abbeville area · Drucat airfield"
+      },
+      {
+        "title": "Typhoon escorts on the Ostend diversion",
+        "point": "2789786",
+        "label": "Ostend · direction of the diversion"
+      },
+      {
+        "title": "German attacks on the shipping",
+        "point": "3021411",
+        "label": "Dieppe coast · offshore shipping attacks"
+      }
+    ],
+    "bagration": [
+      {
+        "title": "Bobruisk: an aircrew’s bridge report alongside the ground encirclement",
+        "point": "630468",
+        "label": "Bobruisk area · location of the encirclement"
+      },
+      {
+        "title": "A forward base on the Niemen",
+        "point": "east-alytus-i",
+        "label": "Alytus I · French regiment’s new airfield"
+      }
+    ],
+    "sicily": [
+      {
+        "title": "US fighter-bombers reached Milazzo harbour",
+        "point": "2524155",
+        "label": "Milazzo harbour area"
+      },
+      {
+        "title": "Ferry damage forced traffic away from the Salvatore jetty",
+        "point": "2524170",
+        "label": "Messina Strait · western shore"
+      },
+      {
+        "title": "Beach cover flew from Malta before the move to Pachino",
+        "point": "pachino",
+        "label": "Pachino · forward base documented in the later part of the window"
+      }
+    ],
+    "normandy": [
+      {
+        "title": "German fighters returned to air defence as supply routes came under attack",
+        "point": "3005866",
+        "label": "Laval · concentration area"
+      },
+      {
+        "title": "Tugs delivered the assault force to the Orne bridges",
+        "point": "orne",
+        "label": "Orne bridges · landing area"
+      }
+    ],
+    "marketgarden": [
+      {
+        "title": "How much of the Arnhem resupply reached the division?",
+        "point": "2759661",
+        "label": "Arnhem area · divisional resupply"
+      },
+      {
+        "title": "The Polish drop reached Driel, but the brigade found the ferry gone",
+        "point": "2756591",
+        "label": "Driel · Polish drop area"
+      },
+      {
+        "title": "What the glider tugs released and what the brigade received",
+        "point": "down-ampney",
+        "label": "Down Ampney · No. 48 Squadron departure field"
+      }
+    ],
+    "reichdefense": [
+      {
+        "title": "What reached Berlin after the fighter battles?",
+        "point": "2950159",
+        "label": "Berlin · city of the reported bombing"
+      },
+      {
+        "title": "What could No. 6 Group crews see over Nuremberg?",
+        "point": "2861650",
+        "label": "Nuremberg · raid area"
+      },
+      {
+        "title": "A late-war group saw escorts and flak over Berlin",
+        "point": "2950159",
+        "label": "Berlin · raid area"
+      }
+    ],
+    "schweinfurt": [
+      {
+        "title": "How far did damage to the bearing works travel?",
+        "point": "2834498",
+        "label": "Schweinfurt · bearing works area"
+      },
+      {
+        "title": "How much of the bearing industry was destroyed?",
+        "point": "2834498",
+        "label": "Schweinfurt · bearing works area"
+      }
+    ],
+    "bigweek": [
+      {
+        "title": "What did the Canadian night force contribute at Leipzig?",
+        "point": "2879139",
+        "label": "Leipzig · opening raid area"
+      },
+      {
+        "title": "What could reconnaissance establish about Gotha?",
+        "point": "2918752",
+        "label": "Gotha · aircraft works area"
+      }
+    ],
+    "berlin": [
+      {
+        "title": "Polish fighter cover along the northern advance",
+        "point": "east-miroslawiec",
+        "label": "Mirosławiec · Polish regiment’s departure field"
+      }
+    ],
+    "italy": [
+      {
+        "title": "Carrier patrols sustained cover while Montecorvino was under fire",
+        "point": "med-montecorvino",
+        "label": "Montecorvino · contested field"
+      }
+    ],
+    "bodenplatte": [
+      {
+        "title": "What returning Polish fighters found over Ghent",
+        "point": "sint-denijs-westrem",
+        "label": "Sint-Denijs-Westrem · attacked airfield"
+      },
+      {
+        "title": "A runway full of Typhoons at Eindhoven",
+        "point": "eindhoven",
+        "label": "Eindhoven airfield"
+      },
+      {
+        "title": "The 487th took off as German fighters reached Asch",
+        "point": "asch",
+        "label": "Asch airfield"
+      }
+    ]
+  }
+}

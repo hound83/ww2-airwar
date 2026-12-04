@@ -221,3 +221,7 @@
 
 /* Dated formation coverage alongside each campaign's historical question. */
 .dossier-deployments{margin:1rem 0;padding:.85rem 1rem;background:#edf1e4;color:#203e34;border:1px solid #aebda4;border-left:4px solid #597557;border-radius:.2rem}.dossier-deployments h3{margin:0 0 .4rem;color:#203e34}.dossier-deployments p{margin:0 0 .55rem}.dossier-deployments a{color:#235648;text-decoration:underline;text-underline-offset:.15em}.dossier-deployments .roster-open{font-weight:bold}.dossier-deployments summary{cursor:pointer;color:#344e40;margin-top:.55rem}.dossier-deployments ul{padding-left:1.15rem}.dossier-deployments li{margin:.45rem 0}.dossier-deployments li small{display:block;color:#4b5a4f}
+
+.map-tools { display:flex; flex-wrap:wrap; gap:.4rem 1rem; padding:.7rem 1rem; border-top:1px solid #455047; }
+.map-tools a { font-size:.9rem; font-weight:600; text-underline-offset:.18em; }
+.map-tools a:focus-visible { outline:2px solid currentColor; outline-offset:3px; }

@@ -1,0 +1,532 @@
+{
+  "locations": [
+    {
+      "campaign": "bagration",
+      "place": "Baranovichi",
+      "field": "baranovichi",
+      "name": "Baranovichi (Baranowitschi)",
+      "lat": 53.099167,
+      "lon": 26.049722,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=55",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Baranowitschi, PDF p. 55. Historical field position, approximate.",
+      "note": "The gazetteer identifies II./KG 4 at this station in June; the order of battle separately lists III./KG 4."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Bobruisk",
+      "field": "bobruisk-unspecified",
+      "name": "Bobruisk (station, individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The deployment list leaves the individual Bobruisk airfield unspecified."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Deblin-Irena",
+      "field": "deblin-irena",
+      "name": "Dęblin-Irena",
+      "lat": 51.566667,
+      "lon": 21.883333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=12",
+      "geoLocator": "H. L. de Zeng IV, Poland, Deblin-Irena, PDF p. 12. Historical field position, approximate."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Deblin-Ulez",
+      "field": "deblin-ulez",
+      "name": "Dęblin-Ułęż",
+      "lat": 51.616667,
+      "lon": 22.083333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=13",
+      "geoLocator": "H. L. de Zeng IV, Poland, Deblin-Ulez, PDF p. 13. Historical field position, approximate."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Dokudovo",
+      "field": "dokudowo",
+      "name": "Dokudowo (Dakudava)",
+      "lat": 54.33,
+      "lon": 28.87222,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=156",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Dokudowo entry (PDF p. 156). Approximate historical field position.",
+      "note": "Dokudovo and Dokudowo are transliterations of the same wartime field."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Doubrovka field, Rudnya district, June 1944",
+      "field": "doubrovka",
+      "name": "Doubrovka (Normandie regiment)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The museum identifies the Rudnya district and field; an exact wartime field position has yet to be verified."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Groyek",
+      "field": "grojec",
+      "name": "Grójec-Ogrodzienice (Grojek)",
+      "lat": 51.866667,
+      "lon": 20.933333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=17",
+      "geoLocator": "H. L. de Zeng IV, Poland, Grojek, PDF p. 17. Historical field position, approximate.",
+      "note": "The order of battle lists III./KG 55. The field gazetteer found no flying-unit evidence here between August 1941 and July 1944."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Krosno",
+      "field": "krosno",
+      "name": "Krosno",
+      "lat": 49.690278,
+      "lon": 21.741667,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=25",
+      "geoLocator": "H. L. de Zeng IV, Poland, Krosno, PDF p. 25. Historical field position, approximate.",
+      "note": "The June order of battle and the gazetteer both associate I./KG 27 with Krosno."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Mielec",
+      "field": "mielec-unspecified",
+      "name": "Mielec (individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The order of battle assigns II./KG 27 here; the Mielec-Chorzelów gazetteer records III./KG 27 in June–July. The satellite at Smoczka is another possibility."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Mogilev",
+      "field": "mogilev-lupolovo",
+      "name": "Mogilev-Lupolovo",
+      "lat": 53.9,
+      "lon": 30.333333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=421",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Mogilew, PDF p. 421. Historical field position, approximate.",
+      "note": "The gazetteer places IV./JG 51 and 12./12 at the airfield beside Lupolovo in June 1944."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Orsha",
+      "field": "orscha-unspecified",
+      "name": "Orsha (individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "Orsha had several airfields; the return gives only the station."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Pastovichi",
+      "field": "pastovichi",
+      "name": "Pastovichi",
+      "lat": 53.05,
+      "lon": 28.466667,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=512",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Pastowitschi, PDF p. 512. Historical field position, approximate."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Piastov",
+      "field": "radom-piastow",
+      "name": "Radom-Piastów",
+      "lat": 51.480556,
+      "lon": 21.111111,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=44",
+      "geoLocator": "H. L. de Zeng IV, Poland, Radom-Piastow, PDF p. 44. Historical field position, approximate.",
+      "note": "The gazetteer explicitly distinguishes II./KG 53 at Piastów in June–July from the Gruppen listed only as Radom."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Radom",
+      "field": "radom-unspecified",
+      "name": "Radom (individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The gazetteer warns that some units listed only as Radom under Piastów may have used Sadków."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Tolochin",
+      "field": "tolochin",
+      "name": "Tolochin (Talachyn)",
+      "lat": 54.4,
+      "lon": 29.683333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=732",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Tolotschin, PDF p. 732. Historical field position, approximate.",
+      "note": "The gazetteer records Soviet capture on this same day; the time of the return is unclear."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Toloschin",
+      "field": "tolochin",
+      "name": "Tolochin (Talachyn)",
+      "lat": 54.4,
+      "lon": 29.683333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=732",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Tolotschin, PDF p. 732. Historical field position, approximate.",
+      "note": "Alternative spelling of Tolochin. The field changed hands on this day."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Uretsye",
+      "field": "uretsye",
+      "name": "Uretsye (Uretschje)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The gazetteer identifies a practice field at Uretschje and explicitly leaves its precise position unresolved."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Vilna",
+      "field": "vilnius-south",
+      "name": "Vilnius-South (Wilna I)",
+      "lat": 54.645833,
+      "lon": 25.286111,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=61",
+      "geoLocator": "H. L. de Zeng IV, Poland, Wilna, PDF p. 61. Historical field position, approximate.",
+      "note": "The gazetteer names II./SG 1 at the southern field in May–July 1944."
+    },
+    {
+      "campaign": "kursk",
+      "place": "Kharkov-Rogan, southern sector (4 July)",
+      "field": "kharkov-rogan",
+      "name": "Kharkov-Rogan I",
+      "lat": 49.916944,
+      "lon": 36.441111,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=125",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Charkow-Rogan I, PDF p. 125. Historical field position, approximate.",
+      "note": "The roster gives the Rogan station. The gazetteer identifies II./JG 3 at the Rogan I airfield in July 1943; a particular satellite within the station is unknown."
+    },
+    {
+      "campaign": "kursk",
+      "place": "Ugrim, southern sector (3–13 July)",
+      "field": "ugrim",
+      "name": "Ugrim",
+      "lat": 50.535556,
+      "lon": 36.381111,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=755",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Ugrim, PDF p. 755. Historical field position, approximate."
+    },
+    {
+      "campaign": "stalingrad",
+      "place": "Plodovitoe, September 1942 (1st Section)",
+      "field": "plodovitoye",
+      "name": "Plodovitoye",
+      "lat": 48.133333,
+      "lon": 44.416667,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=527",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Plodowitoje, PDF p. 527. Historical field position, approximate.",
+      "note": "The Romanian medical account supplies the September location; the gazetteer identifies the landing ground near Stalingrad."
+    },
+    {
+      "campaign": "stalingrad",
+      "place": "Tuzov, September 1942",
+      "field": "tuzov",
+      "name": "Tuzov",
+      "lat": 48.9,
+      "lon": 43.416667,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=754",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Tusow, PDF p. 754. Historical field position, approximate.",
+      "note": "The field register independently identifies Romanian fighter groups at this strip in September 1942."
+    },
+    {
+      "campaign": "poland",
+      "place": "Kamenica nad Cirochou",
+      "field": "kamenica-cirochou",
+      "name": "Kamenica nad Cirochou",
+      "lat": 48.936944,
+      "lon": 22.0,
+      "geoSource": "https://www.fai.org/sites/default/files/documents/annex_09b_-_wanr-2024_svk_updated-final-bid.pdf#page=4",
+      "geoLocator": "FAI, Air Navigation Race bid for 2024, §6, LZKC coordinates; the municipality records a flying field in use in 1938.",
+      "note": "The municipal field history identifies the flying ground used before and during the war."
+    },
+    {
+      "campaign": "poland",
+      "place": "Powunden",
+      "field": "powunden",
+      "name": "Powunden",
+      "lat": 54.890278,
+      "lon": 20.586111,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf#page=533",
+      "geoLocator": "H. L. de Zeng IV, Germany [1937 Borders], Powunden, PDF p. 533. Historical field position, approximate."
+    },
+    {
+      "campaign": "berlin",
+      "place": "Rechlin-Roggethin (source spelling)",
+      "field": "rechlin-roggentin",
+      "name": "Rechlin-Roggentin",
+      "lat": 53.347222,
+      "lon": 12.741667,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf#page=572",
+      "geoLocator": "H. L. de Zeng IV, Germany [1937 Borders], Roggentin, PDF p. 572. Historical field position, approximate.",
+      "note": "The geographic register lists both II. and III./JG 4 there in April 1945 and distinguishes the Roggentin strip from Rechlin-Lärz."
+    },
+    {
+      "campaign": "spain",
+      "place": "Torrijos-Barcience",
+      "field": "torrijos-barcience",
+      "name": "Torrijos-Barcience",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The unit chronology names the Barcience airfield. Its exact landing-area centre has not been verified."
+    },
+    {
+      "campaign": "norway",
+      "place": "Fornebu",
+      "field": "fornebu",
+      "name": "Oslo-Fornebu (land aerodrome)",
+      "lat": 59.9,
+      "lon": 10.62361,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Norway.pdf#page=29",
+      "geoLocator": "H. L. de Zeng IV, Norway, Oslo-Fornebu entry (PDF p. 29). Approximate historical field position."
+    },
+    {
+      "campaign": "norway",
+      "place": "Hatston, Orkney",
+      "field": "hatston",
+      "name": "RNAS Hatston (Kirkwall)",
+      "lat": 58.994369,
+      "lon": -2.980464,
+      "geoSource": "https://www.abct.org.uk/airfields/hatston-kirkwall/",
+      "geoLocator": "Airfields of Britain Conservation Trust, Hatston (Kirkwall), site map and wartime airfield history."
+    },
+    {
+      "campaign": "norway",
+      "place": "Skattøra",
+      "field": "tromso-skattora",
+      "name": "Tromsø-Skattøra seaplane station",
+      "lat": 69.696667,
+      "lon": 19.027778,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Norway.pdf#page=40",
+      "geoLocator": "H. L. de Zeng IV, Norway, Tromsø, PDF p. 40. Historical field position, approximate."
+    },
+    {
+      "campaign": "sicily",
+      "place": "Ben Gardane South, Tunisia (June–August)",
+      "field": "ben-gardane-south",
+      "name": "Ben Gardane South",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The squadron chronology names the southern strip. A coordinate for the main Ben Gardane airfield cannot locate this satellite."
+    },
+    {
+      "campaign": "sicily",
+      "place": "Catania",
+      "field": "catania-unspecified",
+      "name": "Catania (station and satellites)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The order of battle says Catania. The gazetteer records III./JG 53 at the Torazzo satellite in early July; the return identifies no individual runway."
+    },
+    {
+      "campaign": "sicily",
+      "place": "El Haouaria, Tunisia (July move, day unresolved)",
+      "field": "el-haouaria",
+      "name": "El Haouaria",
+      "lat": 37.05,
+      "lon": 11.0,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Tunisia.pdf#page=24",
+      "geoLocator": "H. L. de Zeng IV, Tunisia, El Haouaria, PDF p. 24. Historical field position, approximate.",
+      "note": "The source dates the squadron move only to July.",
+      "date": "1943-07"
+    },
+    {
+      "campaign": "sicily",
+      "place": "El Haouaria, Tunisia (group station)",
+      "field": "el-haouaria",
+      "name": "El Haouaria",
+      "lat": 37.05,
+      "lon": 11.0,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Tunisia.pdf#page=24",
+      "geoLocator": "H. L. de Zeng IV, Tunisia, El Haouaria, PDF p. 24. Historical field position, approximate."
+    },
+    {
+      "campaign": "sicily",
+      "place": "Gela East",
+      "field": "gela-east",
+      "name": "Gela East",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The group station list and Air of Authority distinguish this strip from the other Gela strip and Ponte Olivo. Its wartime coordinates have not been verified."
+    },
+    {
+      "campaign": "sicily",
+      "place": "Gela West",
+      "field": "gela-west",
+      "name": "Gela West",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The group station list and Air of Authority distinguish this strip from the other Gela strip and Ponte Olivo. Its wartime coordinates have not been verified."
+    },
+    {
+      "campaign": "sicily",
+      "place": "Gerbini",
+      "field": "gerbini",
+      "name": "Gerbini complex",
+      "lat": 37.468,
+      "lon": 14.864,
+      "geoSource": "./sicily.html?case=gerbini",
+      "geoLocator": "Main field represents the complex · Gerbini complex",
+      "note": "Gerbini had several satellites. The station pin represents the complex; the return does not name a satellite."
+    },
+    {
+      "campaign": "sicily",
+      "place": "Korba Field, Tunisia (1–20 July)",
+      "field": "korba-unspecified",
+      "name": "Korba (individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The American station is named Korba. Historical field registers identify two landing grounds; this return does not specify which one."
+    },
+    {
+      "campaign": "sicily",
+      "place": "Korba, Tunisia",
+      "field": "korba-unspecified",
+      "name": "Korba (individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The American station is named Korba. Historical field registers identify two landing grounds; this return does not specify which one."
+    },
+    {
+      "campaign": "sicily",
+      "place": "San Pietro",
+      "field": "biscari",
+      "name": "Biscari / San Pietro",
+      "lat": 37.095833,
+      "lon": 14.494444,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Italy%20Sicily%20and%20Sardinia.pdf#page=212",
+      "geoLocator": "H. L. de Zeng IV, Italy Sicily and Sardinia, San Pietro, PDF p. 212. Historical field position, approximate."
+    },
+    {
+      "campaign": "sicily",
+      "place": "Trapani",
+      "field": "trapani-milo",
+      "name": "Trapani-Milo",
+      "lat": 38.004167,
+      "lon": 12.579167,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Italy%20Sicily%20and%20Sardinia.pdf#page=228",
+      "geoLocator": "H. L. de Zeng IV, Italy Sicily and Sardinia, Trapani-Milo, PDF p. 228. Historical field position, approximate.",
+      "note": "The gazetteer separately places Stab/JG 77 at Trapani-Milo in May–July and identifies its aircraft there in July."
+    }
+  ],
+  "held": [
+    {
+      "campaign": "bagration",
+      "place": "1st Baltic Front (Vitebsk sector)",
+      "reason": "The label identifies an army’s operational sector, spanning multiple airfields."
+    },
+    {
+      "campaign": "bagration",
+      "place": "1st Belorussian Front, left wing (Kovel–Lublin sector, July)",
+      "reason": "The label identifies an army’s operational sector, spanning multiple airfields."
+    },
+    {
+      "campaign": "bagration",
+      "place": "1st Belorussian Front, right wing (Bobruisk sector)",
+      "reason": "The label identifies an army’s operational sector, spanning multiple airfields."
+    },
+    {
+      "campaign": "bagration",
+      "place": "2nd Belorussian Front (Mogilev sector)",
+      "reason": "The label identifies an army’s operational sector, spanning multiple airfields."
+    },
+    {
+      "campaign": "bagration",
+      "place": "3rd Belorussian Front (Orsha and Vitebsk axes)",
+      "reason": "The label identifies an army’s operational sector, spanning multiple airfields."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Bobruisk bridge",
+      "reason": "A bridge target."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Bobruisk operation area",
+      "reason": "The operational area of a fighter division."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Bortniki–Titovka road",
+      "reason": "A road on which aircraft attacked a convoy."
+    },
+    {
+      "campaign": "bagration",
+      "place": "Orsha / Bojary (disputed)",
+      "reason": "The order of battle and the group chronology disagree over I./JG 51’s station. The field-specific Bojary and Orsha observations are preserved separately."
+    },
+    {
+      "campaign": "kursk",
+      "place": "Kharkov area (brigade)",
+      "reason": "The return identifies the brigade area around Kharkov; it assigns no individual strip to the squadron."
+    },
+    {
+      "campaign": "kursk",
+      "place": "Orel area, northern sector (4 July)",
+      "reason": "The assembly return names the Orel area. Orel had several fields and the row does not distinguish them."
+    },
+    {
+      "campaign": "poland",
+      "place": "Lublin area",
+      "reason": "The brigade redeployed to the Lublin area. Several satellite fields operated there and no individual field is named."
+    },
+    {
+      "campaign": "spain",
+      "place": "From Seville",
+      "reason": "This is a city of departure for a reinforcement. The source does not name Seville-Tablada or another airfield."
+    },
+    {
+      "campaign": "norway",
+      "place": "HMS Ark Royal",
+      "reason": "The squadron was aboard an aircraft carrier at sea."
+    },
+    {
+      "campaign": "sicily",
+      "place": "Camp No. 6, Malta (personnel only, 9 July)",
+      "reason": "The report places personnel at Camp No. 6 and supplies no aircraft station."
+    },
+    {
+      "campaign": "sicily",
+      "place": "Catania area",
+      "reason": "The reported Italian formation locality covers an area containing several airfields."
+    },
+    {
+      "campaign": "sicily",
+      "place": "Comiso in the return · the group chronology records a move to Catania on 10 July (time unresolved)",
+      "reason": "The order of battle says Comiso. The station chronology places a move to Catania on 10 July without a time; the single dated return cannot establish which field the staff occupied at the instant reported."
+    },
+    {
+      "campaign": "sicily",
+      "place": "Sardinia",
+      "reason": "The return identifies the island but leaves the airfield unspecified."
+    },
+    {
+      "campaign": "sicily",
+      "place": "Trapani / Gerbini",
+      "reason": "The return names two possible stations. It does not allocate the Gruppe to a single field."
+    }
+  ]
+}

@@ -110,6 +110,10 @@
     renderDetail(visible.find(m=>m.unit===unitName));
     const pins=[...mapped].map(([id,count])=>({...stations[id],id,count}));
     $("map-panel").hidden=!pins.length;
+    const comparison = new URLSearchParams({campaign:campaignId});
+    if (stationId) comparison.set("field", stationId);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(p.date)) comparison.set("to", p.date);
+    $("station-comparison").href = "./airfields.html?" + comparison;
     const unmapped=$("unmapped");
     unmapped.hidden=!!pins.length || !p.members.length || !!needle;
     unmapped.textContent=p.geographyNote || "No airfield positions are mapped for this dated list.";

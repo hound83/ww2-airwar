@@ -1,0 +1,550 @@
+{
+  "fields": [
+    {
+      "id": "st-eval",
+      "name": "St Eval",
+      "lat": 50.47793,
+      "lon": -4.99967,
+      "geoSource": "https://www.abct.org.uk/airfields/st-eval/",
+      "geoLocator": "ABCT airfield location marker, St Eval."
+    },
+    {
+      "id": "newchurch",
+      "name": "Newchurch",
+      "lat": 51.04586,
+      "lon": 0.91779,
+      "geoSource": "https://www.abct.org.uk/airfields/newchurch/",
+      "geoLocator": "Airfield location marker, distinct from the memorial."
+    },
+    {
+      "id": "lee-on-solent",
+      "name": "Lee-on-Solent",
+      "lat": 50.81426,
+      "lon": -1.20304,
+      "geoSource": "https://www.abct.org.uk/airfields/lee-on-solent/",
+      "geoLocator": "ABCT airfield location marker, Lee-on-Solent."
+    },
+    {
+      "id": "gander",
+      "name": "Gander, Newfoundland",
+      "lat": 48.95,
+      "lon": -54.56667,
+      "geoSource": "https://www.ganderairport.com/wp-content/uploads/2023/09/Development-Policy-Developers-Handbook-June-2013.pdf",
+      "geoLocator": "Gander International Airport, Development Policy, airport description, p. 8. Modern airport reference used for historical site area."
+    },
+    {
+      "id": "lajes",
+      "name": "Lagens (Lajes), Terceira",
+      "lat": 38.761944444444445,
+      "lon": -27.090833333333332,
+      "geoSource": "https://ais.nav.pt/wp-content/uploads/AIS_Files/eAIP_Current/eAIP_Online/eAIP/html/eAIP/LP-AD-2.LPLA-en-PT.html",
+      "geoLocator": "NAV Portugal, AIP LPLA AD 2.2: 38°45′43″N, 27°05′27″W. Current aerodrome reference point locates the historical field area."
+    },
+    {
+      "id": "tarquinia",
+      "name": "Tarquinia (Corneto)",
+      "lat": 42.21806,
+      "lon": 11.73472,
+      "geoSource": "https://www.lasiciliainrete.it/wordpress/wp-content/uploads/2022/08/Airfields-Italy-Sicily-and-Sardinia.pdf",
+      "geoLocator": "de Zeng, Luftwaffe Airfields 1935–45, Italy, Tarquinia entry (PDF p. 223)."
+    },
+    {
+      "id": "schiphol",
+      "name": "Amsterdam–Schiphol",
+      "lat": 52.3125,
+      "lon": 4.8,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Netherlands.pdf",
+      "geoLocator": "de Zeng, Amsterdam-Schiphol, PDF p. 5. First of two published historical positions."
+    },
+    {
+      "id": "waalhaven",
+      "name": "Rotterdam–Waalhaven",
+      "lat": 51.87639,
+      "lon": 4.44583,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Netherlands.pdf",
+      "geoLocator": "de Zeng, Rotterdam-Waalhaven, PDF p. 20."
+    },
+    {
+      "id": "scampton",
+      "name": "Scampton",
+      "lat": 53.30879,
+      "lon": -0.55273,
+      "geoSource": "https://www.abct.org.uk/airfields/scampton/",
+      "geoLocator": "ABCT airfield location marker."
+    },
+    {
+      "id": "vannes",
+      "name": "Vannes–Meuçon",
+      "lat": 47.72222,
+      "lon": -2.725,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Vannes (Vannes-Meuçon), PDF p. 371."
+    },
+    {
+      "id": "dreux",
+      "name": "Dreux–Vernouillet",
+      "lat": 48.70556,
+      "lon": 1.36389,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Dreux (Dreux-Vernouillet), PDF p. 147."
+    },
+    {
+      "id": "driffield",
+      "name": "Driffield",
+      "lat": 53.994996798319,
+      "lon": -0.48212760686874,
+      "geoSource": "https://www.abct.org.uk/airfields/driffield/",
+      "geoLocator": "ABCT airfield location marker, Driffield."
+    },
+    {
+      "id": "twente",
+      "name": "Twente (Twenthe)",
+      "lat": 52.27361,
+      "lon": 6.8875,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Netherlands.pdf",
+      "geoLocator": "de Zeng, Twente, historical airfield heading, 52°16′25″ N, 6°53′15″ E."
+    }
+  ],
+  "observations": [
+    {
+      "field": "st-eval",
+      "campaign": "atlantic",
+      "kind": "Station",
+      "from": "1942-11-10",
+      "to": "1943-01-13",
+      "precision": "interval",
+      "text": "1st Anti-Submarine Squadron (Provisional), USAAF listed at St Eval. These dates describe station occupancy.",
+      "source": "https://www.rafweb.org/Stations/Stations-S.htm",
+      "locator": "RAF St Eval, main units (continued), entry for 1st Anti-Submarine Squadron (Provisional), USAAF."
+    },
+    {
+      "field": "st-eval",
+      "campaign": "atlantic",
+      "kind": "Station",
+      "from": "1943-07-08",
+      "to": "1943-08-06",
+      "precision": "interval",
+      "text": "479th Anti-Submarine Group, USAAF listed at St Eval. These dates describe station occupancy.",
+      "source": "https://www.rafweb.org/Stations/Stations-S.htm",
+      "locator": "RAF St Eval, main units (continued), entry for 479th Anti-Submarine Group, USAAF."
+    },
+    {
+      "field": "st-eval",
+      "campaign": "atlantic",
+      "kind": "Station",
+      "from": "1943-04-23",
+      "to": "1944-09-11",
+      "precision": "interval",
+      "text": "No. 224 Squadron RAF listed at St Eval. These dates describe station occupancy.",
+      "source": "https://www.rafweb.org/Stations/Stations-S.htm",
+      "locator": "RAF St Eval, main units (continued), entry for No. 224 Squadron RAF."
+    },
+    {
+      "field": "st-eval",
+      "campaign": "atlantic",
+      "kind": "Station",
+      "from": "1943-08-01",
+      "to": "1943-10-12",
+      "precision": "interval",
+      "text": "US Navy VP-105 listed at St Eval. These dates describe station occupancy.",
+      "source": "https://www.rafweb.org/Stations/Stations-S.htm",
+      "locator": "RAF St Eval, main units (continued), entry for US Navy VP-105."
+    },
+    {
+      "field": "lajes",
+      "campaign": "atlantic",
+      "kind": "Basing rights",
+      "from": "1943-10-01",
+      "to": "1943-10-31",
+      "precision": "window",
+      "text": "Agreement gave Britain use of Lagens as an air base for anti-submarine operations. The source specifies the month.",
+      "source": "https://www.ibiblio.org/hyperwar/AAF/VII/AAF-VII-3.html",
+      "locator": "Craven and Cate, AAF in World War II, VII, ch. 3, South Atlantic route via the Azores, n. 97."
+    },
+    {
+      "field": "lajes",
+      "campaign": "atlantic",
+      "kind": "Basing rights",
+      "from": "1943-12-01",
+      "to": "1943-12-01",
+      "precision": "day",
+      "text": "British and American representatives signed the agreement allowing limited American ferry and transport landings at Lagens.",
+      "source": "https://www.ibiblio.org/hyperwar/AAF/VII/AAF-VII-3.html",
+      "locator": "Craven and Cate, VII, ch. 3, Lagens agreement, 1 December, n. 98."
+    },
+    {
+      "field": "gander",
+      "campaign": "atlantic",
+      "kind": "Station",
+      "from": "1942-02-01",
+      "to": "1942-02-28",
+      "precision": "window",
+      "text": "Clare Annis took command of No. 10 Bomber Reconnaissance Squadron at Gander in February.",
+      "source": "https://www.canada.ca/en/air-force/corporate/royal-canadian-air-force-aerospace-warfare-centre/air-marshal-clare-l-annis.html",
+      "locator": "RCAF biography of Clare Annis, Second World War service, February 1942."
+    },
+    {
+      "field": "gander",
+      "campaign": "atlantic",
+      "kind": "Station",
+      "from": "1943-08-01",
+      "to": "1943-08-31",
+      "precision": "window",
+      "text": "Annis was appointed station commanding officer at Gander in August.",
+      "source": "https://www.canada.ca/en/air-force/corporate/royal-canadian-air-force-aerospace-warfare-centre/air-marshal-clare-l-annis.html",
+      "locator": "RCAF biography of Clare Annis, August 1943 station appointment."
+    },
+    {
+      "field": "lee-on-solent",
+      "campaign": "channel-offensive",
+      "kind": "Movement",
+      "from": "1942-02-04",
+      "to": "1942-02-04",
+      "precision": "day",
+      "text": "Six Swordfish of 825 Naval Air Squadron left Lee-on-Solent for Manston.",
+      "source": "https://www.manstonhistory.org.uk/the-channel-dash-memorial-ramsgate/",
+      "locator": "Ramsgate Channel Dash memorial history, dispatch of 825 NAS, 4 February."
+    },
+    {
+      "field": "manston",
+      "campaign": "channel-offensive",
+      "kind": "Movement",
+      "from": "1942-02-04",
+      "to": "1942-02-04",
+      "precision": "day",
+      "text": "825 Naval Air Squadron was sent to Manston from Lee-on-Solent in preparation for the Channel Dash.",
+      "source": "https://www.manstonhistory.org.uk/the-channel-dash-memorial-ramsgate/",
+      "locator": "Ramsgate Channel Dash memorial history, dispatch of 825 NAS, 4 February."
+    },
+    {
+      "field": "manston",
+      "campaign": "channel-offensive",
+      "kind": "Operational use",
+      "from": "1942-02-12",
+      "to": "1942-02-12",
+      "precision": "day",
+      "text": "The Manston-based detachment of 825 Naval Air Squadron flew during Operation Fuller.",
+      "source": "https://www.manstonhistory.org.uk/the-channel-dash-memorial-ramsgate/",
+      "locator": "Ramsgate Channel Dash memorial history, Operation Fuller on 12 February."
+    },
+    {
+      "field": "newchurch",
+      "campaign": "channel-offensive",
+      "kind": "Station",
+      "from": "1943-07-02",
+      "to": "1943-07-02",
+      "precision": "day",
+      "text": "Two Spitfire squadrons of No. 125 Airfield arrived at the landing ground; they flew offensive operations from here.",
+      "source": "https://www.abct.org.uk/airfields/newchurch/",
+      "locator": "History, No. 125 Airfield arrival, 2 July 1943."
+    },
+    {
+      "field": "newchurch",
+      "campaign": "v-weapons",
+      "kind": "Station",
+      "from": "1944-04-01",
+      "to": "1944-04-30",
+      "precision": "window",
+      "text": "No. 150 Airfield arrived with fighters in April. Its Tempests were subsequently assigned to the flying-bomb defence.",
+      "source": "https://www.abct.org.uk/airfields/newchurch/",
+      "locator": "History, No. 150 Airfield arrival in April 1944."
+    },
+    {
+      "field": "newchurch",
+      "campaign": "v-weapons",
+      "kind": "Operational use",
+      "from": "1944-06-01",
+      "to": "1944-06-30",
+      "precision": "window",
+      "text": "Newchurch was assigned to the defence against V-1 flying bombs during June.",
+      "source": "https://newchurchvillage.org/history/newchurch-ww2/advanced-landing-ground/v1/",
+      "locator": "Newchurch parish history, V1s, June 1944."
+    },
+    {
+      "field": "newchurch",
+      "campaign": "v-weapons",
+      "kind": "Field condition",
+      "from": "1944-12-13",
+      "to": "1944-12-13",
+      "precision": "day",
+      "text": "The landing ground was derequisitioned after the fighter wing had left in September.",
+      "source": "https://www.abct.org.uk/airfields/newchurch/",
+      "locator": "History, derequisition, 13 December 1944."
+    },
+    {
+      "field": "tarquinia",
+      "campaign": "italy",
+      "kind": "Operational use",
+      "from": "1944-07-06",
+      "to": "1944-07-06",
+      "precision": "day",
+      "text": "An official U.S. Army photograph records Secretary of War Stimson arriving at Tarquinia airfield.",
+      "source": "https://www.ww2online.org/node/84749",
+      "locator": "National WWII Museum, official caption, Fifth Army photograph MM-5-44-7475, 6 July 1944."
+    },
+    {
+      "field": "tarquinia",
+      "campaign": "dragoon",
+      "kind": "Operational use",
+      "from": "1944-08-15",
+      "to": "1944-08-15",
+      "precision": "day",
+      "text": "The first glider group departed Tarquinia. Fog over the landing area brought most of the group back to the same field.",
+      "source": "https://airborne-museum.org/en/history/the-gliders/",
+      "locator": "Airborne Museum, The gliders, Operation Dragoon, Bluebird and Dove, morning of 15 August."
+    },
+    {
+      "field": "tarrant-rushton",
+      "campaign": "rhineland",
+      "kind": "Operational use",
+      "from": "1945-03-23",
+      "to": "1945-03-23",
+      "precision": "day",
+      "text": "No. 644 Squadron recorded assembly of gliders and tugs on the runway before Varsity.",
+      "source": "https://www.pegasusarchive.org/varsity/war_644sqn.htm",
+      "locator": "No. 644 Squadron operations record, Tarrant Rushton, 23 March."
+    },
+    {
+      "field": "tarrant-rushton",
+      "campaign": "rhineland",
+      "kind": "Operational use",
+      "from": "1945-03-24",
+      "to": "1945-03-24",
+      "precision": "day",
+      "text": "Tugs and gliders took off from Tarrant Rushton for the Rhine crossing.",
+      "source": "https://www.pegasusarchive.org/varsity/war_644sqn.htm",
+      "locator": "No. 644 Squadron operations record, Tarrant Rushton, 24 March."
+    },
+    {
+      "field": "scampton",
+      "campaign": "bomber-command",
+      "kind": "Station",
+      "from": "1943-03-21",
+      "to": "1943-03-21",
+      "precision": "day",
+      "text": "No. 617 Squadron formed at RAF Scampton.",
+      "source": "https://www.raf.mod.uk/display-teams/battle-of-britain-memorial-flight/news/battle-of-britain-memorial-flight-take-to-the-skies-for-the-80th-anniversary-of-operation-chastise/",
+      "locator": "RAF BBMF anniversary account, formation date of No. 617 Squadron."
+    },
+    {
+      "field": "scampton",
+      "campaign": "bomber-command",
+      "kind": "Operational use",
+      "from": "1943-05-16",
+      "to": "1943-05-16",
+      "precision": "day",
+      "text": "The Lancasters used for Operation Chastise departed Scampton on the evening of 16 May.",
+      "source": "https://warhistory.org/article/guy-gibson-legend-of-the-dam-busters",
+      "locator": "Dam Busters account, departure of the Lancaster formations from Scampton."
+    },
+    {
+      "field": "vannes",
+      "campaign": "blitz",
+      "kind": "Station",
+      "from": "1940-11-14",
+      "to": "1940-11-14",
+      "precision": "day",
+      "text": "The RAF official history identifies Vannes as the base of KGr 100 in its discussion of the Coventry raid.",
+      "source": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/rise-and-fall-of-the-german-air-force-1933-1945/",
+      "locator": "The Rise and Fall of the German Air Force, PDF p. 115, Coventry, 14 November 1940."
+    },
+    {
+      "field": "waalhaven",
+      "campaign": "france1940",
+      "kind": "Captured",
+      "from": "1940-05-10",
+      "to": "1940-05-10",
+      "precision": "day",
+      "text": "German airborne troops captured Waalhaven.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Netherlands.pdf",
+      "locator": "de Zeng, Rotterdam-Waalhaven, History, 10 May 1940."
+    },
+    {
+      "field": "waalhaven",
+      "campaign": "france1940",
+      "kind": "Construction",
+      "from": "1940-06-01",
+      "to": "1940-06-30",
+      "precision": "window",
+      "text": "The Luftwaffe enlarged and improved the landing ground during June.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Netherlands.pdf",
+      "locator": "de Zeng, Rotterdam-Waalhaven, History, June 1940."
+    },
+    {
+      "field": "waalhaven",
+      "campaign": "france1940",
+      "kind": "Station",
+      "from": "1940-06-26",
+      "to": "1940-06-26",
+      "precision": "day",
+      "text": "The first German operational fighter unit arrived.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Netherlands.pdf",
+      "locator": "de Zeng, Rotterdam-Waalhaven, History, 26 June 1940."
+    },
+    {
+      "field": "schiphol",
+      "campaign": "france1940",
+      "kind": "Field condition",
+      "from": "1940-05-10",
+      "to": "1940-05-13",
+      "precision": "window",
+      "text": "Air attacks caused extensive damage during the opening days of the invasion. The source describes the period together.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Netherlands.pdf",
+      "locator": "de Zeng, Amsterdam-Schiphol, History, 10–13 May 1940."
+    },
+    {
+      "field": "woensdrecht",
+      "campaign": "scheldt",
+      "kind": "Captured",
+      "from": "1944-10-21",
+      "to": "1944-10-21",
+      "precision": "approximate",
+      "text": "The gazetteer places Allied capture of the field at approximately 21 October.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Netherlands.pdf",
+      "locator": "de Zeng, Woensdrecht, PDF p. 31, Remarks, “on or about” 21 October."
+    },
+    {
+      "field": "woensdrecht",
+      "campaign": "france1940",
+      "kind": "Captured",
+      "from": "1940-05-14",
+      "to": "1940-05-14",
+      "precision": "day",
+      "text": "German troops took Woensdrecht and it was used as a fighter field.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Netherlands.pdf",
+      "locator": "de Zeng, Woensdrecht, PDF p. 31, History, 14 May."
+    },
+    {
+      "field": "dreux",
+      "campaign": "ardennes",
+      "kind": "Operational use",
+      "from": "1944-12-23",
+      "to": "1944-12-23",
+      "precision": "day",
+      "text": "C-47 transports of the 441st Troop Carrier Group left Dreux to carry supplies to Bastogne.",
+      "source": "https://www.ww2gp.org/ardennes/ardennesairsupplies.php",
+      "locator": "National WWII Glider Pilot Association, Bastogne resupply chronology, 23 December."
+    },
+    {
+      "field": "davis-fr-conches",
+      "campaign": "western-missions",
+      "kind": "Field condition",
+      "from": "1944-06-02",
+      "to": "1944-06-02",
+      "precision": "day",
+      "text": "The station reported that the landing and taxi surfaces were unserviceable after the attack.",
+      "source": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "locator": "de Zeng, Conches, Remarks, dated German airfield report 1944-06-02."
+    },
+    {
+      "field": "davis-fr-conches",
+      "campaign": "western-missions",
+      "kind": "Field condition",
+      "from": "1944-06-11",
+      "to": "1944-06-11",
+      "precision": "day",
+      "text": "The German return again described the runways and landing area as unserviceable following attacks on 10 and 11 June.",
+      "source": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "locator": "de Zeng, Conches, Remarks, dated German airfield report 1944-06-11."
+    },
+    {
+      "field": "davis-fr-laon-athies",
+      "campaign": "western-missions",
+      "kind": "Field condition",
+      "from": "1944-06-28",
+      "to": "1944-06-28",
+      "precision": "day",
+      "text": "The station reported the field unserviceable following that morning’s attack.",
+      "source": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "locator": "de Zeng, Laon-Athies, Remarks, dated German airfield report 1944-06-28."
+    },
+    {
+      "field": "driffield",
+      "campaign": "britain",
+      "kind": "Attack",
+      "from": "1940-08-15",
+      "to": "1940-08-15",
+      "precision": "day",
+      "text": "A daylight raid damaged buildings and aircraft at RAF Driffield in Yorkshire.",
+      "source": "https://www.raf-driffield.co.uk/august-1940",
+      "locator": "RAF Driffield historical collection, August 1940, raid on the airfield on 15 August."
+    },
+    {
+      "field": "driffield",
+      "campaign": "bomber-command",
+      "kind": "Station",
+      "from": "1941-04-01",
+      "to": "1941-04-30",
+      "precision": "window",
+      "text": "After repairs, No. 4 Group resumed Bomber Command operations from Driffield in April.",
+      "source": "https://www.raf-driffield.co.uk/history",
+      "locator": "RAF Driffield history, wartime chronology, April 1941."
+    },
+    {
+      "field": "croydon",
+      "campaign": "britain",
+      "kind": "Operational use",
+      "from": "1940-09-07",
+      "to": "1940-09-07",
+      "precision": "day",
+      "text": "No. 79 Squadron’s operational record identifies Croydon as the station from which its aircraft left that afternoon.",
+      "source": "https://wingleader.co.uk/wp-content/uploads/2023/04/BofBCAV11sample-pages.pdf",
+      "locator": "7 September 1940, contemporary accounts, 79 Squadron operations record book, 17.55."
+    },
+    {
+      "field": "northolt",
+      "campaign": "britain",
+      "kind": "Operational use",
+      "from": "1940-09-07",
+      "to": "1940-09-07",
+      "precision": "day",
+      "text": "The squadron intelligence reports record Hurricane departures from Northolt during the fighting over southern England.",
+      "source": "https://wingleader.co.uk/wp-content/uploads/2023/04/BofBCAV11sample-pages.pdf",
+      "locator": "7 September 1940, contemporary accounts, No. 1 RCAF and No. 1 RAF intelligence reports."
+    },
+    {
+      "field": "lajes",
+      "campaign": "atlantic",
+      "kind": "Operational use",
+      "from": "1943-12-09",
+      "to": "1943-12-09",
+      "precision": "day",
+      "text": "The first US bomber ferried through the Azores landed at Lagens. This is a ferry movement.",
+      "source": "https://www.ibiblio.org/hyperwar/AAF/VII/AAF-VII-3.html",
+      "locator": "Craven and Cate, AAF in World War II, VII, ch. 3, Lagens, 9 December 1943, n. 100."
+    },
+    {
+      "field": "twente",
+      "campaign": "bodenplatte",
+      "kind": "Movement",
+      "from": "1945-01-14",
+      "to": "1945-01-14",
+      "precision": "day",
+      "text": "I./JG 1 left Twente for the Eastern Front. NIMH describes further losses during the move. These fall outside the 1 January tally.",
+      "source": "https://www.nimh.nl/militaire-geschiedenis-van-nederland/webthemas/bevrijding-van-nederland-1944-1945/achtergronden/jagdgeschwader-1-twente/na-market-garden",
+      "locator": "Twente departure paragraphs"
+    },
+    {
+      "field": "eindhoven",
+      "campaign": "bodenplatte",
+      "kind": "Attack",
+      "from": "1944-12-17",
+      "to": "1944-12-17",
+      "precision": "day",
+      "text": "No. 83 Group airfields, including Eindhoven and Volkel, faced German air attacks. These earlier raids are distinct from Bodenplatte.",
+      "source": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/ground-based-air-defences/",
+      "locator": "p. 99, note 30"
+    },
+    {
+      "field": "volkel",
+      "campaign": "bodenplatte",
+      "kind": "Attack",
+      "from": "1944-12-17",
+      "to": "1944-12-17",
+      "precision": "day",
+      "text": "No. 83 Group airfields, including Eindhoven and Volkel, faced German air attacks. These earlier raids are distinct from Bodenplatte.",
+      "source": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/ground-based-air-defences/",
+      "locator": "p. 99, note 30"
+    }
+  ]
+}

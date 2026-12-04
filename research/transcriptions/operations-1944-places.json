@@ -1,0 +1,2458 @@
+{
+  "source": "GeoNames, populated places (cities15000), retrieved 4 December 2026",
+  "url": "https://download.geonames.org/export/dump/cities15000.zip",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "coordinateScope": "City vicinity, rounded to the nearest tenth of a degree. Source labels retain the original printed or transcribed place name.",
+  "places": [
+    {
+      "id": "2988507",
+      "town": "Paris",
+      "country": "FR",
+      "lat": 48.9,
+      "lng": 2.3,
+      "labels": [
+        "Paris",
+        "Paris (La Chapelle) (railway centre)"
+      ]
+    },
+    {
+      "id": "3029241",
+      "town": "Caen",
+      "country": "FR",
+      "lat": 49.2,
+      "lng": -0.4,
+      "labels": [
+        "Caen",
+        "Caen/Carpiquet",
+        "Caen/Carpiquet (A/F)"
+      ]
+    },
+    {
+      "id": "2972191",
+      "town": "Tours",
+      "country": "FR",
+      "lat": 47.4,
+      "lng": 0.7,
+      "labels": [
+        "Tours",
+        "Tours ( &quot; &quot; )",
+        "Tours (\" \" )",
+        "Tours (railway centre)"
+      ]
+    },
+    {
+      "id": "2984114",
+      "town": "Reims",
+      "country": "FR",
+      "lat": 49.3,
+      "lng": 4.0,
+      "labels": [
+        "Reims",
+        "Rheims",
+        "Rheims (railway centre)"
+      ]
+    },
+    {
+      "id": "2982652",
+      "town": "Rouen",
+      "country": "FR",
+      "lat": 49.4,
+      "lng": 1.1,
+      "labels": [
+        "Rouen",
+        "Rouen (railway centre)"
+      ]
+    },
+    {
+      "id": "3026467",
+      "town": "Chartres",
+      "country": "FR",
+      "lat": 48.4,
+      "lng": 1.5,
+      "labels": [
+        "Chartres"
+      ]
+    },
+    {
+      "id": "2990969",
+      "town": "Nantes",
+      "country": "FR",
+      "lat": 47.2,
+      "lng": -1.6,
+      "labels": [
+        "Nantes",
+        "Nantes (railway centre)"
+      ]
+    },
+    {
+      "id": "2983990",
+      "town": "Rennes",
+      "country": "FR",
+      "lat": 48.1,
+      "lng": -1.7,
+      "labels": [
+        "Rennes",
+        "Rennes (A/F)",
+        "Rennes (Railway centre)"
+      ]
+    },
+    {
+      "id": "3003603",
+      "town": "Le Mans",
+      "country": "FR",
+      "lat": 48.0,
+      "lng": 0.2,
+      "labels": [
+        "Le Mans",
+        "Le Mans (Railway centre)",
+        "Le Mans (railway centre)"
+      ]
+    },
+    {
+      "id": "3037854",
+      "town": "Amiens",
+      "country": "FR",
+      "lat": 49.9,
+      "lng": 2.3,
+      "labels": [
+        "Amiens",
+        "Amiens (Longueau) (railway centre)",
+        "Amiens (St. Roch) (railway centre)",
+        "Amiens (railway centre)"
+      ]
+    },
+    {
+      "id": "2997577",
+      "town": "Lorient",
+      "country": "FR",
+      "lat": 47.7,
+      "lng": -3.4,
+      "labels": [
+        "Lorient"
+      ]
+    },
+    {
+      "id": "3030300",
+      "town": "Brest",
+      "country": "FR",
+      "lat": 48.4,
+      "lng": -4.5,
+      "labels": [
+        "Brest"
+      ]
+    },
+    {
+      "id": "3026285",
+      "town": "Châteaudun",
+      "country": "FR",
+      "lat": 48.1,
+      "lng": 1.3,
+      "labels": [
+        "Chateaudun",
+        "Chateaudun (A/F)",
+        "Chateaudun (Railway centre)",
+        "Chateaudun (ammo dump)"
+      ]
+    },
+    {
+      "id": "2994160",
+      "town": "Metz",
+      "country": "FR",
+      "lat": 49.1,
+      "lng": 6.2,
+      "labels": [
+        "Metz",
+        "Metz (railway centre)"
+      ]
+    },
+    {
+      "id": "3029030",
+      "town": "Cambrai",
+      "country": "FR",
+      "lat": 50.2,
+      "lng": 3.2,
+      "labels": [
+        "Cambrai",
+        "Cambrai (railway centre)"
+      ]
+    },
+    {
+      "id": "3022610",
+      "town": "Creil",
+      "country": "FR",
+      "lat": 49.3,
+      "lng": 2.5,
+      "labels": [
+        "Creil"
+      ]
+    },
+    {
+      "id": "2978758",
+      "town": "Saint-Lô",
+      "country": "FR",
+      "lat": 49.1,
+      "lng": -1.1,
+      "labels": [
+        "Saint-Lô"
+      ]
+    },
+    {
+      "id": "2994651",
+      "town": "Melun",
+      "country": "FR",
+      "lat": 48.5,
+      "lng": 2.7,
+      "labels": [
+        "Melun"
+      ]
+    },
+    {
+      "id": "3007477",
+      "town": "Laon",
+      "country": "FR",
+      "lat": 49.6,
+      "lng": 3.6,
+      "labels": [
+        "Laon",
+        "Laon ( \" \" )",
+        "Laon (railway centre)",
+        "Laon/Athies",
+        "Laon/Couvron"
+      ]
+    },
+    {
+      "id": "3031582",
+      "town": "Bordeaux",
+      "country": "FR",
+      "lat": 44.8,
+      "lng": -0.6,
+      "labels": [
+        "Bordeaux"
+      ]
+    },
+    {
+      "id": "3025466",
+      "town": "Cherbourg",
+      "country": "FR",
+      "lat": 49.6,
+      "lng": -1.6,
+      "labels": [
+        "Cherbourg"
+      ]
+    },
+    {
+      "id": "3021372",
+      "town": "Dijon",
+      "country": "FR",
+      "lat": 47.3,
+      "lng": 5.0,
+      "labels": [
+        "Dijon"
+      ]
+    },
+    {
+      "id": "3038789",
+      "town": "Abbeville",
+      "country": "FR",
+      "lat": 50.1,
+      "lng": 1.8,
+      "labels": [
+        "Abbeville",
+        "Abbeville/Drucat"
+      ]
+    },
+    {
+      "id": "3019459",
+      "town": "Étampes",
+      "country": "FR",
+      "lat": 48.4,
+      "lng": 2.2,
+      "labels": [
+        "Etampes",
+        "Etampes (Railway centre)",
+        "Etampes/ Mondesir"
+      ]
+    },
+    {
+      "id": "3019265",
+      "town": "Évreux",
+      "country": "FR",
+      "lat": 49.0,
+      "lng": 1.2,
+      "labels": [
+        "Evreux",
+        "Évreux"
+      ]
+    },
+    {
+      "id": "2998150",
+      "town": "Lisieux",
+      "country": "FR",
+      "lat": 49.1,
+      "lng": 0.2,
+      "labels": [
+        "Lisieux",
+        "Lisieux (Railway centre)"
+      ]
+    },
+    {
+      "id": "2998286",
+      "town": "Limoges",
+      "country": "FR",
+      "lat": 45.8,
+      "lng": 1.2,
+      "labels": [
+        "Limoges",
+        "Limoges ( \" \" )"
+      ]
+    },
+    {
+      "id": "2972315",
+      "town": "Toulouse",
+      "country": "FR",
+      "lat": 43.6,
+      "lng": 1.4,
+      "labels": [
+        "Toulouse",
+        "Toulouse ( &quot; &quot; )"
+      ]
+    },
+    {
+      "id": "3037598",
+      "town": "Angoulême",
+      "country": "FR",
+      "lat": 45.6,
+      "lng": 0.2,
+      "labels": [
+        "Angouleme"
+      ]
+    },
+    {
+      "id": "2996944",
+      "town": "Lyon",
+      "country": "FR",
+      "lat": 45.7,
+      "lng": 4.8,
+      "labels": [
+        "Lyon/Venissieux, France rail yards (368 tons)",
+        "Lyons"
+      ]
+    },
+    {
+      "id": "2972328",
+      "town": "Toulon",
+      "country": "FR",
+      "lat": 43.1,
+      "lng": 5.9,
+      "labels": [
+        "Toulon, France",
+        "Toulon, France Docks and shipping",
+        "Toulon, France Harbor Area (573 heavies dropped 1,312 tons)"
+      ]
+    },
+    {
+      "id": "3036784",
+      "town": "Arras",
+      "country": "FR",
+      "lat": 50.3,
+      "lng": 2.8,
+      "labels": [
+        "Arras"
+      ]
+    },
+    {
+      "id": "2998324",
+      "town": "Lille",
+      "country": "FR",
+      "lat": 50.6,
+      "lng": 3.1,
+      "labels": [
+        "Lille (railway centre)",
+        "Lille/Vendeville"
+      ]
+    },
+    {
+      "id": "2989317",
+      "town": "Orléans",
+      "country": "FR",
+      "lat": 47.9,
+      "lng": 1.9,
+      "labels": [
+        "Orleans",
+        "Orleans (railway centre)",
+        "Orleans/Bricy",
+        "Orléans"
+      ]
+    },
+    {
+      "id": "2969679",
+      "town": "Versailles",
+      "country": "FR",
+      "lat": 48.8,
+      "lng": 2.1,
+      "labels": [
+        "Versailles/Matelots (Railway centre)",
+        "Versailles/Matelots (railway centre)"
+      ]
+    },
+    {
+      "id": "3003093",
+      "town": "Lens",
+      "country": "FR",
+      "lat": 50.4,
+      "lng": 2.8,
+      "labels": [
+        "Lens",
+        "Lens (railway centre)"
+      ]
+    },
+    {
+      "id": "3029162",
+      "town": "Calais",
+      "country": "FR",
+      "lat": 51.0,
+      "lng": 1.9,
+      "labels": [
+        "Calais (Bty)"
+      ]
+    },
+    {
+      "id": "3005866",
+      "town": "Laval",
+      "country": "FR",
+      "lat": 48.1,
+      "lng": -0.8,
+      "labels": [
+        "Laval",
+        "Laval (Railway centre)",
+        "Laval (railway centre)"
+      ]
+    },
+    {
+      "id": "3038230",
+      "town": "Alençon",
+      "country": "FR",
+      "lat": 48.4,
+      "lng": 0.1,
+      "labels": [
+        "Alencon (Railway centre)"
+      ]
+    },
+    {
+      "id": "3020810",
+      "town": "Dreux",
+      "country": "FR",
+      "lat": 48.7,
+      "lng": 1.4,
+      "labels": [
+        "Dreux",
+        "Dreux (railway centre)"
+      ]
+    },
+    {
+      "id": "3037051",
+      "town": "Argentan",
+      "country": "FR",
+      "lat": 48.7,
+      "lng": -0.0,
+      "labels": [
+        "Argentan"
+      ]
+    },
+    {
+      "id": "2977295",
+      "town": "Saint-Quentin",
+      "country": "FR",
+      "lat": 49.8,
+      "lng": 3.3,
+      "labels": [
+        "Saint-Quentin"
+      ]
+    },
+    {
+      "id": "3034006",
+      "town": "Beauvais",
+      "country": "FR",
+      "lat": 49.4,
+      "lng": 2.1,
+      "labels": [
+        "Beauvais"
+      ]
+    },
+    {
+      "id": "2971549",
+      "town": "Troyes",
+      "country": "FR",
+      "lat": 48.3,
+      "lng": 4.1,
+      "labels": [
+        "Troyes"
+      ]
+    },
+    {
+      "id": "2990999",
+      "town": "Nancy",
+      "country": "FR",
+      "lat": 48.7,
+      "lng": 6.2,
+      "labels": [
+        "Nancy/Essey"
+      ]
+    },
+    {
+      "id": "2991214",
+      "town": "Mulhouse",
+      "country": "FR",
+      "lat": 47.8,
+      "lng": 7.3,
+      "labels": [
+        "Mulhouse"
+      ]
+    },
+    {
+      "id": "2973783",
+      "town": "Strasbourg",
+      "country": "FR",
+      "lat": 48.6,
+      "lng": 7.7,
+      "labels": [
+        "Strasbourg",
+        "Strasbourg/Meinau"
+      ]
+    },
+    {
+      "id": "3003796",
+      "town": "Le Havre",
+      "country": "FR",
+      "lat": 49.5,
+      "lng": 0.1,
+      "labels": [
+        "Le Havre",
+        "Le Havre (shipping)"
+      ]
+    },
+    {
+      "id": "2986495",
+      "town": "Poitiers",
+      "country": "FR",
+      "lat": 46.6,
+      "lng": 0.3,
+      "labels": [
+        "Poitiers"
+      ]
+    },
+    {
+      "id": "3024635",
+      "town": "Clermont-Ferrand",
+      "country": "FR",
+      "lat": 45.8,
+      "lng": 3.1,
+      "labels": [
+        "Clermont-Ferrand"
+      ]
+    },
+    {
+      "id": "2980291",
+      "town": "Saint-Étienne",
+      "country": "FR",
+      "lat": 45.4,
+      "lng": 4.4,
+      "labels": [
+        "St. Etienne, France rail yards (440 tons)"
+      ]
+    },
+    {
+      "id": "3031005",
+      "town": "Bourges",
+      "country": "FR",
+      "lat": 47.1,
+      "lng": 2.4,
+      "labels": [
+        "Bourges"
+      ]
+    },
+    {
+      "id": "2992166",
+      "town": "Montpellier",
+      "country": "FR",
+      "lat": 43.6,
+      "lng": 3.9,
+      "labels": [
+        "Montpellier, France airfield",
+        "Montpellier, France airfield (263 tons)"
+      ]
+    },
+    {
+      "id": "2977845",
+      "town": "Saint-Omer",
+      "country": "FR",
+      "lat": 50.7,
+      "lng": 2.3,
+      "labels": [
+        "St. Omer"
+      ]
+    },
+    {
+      "id": "2971041",
+      "town": "Valenciennes",
+      "country": "FR",
+      "lat": 50.4,
+      "lng": 3.5,
+      "labels": [
+        "Valenciennes",
+        "Valenciennes (railway centre)"
+      ]
+    },
+    {
+      "id": "3018339",
+      "town": "Flers",
+      "country": "FR",
+      "lat": 48.7,
+      "lng": -0.6,
+      "labels": [
+        "Flers (Railway centre)"
+      ]
+    },
+    {
+      "id": "3033391",
+      "town": "Bergerac",
+      "country": "FR",
+      "lat": 44.9,
+      "lng": 0.5,
+      "labels": [
+        "Bergerac (A/C factory)"
+      ]
+    },
+    {
+      "id": "2974733",
+      "town": "Sète",
+      "country": "FR",
+      "lat": 43.4,
+      "lng": 3.7,
+      "labels": [
+        "Sete, France I/Os",
+        "Sete, France rail yards and I/Os"
+      ]
+    },
+    {
+      "id": "3021411",
+      "town": "Dieppe",
+      "country": "FR",
+      "lat": 49.9,
+      "lng": 1.1,
+      "labels": [
+        "Dieppe (Bty)",
+        "Dieppe/Bernevalle Grnd (Radar Station)"
+      ]
+    },
+    {
+      "id": "3037656",
+      "town": "Angers",
+      "country": "FR",
+      "lat": 47.5,
+      "lng": -0.6,
+      "labels": [
+        "Angers (railway centre)"
+      ]
+    },
+    {
+      "id": "3037543",
+      "town": "Annecy",
+      "country": "FR",
+      "lat": 45.9,
+      "lng": 6.1,
+      "labels": [
+        "Annecy (Ballbearings Works)"
+      ]
+    },
+    {
+      "id": "2972049",
+      "town": "Trappes",
+      "country": "FR",
+      "lat": 48.8,
+      "lng": 2.0,
+      "labels": [
+        "Trappes (railway centre)"
+      ]
+    },
+    {
+      "id": "3017609",
+      "town": "Fougères",
+      "country": "FR",
+      "lat": 48.4,
+      "lng": -1.2,
+      "labels": [
+        "Fougeres (Railway centre)"
+      ]
+    },
+    {
+      "id": "3016321",
+      "town": "Gennevilliers",
+      "country": "FR",
+      "lat": 48.9,
+      "lng": 2.3,
+      "labels": [
+        "Gennevilliers ( &quot; &quot; )"
+      ]
+    },
+    {
+      "id": "2969257",
+      "town": "Vierzon",
+      "country": "FR",
+      "lat": 47.2,
+      "lng": 2.1,
+      "labels": [
+        "Vierzon (railway centre)"
+      ]
+    },
+    {
+      "id": "3038712",
+      "town": "Achères",
+      "country": "FR",
+      "lat": 49.0,
+      "lng": 2.1,
+      "labels": [
+        "Acheres",
+        "Acheres (railway centre)",
+        "Paris (Acheres)",
+        "Paris (Acheres) (Railway centre)",
+        "Paris (Achères, Railway centre)"
+      ]
+    },
+    {
+      "id": "2989297",
+      "town": "Orly",
+      "country": "FR",
+      "lat": 48.7,
+      "lng": 2.4,
+      "labels": [
+        "Orly",
+        "Orly (A/F)"
+      ]
+    },
+    {
+      "id": "3026141",
+      "town": "Châtellerault",
+      "country": "FR",
+      "lat": 46.8,
+      "lng": 0.5,
+      "labels": [
+        "Chattellerault (railway centre)"
+      ]
+    },
+    {
+      "id": "2970203",
+      "town": "Vélizy-Villacoublay",
+      "country": "FR",
+      "lat": 48.8,
+      "lng": 2.2,
+      "labels": [
+        "Villacoublay"
+      ]
+    },
+    {
+      "id": "3247449",
+      "town": "Aachen",
+      "country": "DE",
+      "lat": 50.8,
+      "lng": 6.1,
+      "labels": [
+        "Aachen",
+        "Aachen (railway centre)"
+      ]
+    },
+    {
+      "id": "2950159",
+      "town": "Berlin",
+      "country": "DE",
+      "lat": 52.5,
+      "lng": 13.4,
+      "labels": [
+        "Berlin",
+        "Berlin (Diversion)"
+      ]
+    },
+    {
+      "id": "2911298",
+      "town": "Hamburg",
+      "country": "DE",
+      "lat": 53.6,
+      "lng": 10.0,
+      "labels": [
+        "Hamburg"
+      ]
+    },
+    {
+      "id": "2934691",
+      "town": "Duisburg",
+      "country": "DE",
+      "lat": 51.4,
+      "lng": 6.8,
+      "labels": [
+        "Duisburg",
+        "Duisburg (Hamborn)",
+        "Duisburg /Hamborn",
+        "Duisburg /Rheinhausen",
+        "Duisburg area",
+        "Duisburg-Hamborn",
+        "Duisburg-Rheinhausen",
+        "Duisburg/Hamborn",
+        "Duisburg/Rheinhausen",
+        "Duisburg/Rheinhausen (Krupps)",
+        "Duisburg/Ruhrort"
+      ]
+    },
+    {
+      "id": "2886242",
+      "town": "Köln",
+      "country": "DE",
+      "lat": 50.9,
+      "lng": 7.0,
+      "labels": [
+        "Cologne",
+        "Cologne (railway centre)",
+        "Cologne/Eifeltor"
+      ]
+    },
+    {
+      "id": "2935517",
+      "town": "Dortmund",
+      "country": "DE",
+      "lat": 51.5,
+      "lng": 7.5,
+      "labels": [
+        "Dortmund"
+      ]
+    },
+    {
+      "id": "2831580",
+      "town": "Solingen",
+      "country": "DE",
+      "lat": 51.2,
+      "lng": 7.1,
+      "labels": [
+        "Solingen",
+        "Solingen (Engineering Works)",
+        "Solingen Area"
+      ]
+    },
+    {
+      "id": "2886946",
+      "town": "Koblenz",
+      "country": "DE",
+      "lat": 50.4,
+      "lng": 7.6,
+      "labels": [
+        "Koblenz",
+        "Koblenz/Mosel"
+      ]
+    },
+    {
+      "id": "2884509",
+      "town": "Krefeld",
+      "country": "DE",
+      "lat": 51.3,
+      "lng": 6.6,
+      "labels": [
+        "Krefeld",
+        "Krefeld (Steel Works)",
+        "Krefeld/ Uerdingen (Steel Works)",
+        "Krefeld/Uerdingen (Steel Works)"
+      ]
+    },
+    {
+      "id": "2891122",
+      "town": "Kiel",
+      "country": "DE",
+      "lat": 54.3,
+      "lng": 10.1,
+      "labels": [
+        "Kiel",
+        "Kiel/Krupp"
+      ]
+    },
+    {
+      "id": "2910831",
+      "town": "Hannover",
+      "country": "DE",
+      "lat": 52.4,
+      "lng": 9.7,
+      "labels": [
+        "Hannover",
+        "Hanover",
+        "Hanover (Diversion)"
+      ]
+    },
+    {
+      "id": "2860410",
+      "town": "Oberhausen",
+      "country": "DE",
+      "lat": 51.5,
+      "lng": 6.9,
+      "labels": [
+        "Oberhausen"
+      ]
+    },
+    {
+      "id": "2934246",
+      "town": "Düsseldorf",
+      "country": "DE",
+      "lat": 51.2,
+      "lng": 6.8,
+      "labels": [
+        "Dusseldorf",
+        "Dusseldorf (railway centre)",
+        "Dusseldorf/Dorendorf",
+        "Dusseldorf/Rath",
+        "Dusseldorf/Rath ) / Dusseldorf/Derendorf )"
+      ]
+    },
+    {
+      "id": "2945024",
+      "town": "Braunschweig",
+      "country": "DE",
+      "lat": 52.3,
+      "lng": 10.5,
+      "labels": [
+        "Brunswick"
+      ]
+    },
+    {
+      "id": "2873891",
+      "town": "Mannheim",
+      "country": "DE",
+      "lat": 49.5,
+      "lng": 8.5,
+      "labels": [
+        "Mannheim"
+      ]
+    },
+    {
+      "id": "2879139",
+      "town": "Leipzig",
+      "country": "DE",
+      "lat": 51.3,
+      "lng": 12.4,
+      "labels": [
+        "Leipzig",
+        "Leipzig/Abtnaundorf",
+        "Leipzig/DKF",
+        "Leipzig/Englesdorf",
+        "Leipzig/Heiterblick",
+        "Leipzig/Mochau",
+        "Leipzig/Taucha"
+      ]
+    },
+    {
+      "id": "2825297",
+      "town": "Stuttgart",
+      "country": "DE",
+      "lat": 48.8,
+      "lng": 9.2,
+      "labels": [
+        "Stuttgart",
+        "Stuttgart/Bobblingen"
+      ]
+    },
+    {
+      "id": "2834498",
+      "town": "Schweinfurt",
+      "country": "DE",
+      "lat": 50.0,
+      "lng": 10.2,
+      "labels": [
+        "Schweinfurt",
+        "Schweinfurt/VKF 1"
+      ]
+    },
+    {
+      "id": "2954172",
+      "town": "Augsburg",
+      "country": "DE",
+      "lat": 48.4,
+      "lng": 10.9,
+      "labels": [
+        "Augsburg",
+        "Augsburg/Messerschmidt"
+      ]
+    },
+    {
+      "id": "2842647",
+      "town": "Saarbrücken",
+      "country": "DE",
+      "lat": 49.2,
+      "lng": 7.0,
+      "labels": [
+        "Saarbrucken"
+      ]
+    },
+    {
+      "id": "2867714",
+      "town": "Munich",
+      "country": "DE",
+      "lat": 48.1,
+      "lng": 11.6,
+      "labels": [
+        "Munich",
+        "Munich Diversion",
+        "Munich, Germany airfield",
+        "Munich, Germany industrial area and airfield",
+        "Munich, Germany industrial area, Ord Depot, etc.",
+        "Munich, Germany rail yards and Industry",
+        "Munich/BMW",
+        "Munich/Oberweissinfeld"
+      ]
+    },
+    {
+      "id": "2928810",
+      "town": "Essen",
+      "country": "DE",
+      "lat": 51.5,
+      "lng": 7.0,
+      "labels": [
+        "Essen"
+      ]
+    },
+    {
+      "id": "2947416",
+      "town": "Bochum",
+      "country": "DE",
+      "lat": 51.5,
+      "lng": 7.2,
+      "labels": [
+        "Bochum"
+      ]
+    },
+    {
+      "id": "2892518",
+      "town": "Kassel",
+      "country": "DE",
+      "lat": 51.3,
+      "lng": 9.5,
+      "labels": [
+        "Kassel"
+      ]
+    },
+    {
+      "id": "2911240",
+      "town": "Hamm",
+      "country": "DE",
+      "lat": 51.7,
+      "lng": 7.8,
+      "labels": [
+        "Hamm"
+      ]
+    },
+    {
+      "id": "2934486",
+      "town": "Düren",
+      "country": "DE",
+      "lat": 50.8,
+      "lng": 6.5,
+      "labels": [
+        "Duren"
+      ]
+    },
+    {
+      "id": "2912621",
+      "town": "Hagen",
+      "country": "DE",
+      "lat": 51.4,
+      "lng": 7.5,
+      "labels": [
+        "Hagen"
+      ]
+    },
+    {
+      "id": "2805753",
+      "town": "Wuppertal",
+      "country": "DE",
+      "lat": 51.3,
+      "lng": 7.1,
+      "labels": [
+        "Elberfeld",
+        "Wuppertal"
+      ]
+    },
+    {
+      "id": "2856883",
+      "town": "Osnabrück",
+      "country": "DE",
+      "lat": 52.3,
+      "lng": 8.1,
+      "labels": [
+        "Osnabruck"
+      ]
+    },
+    {
+      "id": "2874545",
+      "town": "Magdeburg",
+      "country": "DE",
+      "lat": 52.1,
+      "lng": 11.6,
+      "labels": [
+        "Magdeburg",
+        "Magdeburg (Diversion)",
+        "Magdeburg/Rothensee"
+      ]
+    },
+    {
+      "id": "2849483",
+      "town": "Regensburg",
+      "country": "DE",
+      "lat": 49.0,
+      "lng": 12.1,
+      "labels": [
+        "Regensburg",
+        "Regensburg, Germany aircraft industry",
+        "Regensburg, Germany industrial area",
+        "Regensburg-Obertraubling",
+        "Regensburg/Ober-Traubling",
+        "Regensburg/Prufening"
+      ]
+    },
+    {
+      "id": "2955168",
+      "town": "Aschersleben",
+      "country": "DE",
+      "lat": 51.8,
+      "lng": 11.5,
+      "labels": [
+        "Aschersleben"
+      ]
+    },
+    {
+      "id": "2844588",
+      "town": "Rostock",
+      "country": "DE",
+      "lat": 54.1,
+      "lng": 12.1,
+      "labels": [
+        "Rostock"
+      ]
+    },
+    {
+      "id": "2875376",
+      "town": "Ludwigshafen am Rhein",
+      "country": "DE",
+      "lat": 49.5,
+      "lng": 8.4,
+      "labels": [
+        "Ludwigshafen",
+        "Ludwigshafen/I. G. Farben"
+      ]
+    },
+    {
+      "id": "2924585",
+      "town": "Friedrichshafen",
+      "country": "DE",
+      "lat": 47.7,
+      "lng": 9.5,
+      "labels": [
+        "Friedrichshafen"
+      ]
+    },
+    {
+      "id": "2871736",
+      "town": "Merseburg",
+      "country": "DE",
+      "lat": 51.4,
+      "lng": 12.0,
+      "labels": [
+        "Merseburg"
+      ]
+    },
+    {
+      "id": "2856930",
+      "town": "Oschersleben",
+      "country": "DE",
+      "lat": 52.0,
+      "lng": 11.2,
+      "labels": [
+        "Oschersleben"
+      ]
+    },
+    {
+      "id": "2805761",
+      "town": "Wunstorf",
+      "country": "DE",
+      "lat": 52.4,
+      "lng": 9.4,
+      "labels": [
+        "Wunstorf"
+      ]
+    },
+    {
+      "id": "2937317",
+      "town": "Diepholz",
+      "country": "DE",
+      "lat": 52.6,
+      "lng": 8.4,
+      "labels": [
+        "Diepholz"
+      ]
+    },
+    {
+      "id": "2803560",
+      "town": "Zwickau",
+      "country": "DE",
+      "lat": 50.7,
+      "lng": 12.5,
+      "labels": [
+        "Zwickau"
+      ]
+    },
+    {
+      "id": "2804922",
+      "town": "Zeitz",
+      "country": "DE",
+      "lat": 51.0,
+      "lng": 12.1,
+      "labels": [
+        "Zeitz"
+      ]
+    },
+    {
+      "id": "2937959",
+      "town": "Dessau",
+      "country": "DE",
+      "lat": 51.8,
+      "lng": 12.2,
+      "labels": [
+        "Dessau"
+      ]
+    },
+    {
+      "id": "2950073",
+      "town": "Bernburg",
+      "country": "DE",
+      "lat": 51.8,
+      "lng": 11.7,
+      "labels": [
+        "Bernburg"
+      ]
+    },
+    {
+      "id": "2918752",
+      "town": "Gotha",
+      "country": "DE",
+      "lat": 50.9,
+      "lng": 10.7,
+      "labels": [
+        "Gotha"
+      ]
+    },
+    {
+      "id": "2944388",
+      "town": "Bremen",
+      "country": "DE",
+      "lat": 53.1,
+      "lng": 8.8,
+      "labels": [
+        "Bremen",
+        "Bremen/Oslebshausen"
+      ]
+    },
+    {
+      "id": "2930596",
+      "town": "Emden",
+      "country": "DE",
+      "lat": 53.4,
+      "lng": 7.2,
+      "labels": [
+        "Emden"
+      ]
+    },
+    {
+      "id": "2808720",
+      "town": "Wilhelmshaven",
+      "country": "DE",
+      "lat": 53.5,
+      "lng": 8.1,
+      "labels": [
+        "Wilhelmshaven"
+      ]
+    },
+    {
+      "id": "2925535",
+      "town": "Frankfurt (Oder)",
+      "country": "DE",
+      "lat": 52.3,
+      "lng": 14.6,
+      "labels": [
+        "Frankfurt-Am-Oder (Diversion)"
+      ]
+    },
+    {
+      "id": "2809346",
+      "town": "Wiesbaden",
+      "country": "DE",
+      "lat": 50.1,
+      "lng": 8.2,
+      "labels": [
+        "Wiesbaden"
+      ]
+    },
+    {
+      "id": "2938913",
+      "town": "Darmstadt",
+      "country": "DE",
+      "lat": 49.9,
+      "lng": 8.7,
+      "labels": [
+        "Darmstadt",
+        "Darmstadt/Merck"
+      ]
+    },
+    {
+      "id": "2907669",
+      "town": "Heilbronn",
+      "country": "DE",
+      "lat": 49.1,
+      "lng": 9.2,
+      "labels": [
+        "Heilbronn"
+      ]
+    },
+    {
+      "id": "2892794",
+      "town": "Karlsruhe",
+      "country": "DE",
+      "lat": 49.0,
+      "lng": 8.4,
+      "labels": [
+        "Karlsruhe"
+      ]
+    },
+    {
+      "id": "2805615",
+      "town": "Würzburg",
+      "country": "DE",
+      "lat": 49.8,
+      "lng": 10.0,
+      "labels": [
+        "Wurzburg"
+      ]
+    },
+    {
+      "id": "2949186",
+      "town": "Bielefeld",
+      "country": "DE",
+      "lat": 52.0,
+      "lng": 8.5,
+      "labels": [
+        "Bielefeld"
+      ]
+    },
+    {
+      "id": "2867543",
+      "town": "Münster",
+      "country": "DE",
+      "lat": 52.0,
+      "lng": 7.6,
+      "labels": [
+        "Munster/Handorf"
+      ]
+    },
+    {
+      "id": "2921466",
+      "town": "Gelsenkirchen",
+      "country": "DE",
+      "lat": 51.5,
+      "lng": 7.1,
+      "labels": [
+        "Gelsenkirchen",
+        "Gelsenkirchen (Buer) (oil)",
+        "Gelsenkirchen (Nordstern) (Oil)",
+        "Gelsenkirchen (Oil)",
+        "Gelsenkirchen (oil)"
+      ]
+    },
+    {
+      "id": "2904789",
+      "town": "Hildesheim",
+      "country": "DE",
+      "lat": 52.2,
+      "lng": 10.0,
+      "labels": [
+        "Hildesheim"
+      ]
+    },
+    {
+      "id": "2918632",
+      "town": "Göttingen",
+      "country": "DE",
+      "lat": 51.5,
+      "lng": 9.9,
+      "labels": [
+        "Göttingen"
+      ]
+    },
+    {
+      "id": "2929670",
+      "town": "Erfurt",
+      "country": "DE",
+      "lat": 51.0,
+      "lng": 11.0,
+      "labels": [
+        "Erfurt/Bindersleben",
+        "Erfurt/Nord"
+      ]
+    },
+    {
+      "id": "2921232",
+      "town": "Gera",
+      "country": "DE",
+      "lat": 50.9,
+      "lng": 12.1,
+      "labels": [
+        "Gera"
+      ]
+    },
+    {
+      "id": "2939811",
+      "town": "Cottbus",
+      "country": "DE",
+      "lat": 51.8,
+      "lng": 14.3,
+      "labels": [
+        "Cottbus"
+      ]
+    },
+    {
+      "id": "2940132",
+      "town": "Chemnitz",
+      "country": "DE",
+      "lat": 50.8,
+      "lng": 12.9,
+      "labels": [
+        "Chemnitz/Wanderer"
+      ]
+    },
+    {
+      "id": "2923822",
+      "town": "Fulda",
+      "country": "DE",
+      "lat": 50.6,
+      "lng": 9.7,
+      "labels": [
+        "Fulda"
+      ]
+    },
+    {
+      "id": "2820256",
+      "town": "Ulm",
+      "country": "DE",
+      "lat": 48.4,
+      "lng": 10.0,
+      "labels": [
+        "Ulm"
+      ]
+    },
+    {
+      "id": "2872225",
+      "town": "Meiningen",
+      "country": "DE",
+      "lat": 50.6,
+      "lng": 10.4,
+      "labels": [
+        "Meiningen"
+      ]
+    },
+    {
+      "id": "2826287",
+      "town": "Stralsund",
+      "country": "DE",
+      "lat": 54.3,
+      "lng": 13.1,
+      "labels": [
+        "Stralsund"
+      ]
+    },
+    {
+      "id": "2878234",
+      "town": "Leverkusen",
+      "country": "DE",
+      "lat": 51.0,
+      "lng": 7.0,
+      "labels": [
+        "Leverkusen",
+        "Leverkusen (Chemical Works)"
+      ]
+    },
+    {
+      "id": "2807363",
+      "town": "Witten",
+      "country": "DE",
+      "lat": 51.4,
+      "lng": 7.4,
+      "labels": [
+        "Witten (Steel Works)"
+      ]
+    },
+    {
+      "id": "2810612",
+      "town": "Wesseling",
+      "country": "DE",
+      "lat": 50.8,
+      "lng": 7.0,
+      "labels": [
+        "Wesseling (oil)"
+      ]
+    },
+    {
+      "id": "2805385",
+      "town": "Xanten",
+      "country": "DE",
+      "lat": 51.7,
+      "lng": 6.5,
+      "labels": [
+        "Xanten"
+      ]
+    },
+    {
+      "id": "2810678",
+      "town": "Wesel",
+      "country": "DE",
+      "lat": 51.7,
+      "lng": 6.6,
+      "labels": [
+        "Wesel"
+      ]
+    },
+    {
+      "id": "2913366",
+      "town": "Gütersloh",
+      "country": "DE",
+      "lat": 51.9,
+      "lng": 8.4,
+      "labels": [
+        "Gutersloh"
+      ]
+    },
+    {
+      "id": "2869894",
+      "town": "Mönchengladbach",
+      "country": "DE",
+      "lat": 51.2,
+      "lng": 6.4,
+      "labels": [
+        "Munchen Gladbach"
+      ]
+    },
+    {
+      "id": "2834265",
+      "town": "Schwerte",
+      "country": "DE",
+      "lat": 51.4,
+      "lng": 7.6,
+      "labels": [
+        "Schwerte"
+      ]
+    },
+    {
+      "id": "2759794",
+      "town": "Amsterdam",
+      "country": "NL",
+      "lat": 52.4,
+      "lng": 4.9,
+      "labels": [
+        "Amsterdam"
+      ]
+    },
+    {
+      "id": "2747891",
+      "town": "Rotterdam",
+      "country": "NL",
+      "lat": 51.9,
+      "lng": 4.5,
+      "labels": [
+        "Rotterdam"
+      ]
+    },
+    {
+      "id": "2756253",
+      "town": "Eindhoven",
+      "country": "NL",
+      "lat": 51.4,
+      "lng": 5.5,
+      "labels": [
+        "Eindhoven",
+        "Eindhoven (Phillips Works)"
+      ]
+    },
+    {
+      "id": "2751792",
+      "town": "Leeuwarden",
+      "country": "NL",
+      "lat": 53.2,
+      "lng": 5.8,
+      "labels": [
+        "Leeuwarden",
+        "Leeuwarden }"
+      ]
+    },
+    {
+      "id": "2745641",
+      "town": "Venlo",
+      "country": "NL",
+      "lat": 51.4,
+      "lng": 6.2,
+      "labels": [
+        "Venlo",
+        "Venlo }"
+      ]
+    },
+    {
+      "id": "2759661",
+      "town": "Arnhem",
+      "country": "NL",
+      "lat": 52.0,
+      "lng": 5.9,
+      "labels": [
+        "Arnhem"
+      ]
+    },
+    {
+      "id": "2750053",
+      "town": "Nijmegen",
+      "country": "NL",
+      "lat": 51.8,
+      "lng": 5.9,
+      "labels": [
+        "Nijmegen"
+      ]
+    },
+    {
+      "id": "2759899",
+      "town": "Alkmaar",
+      "country": "NL",
+      "lat": 52.6,
+      "lng": 4.7,
+      "labels": [
+        "Alkmaar"
+      ]
+    },
+    {
+      "id": "2756071",
+      "town": "Enschede",
+      "country": "NL",
+      "lat": 52.2,
+      "lng": 6.9,
+      "labels": [
+        "Enschede"
+      ]
+    },
+    {
+      "id": "2800866",
+      "town": "Brussels",
+      "country": "BE",
+      "lat": 50.9,
+      "lng": 4.3,
+      "labels": [
+        "Brussels",
+        "Brussels/Melsbrock",
+        "Brussels/Midi",
+        "Brussels/Schaerbeck",
+        "Brussels/Vilvorde"
+      ]
+    },
+    {
+      "id": "2797656",
+      "town": "Gent",
+      "country": "BE",
+      "lat": 51.0,
+      "lng": 3.7,
+      "labels": [
+        "Ghent",
+        "Ghent (\" \" )",
+        "Ghent (railway centre)"
+      ]
+    },
+    {
+      "id": "2792413",
+      "town": "Liège",
+      "country": "BE",
+      "lat": 50.6,
+      "lng": 5.6,
+      "labels": [
+        "Liege",
+        "Liege/Guillemines",
+        "Liege/Renory"
+      ]
+    },
+    {
+      "id": "2789786",
+      "town": "Ostend",
+      "country": "BE",
+      "lat": 51.2,
+      "lng": 2.9,
+      "labels": [
+        "Ostend"
+      ]
+    },
+    {
+      "id": "2803138",
+      "town": "Antwerp",
+      "country": "BE",
+      "lat": 51.2,
+      "lng": 4.4,
+      "labels": [
+        "Antwerp (Motor plant)"
+      ]
+    },
+    {
+      "id": "2786545",
+      "town": "Sint-Truiden",
+      "country": "BE",
+      "lat": 50.8,
+      "lng": 5.2,
+      "labels": [
+        "St. Trond"
+      ]
+    },
+    {
+      "id": "2791537",
+      "town": "Mechelen",
+      "country": "BE",
+      "lat": 51.0,
+      "lng": 4.5,
+      "labels": [
+        "Malines"
+      ]
+    },
+    {
+      "id": "2792482",
+      "town": "Leuven",
+      "country": "BE",
+      "lat": 50.9,
+      "lng": 4.7,
+      "labels": [
+        "Louvain (railway centre)"
+      ]
+    },
+    {
+      "id": "2796491",
+      "town": "Hasselt",
+      "country": "BE",
+      "lat": 50.9,
+      "lng": 5.3,
+      "labels": [
+        "Hasselt (railway centre)"
+      ]
+    },
+    {
+      "id": "2794055",
+      "town": "Kortrijk",
+      "country": "BE",
+      "lat": 50.8,
+      "lng": 3.3,
+      "labels": [
+        "Courtrai",
+        "Courtrai (A.F)",
+        "Courtrai (A/F)",
+        "Courtrai (railway centre)"
+      ]
+    },
+    {
+      "id": "3169070",
+      "town": "Rome",
+      "country": "IT",
+      "lat": 41.9,
+      "lng": 12.5,
+      "labels": [
+        "Rome",
+        "Rome, Centocelle and Guidonia airfield",
+        "Rome, Ciampino and Centocelle airfield",
+        "Rome, Guidonia airfield",
+        "Rome, Littorio and Tiburtina rail yards"
+      ]
+    },
+    {
+      "id": "3165524",
+      "town": "Turin",
+      "country": "IT",
+      "lat": 45.1,
+      "lng": 7.7,
+      "labels": [
+        "Turin industrial area",
+        "Turin rail yards"
+      ]
+    },
+    {
+      "id": "3169921",
+      "town": "Prato",
+      "country": "IT",
+      "lat": 43.9,
+      "lng": 11.1,
+      "labels": [
+        "Prato rail yards"
+      ]
+    },
+    {
+      "id": "3164527",
+      "town": "Verona",
+      "country": "IT",
+      "lat": 45.4,
+      "lng": 11.0,
+      "labels": [
+        "Verona rail yards"
+      ]
+    },
+    {
+      "id": "3182884",
+      "town": "Arezzo",
+      "country": "IT",
+      "lat": 43.5,
+      "lng": 11.9,
+      "labels": [
+        "Arezzo rail yards"
+      ]
+    },
+    {
+      "id": "3181928",
+      "town": "Bologna",
+      "country": "IT",
+      "lat": 44.5,
+      "lng": 11.3,
+      "labels": [
+        "Bologna rail yards"
+      ]
+    },
+    {
+      "id": "3173529",
+      "town": "Mestre",
+      "country": "IT",
+      "lat": 45.5,
+      "lng": 12.2,
+      "labels": [
+        "Mestre rail yards"
+      ]
+    },
+    {
+      "id": "3164419",
+      "town": "Vicenza",
+      "country": "IT",
+      "lat": 45.5,
+      "lng": 11.5,
+      "labels": [
+        "Vicenza rail yards"
+      ]
+    },
+    {
+      "id": "3177090",
+      "town": "Ferrara",
+      "country": "IT",
+      "lat": 44.8,
+      "lng": 11.6,
+      "labels": [
+        "Ferrara airfield",
+        "Ferrara rail yards"
+      ]
+    },
+    {
+      "id": "3169361",
+      "town": "Rimini",
+      "country": "IT",
+      "lat": 44.1,
+      "lng": 12.6,
+      "labels": [
+        "Rimini rail yards"
+      ]
+    },
+    {
+      "id": "3165072",
+      "town": "Udine",
+      "country": "IT",
+      "lat": 46.1,
+      "lng": 13.2,
+      "labels": [
+        "Udine airfield"
+      ]
+    },
+    {
+      "id": "3170621",
+      "town": "Pistoia",
+      "country": "IT",
+      "lat": 43.9,
+      "lng": 10.9,
+      "labels": [
+        "Pistoia rail yards"
+      ]
+    },
+    {
+      "id": "3170647",
+      "town": "Pisa",
+      "country": "IT",
+      "lat": 43.7,
+      "lng": 10.4,
+      "labels": [
+        "Pisa rail yards"
+      ]
+    },
+    {
+      "id": "3171728",
+      "town": "Padua",
+      "country": "IT",
+      "lat": 45.4,
+      "lng": 11.9,
+      "labels": [
+        "Padua rail yards"
+      ]
+    },
+    {
+      "id": "3174659",
+      "town": "Livorno",
+      "country": "IT",
+      "lat": 43.5,
+      "lng": 10.3,
+      "labels": [
+        "Leghorn Port Area"
+      ]
+    },
+    {
+      "id": "3176219",
+      "town": "Genoa",
+      "country": "IT",
+      "lat": 44.4,
+      "lng": 8.9,
+      "labels": [
+        "Genoa",
+        "Genoa rail yards"
+      ]
+    },
+    {
+      "id": "3165185",
+      "town": "Trieste",
+      "country": "IT",
+      "lat": 45.6,
+      "lng": 13.8,
+      "labels": [
+        "Trieste"
+      ]
+    },
+    {
+      "id": "3173435",
+      "town": "Milan",
+      "country": "IT",
+      "lat": 45.5,
+      "lng": 9.2,
+      "labels": [
+        "Milan",
+        "Milan industrial area",
+        "Milan rail yards"
+      ]
+    },
+    {
+      "id": "3183089",
+      "town": "Ancona",
+      "country": "IT",
+      "lat": 43.6,
+      "lng": 13.5,
+      "labels": [
+        "Ancona",
+        "Ancona rail yards"
+      ]
+    },
+    {
+      "id": "3171457",
+      "town": "Parma",
+      "country": "IT",
+      "lat": 44.8,
+      "lng": 10.3,
+      "labels": [
+        "Parma rail yards"
+      ]
+    },
+    {
+      "id": "3171058",
+      "town": "Piacenza",
+      "country": "IT",
+      "lat": 45.1,
+      "lng": 9.7,
+      "labels": [
+        "Piacenza airfield",
+        "Piacenza airfield (300 tons)",
+        "Piacenza rail yards"
+      ]
+    },
+    {
+      "id": "3179781",
+      "town": "Cassino",
+      "country": "IT",
+      "lat": 41.5,
+      "lng": 13.8,
+      "labels": [
+        "Cassino Strong Point"
+      ]
+    },
+    {
+      "id": "3166548",
+      "town": "Siena",
+      "country": "IT",
+      "lat": 43.3,
+      "lng": 11.3,
+      "labels": [
+        "Sienna rail yards"
+      ]
+    },
+    {
+      "id": "3164039",
+      "town": "Viterbo",
+      "country": "IT",
+      "lat": 42.4,
+      "lng": 12.1,
+      "labels": [
+        "Viterbo airfield"
+      ]
+    },
+    {
+      "id": "3183005",
+      "town": "Anzio",
+      "country": "IT",
+      "lat": 41.5,
+      "lng": 12.6,
+      "labels": [
+        "Anzio Beachhead Troop Concentrations"
+      ]
+    },
+    {
+      "id": "3165243",
+      "town": "Trento",
+      "country": "IT",
+      "lat": 46.1,
+      "lng": 11.1,
+      "labels": [
+        "Trento rail yards"
+      ]
+    },
+    {
+      "id": "3181913",
+      "town": "Bolzano",
+      "country": "IT",
+      "lat": 46.5,
+      "lng": 11.3,
+      "labels": [
+        "Bolzano rail yards",
+        "Bolzano rail yards & rail bridge"
+      ]
+    },
+    {
+      "id": "3165201",
+      "town": "Treviso",
+      "country": "IT",
+      "lat": 45.7,
+      "lng": 12.2,
+      "labels": [
+        "Treviso rail yards"
+      ]
+    },
+    {
+      "id": "3170504",
+      "town": "Poggibonsi",
+      "country": "IT",
+      "lat": 43.5,
+      "lng": 11.1,
+      "labels": [
+        "Poggibonsi rail yards"
+      ]
+    },
+    {
+      "id": "3176746",
+      "town": "Forlì",
+      "country": "IT",
+      "lat": 44.2,
+      "lng": 12.0,
+      "labels": [
+        "Forli rail yards"
+      ]
+    },
+    {
+      "id": "3183299",
+      "town": "Alessandria",
+      "country": "IT",
+      "lat": 44.9,
+      "lng": 8.6,
+      "labels": [
+        "Alessandria rail yards"
+      ]
+    },
+    {
+      "id": "3182636",
+      "town": "Avezzano",
+      "country": "IT",
+      "lat": 42.0,
+      "lng": 13.4,
+      "labels": [
+        "Avezzano rail yards"
+      ]
+    },
+    {
+      "id": "3176589",
+      "town": "Frascati",
+      "country": "IT",
+      "lat": 41.8,
+      "lng": 12.7,
+      "labels": [
+        "Frascati rail yards"
+      ]
+    },
+    {
+      "id": "3167022",
+      "town": "Savona",
+      "country": "IT",
+      "lat": 44.3,
+      "lng": 8.5,
+      "labels": [
+        "Savona rail yards"
+      ]
+    },
+    {
+      "id": "3175081",
+      "town": "La Spezia",
+      "country": "IT",
+      "lat": 44.1,
+      "lng": 9.8,
+      "labels": [
+        "La Spezia Port Area"
+      ]
+    },
+    {
+      "id": "3170674",
+      "town": "Piombino",
+      "country": "IT",
+      "lat": 42.9,
+      "lng": 10.5,
+      "labels": [
+        "Piombino Steel Works and Port (188 Forts dropped 563 tons)"
+      ]
+    },
+    {
+      "id": "2761369",
+      "town": "Vienna",
+      "country": "AT",
+      "lat": 48.2,
+      "lng": 16.4,
+      "labels": [
+        "Vienna, Austria industrial area"
+      ]
+    },
+    {
+      "id": "2774326",
+      "town": "Klagenfurt am Wörthersee",
+      "country": "AT",
+      "lat": 46.6,
+      "lng": 14.3,
+      "labels": [
+        "Klagenfurt, Austria aircraft industry",
+        "Klagenfurt, Austria airfield"
+      ]
+    },
+    {
+      "id": "2778067",
+      "town": "Graz",
+      "country": "AT",
+      "lat": 47.1,
+      "lng": 15.4,
+      "labels": [
+        "Graz, Austria airfield"
+      ]
+    },
+    {
+      "id": "2772400",
+      "town": "Linz",
+      "country": "AT",
+      "lat": 48.3,
+      "lng": 14.3,
+      "labels": [
+        "Linz"
+      ]
+    },
+    {
+      "id": "2761353",
+      "town": "Wiener Neustadt",
+      "country": "AT",
+      "lat": 47.8,
+      "lng": 16.2,
+      "labels": [
+        "Wiener Neustadt, Austria aircraft industry",
+        "Wiener Neustadt, Austria airfield",
+        "Wiener Neustadt, Austria industrial area",
+        "Wiener Neustadt, Austria industrial area and airfield"
+      ]
+    },
+    {
+      "id": "2764359",
+      "town": "Steyr",
+      "country": "AT",
+      "lat": 48.0,
+      "lng": 14.4,
+      "labels": [
+        "Steyr",
+        "Steyr, Austria aircraft industry",
+        "Steyr, Austria aircraft industry and airfield and ball-bearing works",
+        "Steyr, Austria ball-bearing works",
+        "Steyr, Austria industrial area and ball-bearing works"
+      ]
+    },
+    {
+      "id": "670474",
+      "town": "Ploieşti",
+      "country": "RO",
+      "lat": 45.0,
+      "lng": 26.0,
+      "labels": [
+        "Ploesti, Romania I/O",
+        "Ploesti, Romania rail yards",
+        "Ploesti, Romania rail yards and I/O"
+      ]
+    },
+    {
+      "id": "683506",
+      "town": "Bucharest",
+      "country": "RO",
+      "lat": 44.4,
+      "lng": 26.1,
+      "labels": [
+        "Bucharest, Romania I/O (265)",
+        "Bucharest, Romania rail yards",
+        "Bucharest, Romania rail yards and airfield"
+      ]
+    },
+    {
+      "id": "683844",
+      "town": "Braşov",
+      "country": "RO",
+      "lat": 45.6,
+      "lng": 25.6,
+      "labels": [
+        "Brasov, Romania aircraft industry",
+        "Brasov, Romania rail yards"
+      ]
+    },
+    {
+      "id": "680963",
+      "town": "Constanţa",
+      "country": "RO",
+      "lat": 44.2,
+      "lng": 28.6,
+      "labels": [
+        "Constanta, Romania"
+      ]
+    },
+    {
+      "id": "727011",
+      "town": "Sofia",
+      "country": "BG",
+      "lat": 42.7,
+      "lng": 23.3,
+      "labels": [
+        "Sofia, Bulgaria rail yards"
+      ]
+    },
+    {
+      "id": "726872",
+      "town": "Dupnitsa",
+      "country": "BG",
+      "lat": 42.3,
+      "lng": 23.1,
+      "labels": [
+        "Dupnitsa, Bulgaria Rail Lines"
+      ]
+    },
+    {
+      "id": "3083829",
+      "town": "Szczecin",
+      "country": "PL",
+      "lat": 53.4,
+      "lng": 14.6,
+      "labels": [
+        "Stettin"
+      ]
+    },
+    {
+      "id": "3088171",
+      "town": "Poznań",
+      "country": "PL",
+      "lat": 52.4,
+      "lng": 16.9,
+      "labels": [
+        "Posen",
+        "Poznań"
+      ]
+    },
+    {
+      "id": "3054643",
+      "town": "Budapest",
+      "country": "HU",
+      "lat": 47.5,
+      "lng": 19.0,
+      "labels": [
+        "Budapest (Csepel Is.), Hungary aircraft industry",
+        "Budapest (caepel Is.), Hungary aircraft industry",
+        "Budapest, Hungary I/O (210 tons)",
+        "Budapest, Hungary industrial area",
+        "Budapest, Hungary rail yards"
+      ]
+    },
+    {
+      "id": "3052009",
+      "town": "Győr",
+      "country": "HU",
+      "lat": 47.7,
+      "lng": 17.6,
+      "labels": [
+        "Gyor, Hungary aircraft industry and airfield"
+      ]
+    },
+    {
+      "id": "715429",
+      "town": "Szeged",
+      "country": "HU",
+      "lat": 46.3,
+      "lng": 20.1,
+      "labels": [
+        "Szeged, Hungary rail yards"
+      ]
+    },
+    {
+      "id": "792680",
+      "town": "Belgrade",
+      "country": "RS",
+      "lat": 44.8,
+      "lng": 20.5,
+      "labels": [
+        "Belgrade, Yugoslavia industrial area",
+        "Belgrade, Yugoslavia industrial area and airfield",
+        "Belgrade, Yugoslavia industrial area and airfield and rail yards",
+        "Belgrade, Yugoslavia rail bridge",
+        "Belgrade, Yugoslavia rail yards"
+      ]
+    },
+    {
+      "id": "787657",
+      "town": "Niš",
+      "country": "RS",
+      "lat": 43.3,
+      "lng": 21.9,
+      "labels": [
+        "Nis, Yugoslavia rail yards"
+      ]
+    },
+    {
+      "id": "3194828",
+      "town": "Mostar",
+      "country": "BA",
+      "lat": 43.3,
+      "lng": 17.8,
+      "labels": [
+        "Mostar, Yugoslavia airfield"
+      ]
+    },
+    {
+      "id": "3186886",
+      "town": "Zagreb",
+      "country": "HR",
+      "lat": 45.8,
+      "lng": 16.0,
+      "labels": [
+        "Zagreb, Yugoslavia airfield",
+        "Zagreb, Yugoslavia rail yards",
+        "Zagreb, Yugoslavia rail yards and airfield"
+      ]
+    },
+    {
+      "id": "3190261",
+      "town": "Split",
+      "country": "HR",
+      "lat": 43.5,
+      "lng": 16.4,
+      "labels": [
+        "Split, Yugoslavia"
+      ]
+    },
+    {
+      "id": "3191648",
+      "town": "Rijeka",
+      "country": "HR",
+      "lat": 45.3,
+      "lng": 14.4,
+      "labels": [
+        "Fiume Docks and shipping",
+        "Fiume Oil Refinery",
+        "Fiume rail yards"
+      ]
+    },
+    {
+      "id": "3192224",
+      "town": "Pula",
+      "country": "HR",
+      "lat": 44.9,
+      "lng": 13.8,
+      "labels": [
+        "Pola Docks and shipping",
+        "Pola Submarine Pens"
+      ]
+    },
+    {
+      "id": "3195506",
+      "town": "Maribor",
+      "country": "SI",
+      "lat": 46.6,
+      "lng": 15.6,
+      "labels": [
+        "Maribor, Yugoslavia aircraft industry"
+      ]
+    },
+    {
+      "id": "2624652",
+      "town": "Århus",
+      "country": "DK",
+      "lat": 56.2,
+      "lng": 10.2,
+      "labels": [
+        "Aarhus"
+      ]
+    },
+    {
+      "id": "255274",
+      "town": "Piraeus",
+      "country": "GR",
+      "lat": 37.9,
+      "lng": 23.6,
+      "labels": [
+        "Piraeus, Greece Docks and shipping"
+      ]
+    },
+    {
+      "id": "3060972",
+      "town": "Bratislava",
+      "country": "SK",
+      "lat": 48.1,
+      "lng": 17.1,
+      "labels": [
+        "Bratislava, Czech I/O (369 tons)"
+      ]
+    },
+    {
+      "id": "2644319",
+      "town": "Littlehampton",
+      "country": "GB",
+      "lat": 50.8,
+      "lng": -0.5,
+      "labels": [
+        "Littlehampton"
+      ]
+    },
+    {
+      "id": "681862",
+      "town": "Câmpina",
+      "country": "RO",
+      "lat": 45.1,
+      "lng": 25.7,
+      "labels": [
+        "Ploesti (Campina), Romania rail yards"
+      ]
+    }
+  ]
+}

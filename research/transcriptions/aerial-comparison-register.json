@@ -1,0 +1,900 @@
+[
+  {
+    "id": "wolfheze-gliders",
+    "date": "1944-09-17",
+    "boundsWGS84": [
+      5.77309201968746,
+      52.003143687333,
+      5.78009887890359,
+      52.0060192951713
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Operation_Market_I_-_04.jpg",
+    "reference": "https://www.arcgis.com/home/item.html?id=981e67cb4a5141eb816305cdaaa1f1b9",
+    "copyrightAndAdaptations": "RAF photograph, public domain as catalogued by Wikimedia Commons. Map: Kadaster, reuse with attribution. Both layers cropped and reprojected by the Atlas.",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "de3b25b2c679cb3e06f130eb4197c60f6cac265693318a09e7caa4b48aa1ca74",
+    "mapSHA256": "17e7eb9ef24be1b1a14d0e56075e573223957ea355628a96af23a62c9969d821",
+    "registration": {
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Operation_Market_I_-_04.jpg",
+      "referenceMap": "https://tiles.arcgis.com/tiles/nSZVuSZjHpEZZbRo/arcgis/rest/services/Historische_tijdreis_1944/MapServer",
+      "referenceLevel": 11,
+      "referenceCRS": "EPSG:28992",
+      "sourceSize": [
+        949,
+        1300
+      ],
+      "registration": "First-order affine fit to four farm-track / field-boundary junctions on the Kadaster sheet. Column order: source pixel x/y from upper left, national grid easting/northing in metres. Residuals omit one control and refit using the other three.",
+      "pixelToRD": [
+        [
+          117.87,
+          655.2,
+          181933.34,
+          446252.95
+        ],
+        [
+          665.6,
+          473.2,
+          181603.6,
+          446209.34
+        ],
+        [
+          223.6,
+          1017.47,
+          181895.79,
+          446474.49
+        ],
+        [
+          719.33,
+          996.67,
+          181614.78,
+          446472.98
+        ]
+      ],
+      "leaveOneOutM": [
+        38.4,
+        55.1,
+        33.8,
+        46.0
+      ],
+      "independentCheck": "RAF survey R4/1605, 5 January 1945, frame 185_02_4087 at Wageningen UR. Cross-checked the field and junctions visually. Survey georeferencing differs from the cartographic controls by approximately 39–102 m. Its pixels are not published here.",
+      "contextSource": "https://www.iwm.org.uk/collections/search?query=CL%201173"
+    }
+  },
+  {
+    "id": "helsinki-harbour",
+    "date": "1943",
+    "boundsWGS84": [
+      24.93625827313864,
+      60.1611154450817,
+      24.971741726861364,
+      60.17288350122132
+    ],
+    "source": "https://avoindata.suomi.fi/data/en_GB/dataset/helsingin-ortoilmakuvat",
+    "reference": "https://avoindata.suomi.fi/data/en_GB/dataset/helsingin-historialliset-opaskartat",
+    "copyrightAndAdaptations": "CC BY 4.0",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "06c42a60addce0c0d92b8674e4289786f23fd7e85c6dff5d5d48f8d3e5e7f1dd",
+    "mapSHA256": "955683d091c851256060d59191152ccdc2b7784ead6fa877f3403ac0f94e5fe8",
+    "registration": {
+      "photoLayerRequest": "https://kartta.hel.fi/ws/geoserver/avoindata/wms?service=WMS&request=GetMap&version=1.1.1&styles=&layers=avoindata%3AOrtoilmakuva_1943&srs=EPSG%3A3857&bbox=2775891.5733%2C8435696.1548%2C2779841.5733%2C8438329.4882&width=1080&height=720&format=image%2Fjpeg",
+      "referenceLayerRequest": "https://kartta.hel.fi/ws/geoserver/avoindata/wms?service=WMS&request=GetMap&version=1.1.1&styles=&layers=avoindata%3AHelsinki_1940&srs=EPSG%3A3857&bbox=2775891.5733%2C8435696.1548%2C2779841.5733%2C8438329.4882&width=1080&height=720&format=image%2Fjpeg",
+      "checks": [
+        [
+          "Helsinki Cathedral",
+          24.95205,
+          60.17045
+        ],
+        [
+          "Market Square",
+          24.95253,
+          60.16736
+        ]
+      ]
+    }
+  },
+  {
+    "id": "helsinki-malmi",
+    "date": "1943",
+    "boundsWGS84": [
+      25.02548285195967,
+      60.24420462195424,
+      25.060517148040333,
+      60.255794352601534
+    ],
+    "source": "https://avoindata.suomi.fi/data/en_GB/dataset/helsingin-ortoilmakuvat",
+    "reference": "https://hri.fi/data/en_GB/dataset/helsingin-opaskartta",
+    "copyrightAndAdaptations": "CC BY 4.0",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "011b35dde324236e0b3b8f69671e30823123818b22b8c6895299e8a5b45e98a1",
+    "mapSHA256": "00f07ffede70adbbd6b15e751a944d9d785f24b66d51610e7d69c6aa27e30175",
+    "registration": {
+      "photoLayerRequest": "https://kartta.hel.fi/ws/geoserver/avoindata/wms?service=WMS&request=GetMap&version=1.1.1&styles=&layers=avoindata%3AOrtoilmakuva_1943&srs=EPSG%3A3857&bbox=2785824.0079%2C8454309.2034%2C2789724.0079%2C8456909.2034&width=1080&height=720&format=image%2Fjpeg",
+      "referenceLayerRequest": "https://kartta.hel.fi/ws/geoserver/avoindata/wms?service=WMS&request=GetMap&version=1.1.1&styles=&layers=avoindata%3AOpaskartta_Helsinki&srs=EPSG%3A3857&bbox=2785824.0079%2C8454309.2034%2C2789724.0079%2C8456909.2034&width=1080&height=720&format=image%2Fjpeg",
+      "checks": []
+    }
+  },
+  {
+    "id": "avranches-cobra",
+    "date": "1944-07-25",
+    "boundsWGS84": [
+      -1.3841931543466668,
+      48.673313467726324,
+      -1.37073658092,
+      48.679234117835534
+    ],
+    "source": "https://remonterletemps.ign.fr/telecharger/?lon=-1.3842&lat=48.6733&z=14&layer=pva&year=1944&mission=1315-0321&image=IGNF_PVA_1-0__1944-07-25__C1315-0321_1944_US33-1549_7016",
+    "reference": "https://geoservices.ign.fr/planign",
+    "copyrightAndAdaptations": "Licence Ouverte / Open Licence 2.0; IGN, aerial frame and reference map. Atlas crop, registration and WebP conversion.",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "ea28caeb8670e7b2d7cd2529ae5db886285798b99c0b67b226bca4996f869f40",
+    "mapSHA256": "b0b78f6b807548d8904dff8182717c89c783e886a9a0ddf773ab491efd843613",
+    "registration": {
+      "frame": "IGNF_PVA_1-0__1944-07-25__C1315-0321_1944_US33-1549_7016",
+      "mission": "1315-0321",
+      "imageUrl": "https://data.geopf.fr/telechargement/download/pva/1315-0321/IGNF_PVA_1-0__1944-07-25__C1315-0321_1944_US33-1549_7016.tif",
+      "sourceRegisterUrl": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=normal&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&CRS=EPSG%3A3857&BBOX=-154791.5188%2C6218484.7162%2C-150624.0350%2C6222773.7026&WIDTH=1800&HEIGHT=1852&FORMAT=image%2Fpng",
+      "mapUrl": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=normal&LAYERS=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&CRS=EPSG%3A3857&BBOX=-154087.6771%2C6219610.2278%2C-152589.6982%2C6220608.3666&WIDTH=960&HEIGHT=640&FORMAT=image%2Fpng",
+      "audit": {
+        "sourceThumbnailDimensions": [
+          1814,
+          1900
+        ],
+        "orientation": 271,
+        "referenceDimensions": [
+          1800,
+          1852
+        ],
+        "referenceBounds3857": [
+          -154791.5188110048,
+          6218484.716240349,
+          -150624.0350041703,
+          6222773.7025844725
+        ],
+        "homography": [
+          [
+            -0.1413536325626094,
+            0.888238316585406,
+            190.82764713965344
+          ],
+          [
+            -0.892713051041605,
+            -0.08972149831481223,
+            1846.7497637943886
+          ],
+          [
+            -2.4272760200737864e-05,
+            2.5566135377930707e-05,
+            1.0
+          ]
+        ],
+        "cropInReference": [
+          304,
+          935,
+          647,
+          431
+        ],
+        "inliers": 23,
+        "holdout": 6,
+        "medianGroundM": 2.15,
+        "p90GroundM": 4.03,
+        "checkPoints": [
+          [
+            [
+              535.5557250976562,
+              221.7647247314453
+            ],
+            [
+              314.60577392578125,
+              1357.984619140625
+            ]
+          ],
+          [
+            [
+              587.1117553710938,
+              862.7802734375
+            ],
+            [
+              868.318115234375,
+              1234.4534912109375
+            ]
+          ],
+          [
+            [
+              430.4266052246094,
+              278.3887023925781
+            ],
+            [
+              378.4342956542969,
+              1442.5743408203125
+            ]
+          ],
+          [
+            [
+              705.7059326171875,
+              194.2308349609375
+            ],
+            [
+              268.1816711425781,
+              1214.5167236328125
+            ]
+          ],
+          [
+            [
+              714.5784912109375,
+              190.99021911621094
+            ],
+            [
+              262.4906005859375,
+              1207.0653076171875
+            ]
+          ],
+          [
+            [
+              340.2589111328125,
+              876.0912475585938
+            ],
+            [
+              907.6404418945312,
+              1444.1080322265625
+            ]
+          ],
+          [
+            [
+              309.7011413574219,
+              639.2528076171875
+            ],
+            [
+              708.2329711914062,
+              1501.0718994140625
+            ]
+          ],
+          [
+            [
+              263.3398742675781,
+              733.8331909179688
+            ],
+            [
+              795.0242309570312,
+              1527.3115234375
+            ]
+          ],
+          [
+            [
+              223.70738220214844,
+              480.4071350097656
+            ],
+            [
+              580.5491333007812,
+              1593.9638671875
+            ]
+          ],
+          [
+            [
+              1171.054443359375,
+              1012.064697265625
+            ],
+            [
+              925.011474609375,
+              713.6251831054688
+            ]
+          ],
+          [
+            [
+              1740.853271484375,
+              629.7918701171875
+            ],
+            [
+              516.5033569335938,
+              242.56948852539062
+            ]
+          ],
+          [
+            [
+              699.31298828125,
+              754.76708984375
+            ],
+            [
+              760.8862915039062,
+              1152.2314453125
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "paris-august",
+    "date": "1944-08-11",
+    "boundsWGS84": [
+      2.358422210135111,
+      48.85595006361812,
+      2.3761575456675557,
+      48.86371833668854
+    ],
+    "source": "https://remonterletemps.ign.fr/telecharger/?lon=2.3584&lat=48.856&z=14&layer=pva&year=1944&mission=2214-1091&image=IGNF_PVA_1-0__1944-08-11__C2214-1091_1944_106G2130_4272",
+    "reference": "https://geoservices.ign.fr/planign",
+    "copyrightAndAdaptations": "Licence Ouverte / Open Licence 2.0; IGN, aerial frame and reference map. Atlas crop, registration and WebP conversion.",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "680c4d0e84d51dd1bc521362f85e0843bc6f13a69e39260a7d8b7120cd60cc20",
+    "mapSHA256": "327b51ea0b655b9dea678e9c2546d30db61803be4da118a533117237629bee76",
+    "registration": {
+      "frame": "IGNF_PVA_1-0__1944-08-11__C2214-1091_1944_106G2130_4272",
+      "mission": "2214-1091",
+      "imageUrl": "https://data.geopf.fr/telechargement/download/pva/2214-1091/IGNF_PVA_1-0__1944-08-11__C2214-1091_1944_106G2130_4272.tif",
+      "sourceRegisterUrl": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=normal&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&CRS=EPSG%3A3857&BBOX=260717.9117%2C6248267.9633%2C266486.9365%2C6254061.0215&WIDTH=1800&HEIGHT=1807&FORMAT=image%2Fpng",
+      "mapUrl": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=normal&LAYERS=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&CRS=EPSG%3A3857&BBOX=262538.3595%2C6250454.3859%2C264512.6480%2C6251768.8042&WIDTH=960&HEIGHT=640&FORMAT=image%2Fpng",
+      "audit": {
+        "sourceThumbnailDimensions": [
+          1900,
+          1566
+        ],
+        "orientation": 45,
+        "referenceDimensions": [
+          1800,
+          1807
+        ],
+        "referenceBounds3857": 7818,
+        "homography": [
+          [
+            0.4767580218746545,
+            0.4696345517926733,
+            80.37449381343554
+          ],
+          [
+            -0.49122991471085253,
+            0.4884793440233609,
+            964.8422072804732
+          ],
+          [
+            -1.2869594246395235e-05,
+            -1.493152610915013e-06,
+            1.0
+          ]
+        ],
+        "cropInReference": [
+          568,
+          715,
+          616,
+          410
+        ],
+        "inliers": 51,
+        "holdout": 11,
+        "medianGroundM": 2.87,
+        "p90GroundM": 4.67,
+        "checkPoints": [
+          [
+            [
+              1390.4031982421875,
+              1206.821044921875
+            ],
+            [
+              1336.791748046875,
+              888.765380859375
+            ]
+          ],
+          [
+            [
+              1391.3642578125,
+              1335.5733642578125
+            ],
+            [
+              1398.4315185546875,
+              952.3464965820312
+            ]
+          ],
+          [
+            [
+              1100.0194091796875,
+              1225.130859375
+            ],
+            [
+              1202.023193359375,
+              1039.0335693359375
+            ]
+          ],
+          [
+            [
+              1147.66943359375,
+              1053.458251953125
+            ],
+            [
+              1142.934814453125,
+              930.947021484375
+            ]
+          ],
+          [
+            [
+              1388.239013671875,
+              1138.3759765625
+            ],
+            [
+              1301.1885986328125,
+              856.4544067382812
+            ]
+          ],
+          [
+            [
+              1354.864501953125,
+              1055.5098876953125
+            ],
+            [
+              1247.389404296875,
+              831.2049560546875
+            ]
+          ],
+          [
+            [
+              750.715087890625,
+              940.3095703125
+            ],
+            [
+              890.20068359375,
+              1068.70068359375
+            ]
+          ],
+          [
+            [
+              1412.7498779296875,
+              1255.2762451171875
+            ],
+            [
+              1371.620361328125,
+              901.8849487304688
+            ]
+          ],
+          [
+            [
+              155.1232147216797,
+              166.39002990722656
+            ],
+            [
+              234.70484924316406,
+              972.0132446289062
+            ]
+          ],
+          [
+            [
+              340.77447509765625,
+              1076.749267578125
+            ],
+            [
+              753.3318481445312,
+              1331.1094970703125
+            ]
+          ],
+          [
+            [
+              618.5494384765625,
+              342.52569580078125
+            ],
+            [
+              540.697021484375,
+              835.091796875
+            ]
+          ],
+          [
+            [
+              597.9269409179688,
+              941.2493896484375
+            ],
+            [
+              814.7301025390625,
+              1141.2059326171875
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "waalhaven-field",
+    "date": "1920/1940",
+    "boundsWGS84": [
+      4.437429699140541,
+      51.87321115225497,
+      4.452636380270116,
+      51.879469824556374
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:NIMH_-_2155_032315_-_Aerial_photograph_of_Waalhaven,_The_Netherlands.jpg",
+    "reference": "https://www.arcgis.com/home/item.html?id=981e67cb4a5141eb816305cdaaa1f1b9",
+    "copyrightAndAdaptations": "Photograph and its Atlas-rectified viewing copy: CC BY-SA 4.0, Nederlands Instituut voor Militaire Historie, object 2155_032315. The separate map layer is credited to Kadaster under its historical map service terms.",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "ea30301d380ad43e5713037c57b8a6351f547ff3550b549f8a6b5e27390bcd38",
+    "mapSHA256": "d80e4e2a2123859d4aa228a4b491a99c35ba428e426bb0112798781459659d75",
+    "registration": {
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/4/43/NIMH_-_2155_032315_-_Aerial_photograph_of_Waalhaven%2C_The_Netherlands.jpg",
+      "referenceMap": "https://www.arcgis.com/home/item.html?id=981e67cb4a5141eb816305cdaaa1f1b9",
+      "referenceCRS": "EPSG:3857",
+      "sourceSize": [
+        3508,
+        2379
+      ],
+      "controlCoordinates": "Original image pixels from upper left, then target x/y in EPSG:3857 metres; 11 observations of perimeter tracks, road/dike bends and rail approaches",
+      "controls": [
+        [
+          430.31,
+          958.85,
+          494465.49,
+          6776898.65
+        ],
+        [
+          542.57,
+          1159.98,
+          494964.94,
+          6777013.27
+        ],
+        [
+          425.64,
+          1468.68,
+          495453.59,
+          6777078.33
+        ],
+        [
+          163.71,
+          1618.36,
+          495589.5,
+          6777027.92
+        ],
+        [
+          2652.05,
+          701.6,
+          494131.06,
+          6778332.04
+        ],
+        [
+          2684.79,
+          1697.87,
+          495920.52,
+          6777969.07
+        ],
+        [
+          2670.76,
+          1959.8,
+          496114.14,
+          6777898.31
+        ],
+        [
+          2572.53,
+          706.28,
+          494087.05,
+          6778278.98
+        ],
+        [
+          84.19,
+          1707.23,
+          495715.47,
+          6777027.94
+        ],
+        [
+          523.86,
+          1061.75,
+          494730.28,
+          6776965.29
+        ],
+        [
+          2689.47,
+          1618.36,
+          495822.64,
+          6777987.46
+        ]
+      ],
+      "groundPlaneHomographyToDisplayPixels": [
+        [
+          0.8148507834713203,
+          12.885893829513757,
+          -10733.390011539765
+        ],
+        [
+          -2.3306351193123684,
+          2.741720227430185,
+          4352.217505281342
+        ],
+        [
+          0.00021108980099862832,
+          0.005431638141224941,
+          1.0
+        ]
+      ],
+      "leaveOneOutM": [
+        40.0,
+        18.8,
+        5.9,
+        19.3,
+        28.2,
+        11.9,
+        13.6,
+        24.5,
+        19.4,
+        18.2,
+        14.5
+      ],
+      "adaptationLicense": "CC BY-SA 4.0: the rectified photo derivative retains the licence of the NIMH source."
+    }
+  },
+  {
+    "id": "dresden-altstadt",
+    "date": "1945-04-19",
+    "boundsWGS84": [
+      13.730375986747973,
+      51.04951270307353,
+      13.74711160049112,
+      51.05652605185364
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:RAF-luftbild_dresden_1945_no.104_wc-132.jpg",
+    "reference": "https://www.bkg.bund.de",
+    "copyrightAndAdaptations": "RAF photograph in the public domain (expired UK Crown copyright); basemap.de map CC BY 4.0.",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "4339cc02c0aa47b7b3dd7be5a882389cf67edd70825a8d9b58796ef1ae907987",
+    "mapSHA256": "96b76bc5a0b3ec45fe44166103992556a40fe50b8ec711676928736bda870dcb",
+    "registration": {
+      "photoLayerRequest": "https://upload.wikimedia.org/wikipedia/commons/4/44/RAF-luftbild_dresden_1945_no.104_wc-132.jpg",
+      "referenceLayerRequest": "https://sgx.geodatenzentrum.de/wms_basemapde?service=WMS&request=GetMap&version=1.1.1&styles=&layers=de_basemapde_web_raster_farbe&srs=EPSG%3A3857&bbox=1528458.4632%2C6630056.6242%2C1530321.4632%2C6631298.6242&width=1080&height=720&format=image%2Fpng",
+      "checks": [
+        [
+          "Zwinger courtyard",
+          13.7344,
+          51.0525
+        ],
+        [
+          "Semperoper",
+          13.7353,
+          51.0545
+        ],
+        [
+          "Augustusbrücke",
+          13.7409,
+          51.0558
+        ]
+      ],
+      "method": "The frame records Dresden after the February and April raids. The atlas rotated, scaled and cropped the RAF scan using bridge crossings and the Semperoper against Saxony’s orthophoto. The Zwinger enclosure and the Altstadt river wall provide separate visual checks. Approximate street-block alignment; roofs, rebuilt bridges and postwar streets can differ.",
+      "reuseAndDating": [
+        [
+          "Saxony · 19 April 1945 Dresden air-photo dating",
+          "https://geosn.sachsen.de/zerstoerung-und-wiederaufbau-5119.html"
+        ],
+        [
+          "Map terms · basemap.de",
+          "https://sgx.geodatenzentrum.de/web_public/gdz/lizenz/deu/nutzungsbedingungen_basemapde.pdf"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "lublin-old-town",
+    "date": "1944",
+    "boundsWGS84": [
+      22.55900859832764,
+      51.24356939182242,
+      22.582182884216323,
+      51.25323994691604
+    ],
+    "source": "https://www.umcs.pl/pl/ortofotomapa-lublina-1939-1945-o-projekcie,21797.htm",
+    "reference": "https://www.bkg.bund.de",
+    "copyrightAndAdaptations": "Imagery and this crop CC BY-SA 4.0 (Jakub Kuna / UMCS); map dl-de/by-2-0 (BKG).",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "d14e29f65d4f3bd4b3e622f2ad5eab02976ba89fcbc70b046eff77b910ccb9be",
+    "mapSHA256": "341f57f7e43edb0642df6b9b2c73daabf54cf6c3077e2e7a3e6b68f0f31cd73d",
+    "registration": {
+      "photoLayerRequest": "https://www.umcs.pl/en/lublin-ortophotomap-1939-1945-gis-services,21837.htm",
+      "referenceLayerRequest": "https://sgx.geodatenzentrum.de/wms_topplus_open?service=WMS&request=GetMap&version=1.1.1&styles=&layers=web&srs=EPSG%3A3857&bbox=2511257.3500%2C6664491.9457%2C2513837.0997%2C6666211.7789&width=1080&height=720&format=image%2Fpng",
+      "checks": [
+        [
+          "Lublin Castle",
+          22.5725,
+          51.2506
+        ],
+        [
+          "Old Town Market Square",
+          22.56827,
+          51.24786
+        ]
+      ],
+      "method": "Historical context for the Lublin–Brest offensive in July 1944. The university rectified and mosaicked Luftwaffe reconnaissance frames from different dates in 1944. The historic XYZ pixels and the modern map share the same north-up Web Mercator bounds. Individual blocks have no published acquisition day in the mosaic.",
+      "reuseAndDating": [
+        [
+          "Map licence · dl-de/by-2-0",
+          "https://www.govdata.de/dl-de/by-2-0"
+        ],
+        [
+          "Map data sources · BKG",
+          "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen_04.12.2026.pdf"
+        ],
+        [
+          "Orthophoto source frames",
+          "https://ortolub.umcs.pl/tab_en.html"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cardonville-1942",
+    "date": "1942-08-18",
+    "boundsWGS84": [
+      -1.0874015255017777,
+      49.34374038731667,
+      -1.0387177578440001,
+      49.36485712861484
+    ],
+    "source": "https://remonterletemps.ign.fr/telecharger/?lon=-1.0874&lat=49.3437&z=14&layer=pva&year=1942&mission=N42000021&image=IGNF_PVA_1-0__1942-08-18__CN42000021_1942_RAF-NORMANDIE-R613_0058",
+    "reference": "https://geoservices.ign.fr/planign",
+    "copyrightAndAdaptations": "Licence Ouverte / Open Licence 2.0; IGN, aerial frame and reference map. Atlas crop, registration and WebP conversion.",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "b35340f7092bcdb10a50346442b792a78ba4524bc924c222993a051be0ad9005",
+    "mapSHA256": "1b9f0c638ed93cb7fc7d94e129a4c8d03f731d36cbc7e71b880a51986b9c0af2",
+    "registration": {
+      "photoLayerRequest": "https://data.geopf.fr/telechargement/download/pva/N42000021/IGNF_PVA_1-0__1942-08-18__CN42000021_1942_RAF-NORMANDIE-R613_0058.tif",
+      "referenceLayerRequest": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=normal&LAYERS=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&CRS=EPSG%3A3857&BBOX=-121048.9841%2C6333389.4971%2C-115629.5319%2C6336998.3065&WIDTH=960&HEIGHT=640&FORMAT=image%2Fpng",
+      "checks": [
+        {
+          "name": "Cardonville A‑3 · approximate centre of the later airfield",
+          "lon": -1.05528,
+          "lat": 49.35111
+        }
+      ],
+      "method": "Historical frame registered against the IGN 1950–1965 orthophoto, then cropped within the control-point hull. The modern IGN plan uses the same EPSG:3857 extent.",
+      "reuseAndDating": [],
+      "capture": {
+        "sourceThumbnailDimensions": [
+          1900,
+          1532
+        ],
+        "orientation": 272,
+        "referenceDimensions": [
+          1800,
+          2331
+        ],
+        "referenceBounds3857": 6685,
+        "homography": [
+          [
+            -0.0938916679281095,
+            1.0551096653104273,
+            194.87316296675615
+          ],
+          [
+            -1.0226541475415674,
+            -0.09693119668342365,
+            2219.3902137168034
+          ],
+          [
+            1.9833226360139086e-05,
+            1.6195849948305625e-05,
+            1.0
+          ]
+        ],
+        "cropInReference": [
+          557,
+          1269,
+          910,
+          606
+        ],
+        "inliers": 149,
+        "holdout": 23,
+        "medianGroundM": 4.04,
+        "p90GroundM": 7.89,
+        "checkPoints": [
+          [
+            [
+              729.1458129882812,
+              262.3418884277344
+            ],
+            [
+              396.1202087402344,
+              1421.4273681640625
+            ]
+          ],
+          [
+            [
+              564.531982421875,
+              1144.0189208984375
+            ],
+            [
+              1309.6947021484375,
+              1486.543212890625
+            ]
+          ],
+          [
+            [
+              692.319580078125,
+              991.8556518554688
+            ],
+            [
+              1142.2950439453125,
+              1373.826171875
+            ]
+          ],
+          [
+            [
+              391.953125,
+              652.0599975585938
+            ],
+            [
+              831.5383911132812,
+              1725.0096435546875
+            ]
+          ],
+          [
+            [
+              669.1337280273438,
+              1182.389892578125
+            ],
+            [
+              1336.607421875,
+              1375.6474609375
+            ]
+          ],
+          [
+            [
+              836.4677124023438,
+              980.2748413085938
+            ],
+            [
+              1114.3609619140625,
+              1228.494384765625
+            ]
+          ],
+          [
+            [
+              630.1332397460938,
+              540.6053466796875
+            ],
+            [
+              690.4691772460938,
+              1491.31201171875
+            ]
+          ],
+          [
+            [
+              1009.3306274414062,
+              639.6598510742188
+            ],
+            [
+              752.423095703125,
+              1091.0157470703125
+            ]
+          ],
+          [
+            [
+              1054.15625,
+              1334.6351318359375
+            ],
+            [
+              1444.1961669921875,
+              969.8651123046875
+            ]
+          ],
+          [
+            [
+              883.0674438476562,
+              676.915283203125
+            ],
+            [
+              803.1367797851562,
+              1215.9803466796875
+            ]
+          ],
+          [
+            [
+              1047.51708984375,
+              1057.9071044921875
+            ],
+            [
+              1168.279296875,
+              1008.1326904296875
+            ]
+          ],
+          [
+            [
+              754.8411865234375,
+              313.8561706542969
+            ],
+            [
+              445.6728515625,
+              1390.041259765625
+            ]
+          ]
+        ]
+      },
+      "independentReference": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=normal&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&CRS=EPSG%3A3857&BBOX=-124366.1653%2C6330673.9574%2C-113646.3697%2C6344555.3678&WIDTH=1800&HEIGHT=2331&FORMAT=image%2Fpng"
+    }
+  }
+]

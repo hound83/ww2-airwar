@@ -2,6 +2,12 @@
 
 [Active milestone roadmap after v10.1](ATLAS_ROADMAP_AFTER_V10_1.md) · [Completed roadmap through v10](ATLAS_ROADMAP_TO_V10.md) · [Latest evidence and open source work](LATEST_INSIGHTS.md)
 
+## 4 December 2026 · v13.0, historical map playback and comparisons
+
+All 42 campaigns have a playable chronology. The operation and dossier sequences preserve reporting dates, speaker and map precision. The separate 1944 ledger plays the reports that pass its active filters. The airfield comparison distinguishes observations on a day, reports covering a period, and locations without a verified position. Each published aerial comparison uses an identified photograph and an independently aligned map.
+
+The [coverage report](../map-coverage.html) is generated from the same registers as the public views. It names campaigns without a registered photograph, locates archive leads where available, and lists the airfields with only one reporting period. [Playback and archive data](../research/sources/atlas-campaign-playback.md) · [Airfield source rules](../research/sources/airfield-comparison.md) · [Photograph provenance and alignment](../research/sources/aerial-comparison.md) · [Live Atlas](https://ww2-airwar.hound83.workers.dev/)
+
 ## 27 November 2026 · v12.0, Europe, North Africa and the convoy routes
 
 The active map and campaign picker now cover 42 dossiers. The 22 new studies contain 93 episodes and 95 scoped figures. Four full source tables add 114 rows. The new force lists describe selected episode participants. Matched daily aircraft strength, readiness and losses on both sides remain open across much of the expansion. [Catalogue](../campaign-expansion.html) · [Method and sources](../research/sources/atlas-v12-campaign-expansion.md)

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#263a35">
+<title>Airfields across two dates · European Air War Atlas</title>
+<link rel="stylesheet" href="./dist/force-station-map.css"><link rel="stylesheet" href="./dist/airfield-comparison.css">
+<script defer src="./dist/historical-map-links.js"></script><script defer src="./dist/force-station-map.js"></script><script defer src="./dist/airfield-comparison.js"></script></head>
+<body><main><nav aria-label="Atlas navigation"><a id="atlas-back" href="./grand-air-war-v80.html">← Campaign Explorer</a><a href="./forces.html">Forces in the field</a><a id="air-photos" href="./aerial-comparison.html">Aerial photography</a><a id="coverage" href="./map-coverage.html">Sources &amp; gaps</a></nav>
+<header><p class="eyebrow">European Air War Atlas</p><h1>Airfields across two dates</h1><p>Compare what the records establish at each date. Select a field to inspect its sources, reporting periods and changes.</p></header>
+<form id="filters" aria-label="Airfield comparison filters"><label>Campaign or ledger<select id="campaign" name="campaign"></select></label><label>Airfield or reported target<select id="field" name="field"></select></label>
+<label>Earlier date<input id="from" name="from" type="date" required></label><label>Later date<input id="to" name="to" type="date" required></label></form>
+<button id="date-evidence" type="button" class="field-link">Compare recorded dates</button><p id="validation" role="alert" hidden></p><p id="load-status" role="status">Loading the airfield register…</p>
+<section id="comparison" hidden><div class="section-bar"><h2 id="scope-heading"></h2><a id="dossier" href="./grand-air-war-v80.html">Campaign dossier →</a></div>
+<p id="scope-note"></p><div id="field-map" aria-label="Historical airfield locations"></div>
+<div class="legend"><span><i class="new"></i>New evidence between dates</span><span><i class="same"></i>Earlier or ongoing evidence</span><span><i class="missing"></i>No evidence by either date</span></div>
+<p class="map-attribution">Physical coastline · Natural Earth. Pins mark documented locations. The selector also includes records with no verified position.</p>
+<div id="date-panels" class="date-panels"></div>
+<section id="changes"><div class="section-bar"><h2>Between the dates</h2><span id="changes-count"></span></div><div id="change-list"></div></section>
+<section id="field-evidence" hidden><div class="section-bar"><h2 id="field-title"></h2><a id="position-source" hidden>Location source ↗</a></div><p id="identity-note"></p><div id="field-history"></div></section>
+</section>
+<footer><a href="./research/exports/airfield-observations.csv" download>Download dated evidence (CSV)</a> · <a href="./research/exports/airfield-coverage.csv" download>Download field coverage (CSV)</a> · <a href="./research/exports/airfield-unresolved-stations.csv" download>Unresolved roster locations (CSV)</a> · <a href="./research/sources/airfield-comparison.md">Sources and date rules</a></footer>
+</main></body></html>
