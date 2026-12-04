@@ -1,0 +1,412 @@
+[
+  {
+    "label": "Abbeville/Drucat",
+    "country": "Fr",
+    "id": "davis-fr-abbeville-drucat",
+    "name": "Abbeville-Drucat",
+    "lat": 50.14167,
+    "lon": 1.84528,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Abbeville-Drucat, PDF p. 5. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Beaumont Le Roger",
+    "country": "Fr",
+    "id": "davis-fr-beaumont-le-roger",
+    "name": "Beaumont-le-Roger",
+    "lat": 49.09444,
+    "lon": 0.78889,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Beaumont-le-Roger, PDF p. 37. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Beaumont-Sur-Oise",
+    "country": "Fr",
+    "id": "davis-fr-beaumont-sur-oise",
+    "name": "Beaumont-sur-Oise",
+    "lat": 49.16528,
+    "lon": 2.32083,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Beaumont-sur-Oise, PDF p. 38. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Denain/Prouvy",
+    "country": "Fr",
+    "id": "davis-fr-denain-prouvy",
+    "name": "Denain",
+    "lat": 50.32917,
+    "lon": 3.45833,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Denain, PDF p. 131. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Erfurt/Bindersleben",
+    "country": "Ge",
+    "id": "davis-ge-erfurt-bindersleben",
+    "name": "Erfurt-Bindersleben",
+    "lat": 50.97778,
+    "lon": 10.96333,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Erfurt-Bindersleben, PDF p. 162. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Erfurt/Nord",
+    "country": "Ge",
+    "id": "davis-ge-erfurt-nord",
+    "name": "Erfurt/Nord",
+    "lat": 51.025,
+    "lon": 11.03333,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Erfurt/Nord, PDF p. 164. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Etampes/ Mondesir",
+    "country": "Fr",
+    "id": "davis-fr-etampes-mondesir",
+    "name": "Étampes-Mondésir",
+    "lat": 48.38056,
+    "lon": 2.075,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Étampes-Mondésir, PDF p. 155. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Lachen/Speyerdorf",
+    "country": "Ge",
+    "id": "davis-ge-lachen-speyerdorf",
+    "name": "Lachen-Speyerdorf",
+    "lat": 49.33056,
+    "lon": 8.21389,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Lachen-Speyerdorf, PDF p. 368. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Laon/Athies",
+    "country": "Fr",
+    "id": "davis-fr-laon-athies",
+    "name": "Laon-Athies",
+    "lat": 49.60278,
+    "lon": 3.71111,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Laon-Athies, PDF p. 196. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Laon/Couvron",
+    "country": "Fr",
+    "id": "davis-fr-laon-couvron",
+    "name": "Laon-Couvron",
+    "lat": 49.63333,
+    "lon": 3.53611,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Laon-Couvron, PDF p. 198. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Lille/Vendeville",
+    "country": "Fr",
+    "id": "davis-fr-lille-vendeville",
+    "name": "Lille-Vendeville",
+    "lat": 50.57083,
+    "lon": 3.10139,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Lille-Vendeville, PDF p. 220. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Munster/Handorf",
+    "country": "Ge",
+    "id": "davis-ge-munster-handorf",
+    "name": "Münster-Handorf",
+    "lat": 51.99167,
+    "lon": 7.73333,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Münster-Handorf, PDF p. 458. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Nancy/Essey",
+    "country": "Fr",
+    "id": "davis-fr-nancy-essey",
+    "name": "Nancy-Essey",
+    "lat": 48.69306,
+    "lon": 6.225,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Nancy-Essey, PDF p. 264. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Orleans/Bricy",
+    "country": "Fr",
+    "id": "davis-fr-orleans-bricy",
+    "name": "Orléans-Bricy",
+    "lat": 47.99028,
+    "lon": 1.7625,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Orléans-Bricy, PDF p. 279. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Rechlin/Larz",
+    "country": "Ge",
+    "id": "davis-ge-rechlin-larz",
+    "name": "Lärz",
+    "lat": 53.30694,
+    "lon": 12.74722,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Lärz, PDF p. 380. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Roye/Amy",
+    "country": "Fr",
+    "id": "davis-fr-roye-amy",
+    "name": "Roye-Amy",
+    "lat": 49.65417,
+    "lon": 2.80417,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Roye-Amy, PDF p. 317. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Stuttgart/Bobblingen",
+    "country": "Ge",
+    "id": "davis-ge-stuttgart-bobblingen",
+    "name": "Böblingen",
+    "lat": 48.69167,
+    "lon": 8.99167,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Böblingen, PDF p. 69. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "St. Andre Del'Eure",
+    "country": "Fr",
+    "id": "davis-fr-st-andre-del-eure",
+    "name": "Saint-André-de-l’Eure",
+    "lat": 48.89167,
+    "lon": 1.26389,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Saint-André-de-l’Eure, PDF p. 320. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "St. Valery en Caux",
+    "country": "Fr",
+    "id": "davis-fr-st-valery-en-caux",
+    "name": "Paluel",
+    "lat": 49.82917,
+    "lon": 0.65,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Paluel, PDF p. 283. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Illiers L'Eveque",
+    "country": "Fr",
+    "id": "davis-fr-illiers-l-eveque",
+    "name": "Marcilly-la-Campagne",
+    "lat": 48.84167,
+    "lon": 1.22778,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Marcilly-la-Campagne, PDF p. 232. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Vitry-en-Artois",
+    "country": "Fr",
+    "id": "davis-fr-vitry-en-artois",
+    "name": "Vitry-en-Artois",
+    "lat": 50.34167,
+    "lon": 2.975,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Vitry-en-Artois, PDF p. 382. Named field in the worksheet and matching gazetteer entry."
+  },
+  {
+    "label": "Avord",
+    "country": "Fr",
+    "id": "davis-fr-avord",
+    "name": "Avord",
+    "lat": 47.05194,
+    "lon": 2.60583,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Avord, PDF p. 31. Gazetteer independently dates a raid to 1944-05-23."
+  },
+  {
+    "label": "Bourges",
+    "country": "Fr",
+    "id": "davis-fr-bourges",
+    "name": "Bourges",
+    "lat": 47.05972,
+    "lon": 2.37222,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Bourges, PDF p. 64. Gazetteer independently dates a raid to 1944-05-23."
+  },
+  {
+    "label": "Bretigny",
+    "country": "Fr",
+    "id": "davis-fr-bretigny",
+    "name": "Brétigny",
+    "lat": 48.59722,
+    "lon": 2.32917,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Brétigny, PDF p. 70. Gazetteer independently dates a raid to 1944-05-25."
+  },
+  {
+    "label": "Chateaudun",
+    "country": "Fr",
+    "id": "davis-fr-chateaudun",
+    "name": "Châteaudun",
+    "lat": 48.05694,
+    "lon": 1.37639,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Châteaudun, PDF p. 97. Gazetteer independently dates a raid to 1944-05-23."
+  },
+  {
+    "label": "Conches",
+    "country": "Fr",
+    "id": "davis-fr-conches",
+    "name": "Conches",
+    "lat": 48.93611,
+    "lon": 0.95417,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Conches, PDF p. 115. Gazetteer independently dates a raid to 1944-07-08."
+  },
+  {
+    "label": "Creil",
+    "country": "Fr",
+    "id": "davis-fr-creil",
+    "name": "Creil",
+    "lat": 49.25694,
+    "lon": 2.51389,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Creil, PDF p. 124. Gazetteer independently dates a raid to 1944-07-31, 1944-07-23."
+  },
+  {
+    "label": "Florennes",
+    "country": "Be",
+    "id": "davis-be-florennes",
+    "name": "Florennes",
+    "lat": 50.24028,
+    "lon": 4.65,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Belgium%20and%20Luxembourg.pdf",
+    "geoLocator": "de Zeng, Florennes, PDF p. 16. Gazetteer independently dates a raid to 1944-05-31, 1944-05-09."
+  },
+  {
+    "label": "Giessen",
+    "country": "Ge",
+    "id": "davis-ge-giessen",
+    "name": "Giessen",
+    "lat": 50.59444,
+    "lon": 8.725,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Giessen, PDF p. 222. Gazetteer independently dates a raid to 1944-07-20."
+  },
+  {
+    "label": "Juvincourt",
+    "country": "Fr",
+    "id": "davis-fr-juvincourt",
+    "name": "Juvincourt",
+    "lat": 49.42639,
+    "lon": 3.88194,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Juvincourt, PDF p. 188. Gazetteer independently dates a raid to 1944-07-23, 1944-07-29, 1944-05-09."
+  },
+  {
+    "label": "Kolleda",
+    "country": "Ge",
+    "id": "davis-ge-kolleda",
+    "name": "Kölleda",
+    "lat": 51.19167,
+    "lon": 11.22778,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Kölleda, PDF p. 349. Gazetteer independently dates a raid to 1944-07-20, 1944-07-07."
+  },
+  {
+    "label": "Lechfeld",
+    "country": "Ge",
+    "id": "davis-ge-lechfeld",
+    "name": "Lechfeld",
+    "lat": 48.18889,
+    "lon": 10.86111,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Lechfeld, PDF p. 384. Gazetteer independently dates a raid to 1944-07-19."
+  },
+  {
+    "label": "Leipheim",
+    "country": "Ge",
+    "id": "davis-ge-leipheim",
+    "name": "Leipheim",
+    "lat": 48.44028,
+    "lon": 10.23333,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Leipheim, PDF p. 388. Gazetteer independently dates a raid to 1944-07-19."
+  },
+  {
+    "label": "Montdidier",
+    "country": "Fr",
+    "id": "davis-fr-montdidier",
+    "name": "Montdidier",
+    "lat": 49.67361,
+    "lon": 2.56667,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Montdidier, PDF p. 252. Gazetteer independently dates a raid to 1944-07-14."
+  },
+  {
+    "label": "Nordhausen",
+    "country": "Ge",
+    "id": "davis-ge-nordhausen",
+    "name": "Nordhausen",
+    "lat": 51.47917,
+    "lon": 10.79167,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Nordhausen, PDF p. 490. Gazetteer independently dates a raid to 1944-07-20."
+  },
+  {
+    "label": "Oldenburg",
+    "country": "Ge",
+    "id": "davis-ge-oldenburg",
+    "name": "Oldenburg",
+    "lat": 53.17778,
+    "lon": 8.175,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Oldenburg, PDF p. 506. Gazetteer independently dates a raid to 1944-05-30."
+  },
+  {
+    "label": "Orly",
+    "country": "Fr",
+    "id": "davis-fr-orly",
+    "name": "Paris-Orly",
+    "lat": 48.73056,
+    "lon": 2.38333,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Paris-Orly, PDF p. 289. Gazetteer independently dates a raid to 1944-05-20, 1944-05-24."
+  },
+  {
+    "label": "Poix",
+    "country": "Fr",
+    "id": "davis-fr-poix",
+    "name": "Poix",
+    "lat": 49.81111,
+    "lon": 1.97222,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Poix, PDF p. 297. Gazetteer independently dates a raid to 1944-05-24."
+  },
+  {
+    "label": "Rotenburg",
+    "country": "Ge",
+    "id": "davis-ge-rotenburg",
+    "name": "Rotenburg",
+    "lat": 53.12778,
+    "lon": 9.35833,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Rotenburg, PDF p. 579. Gazetteer independently dates a raid to 1944-05-30."
+  },
+  {
+    "label": "Schleissheim",
+    "country": "Ge",
+    "id": "davis-ge-schleissheim",
+    "name": "Schleissheim",
+    "lat": 48.24028,
+    "lon": 11.56111,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+    "geoLocator": "de Zeng, Schleissheim, PDF p. 592. Gazetteer independently dates a raid to 1944-07-31."
+  },
+  {
+    "label": "St. Dizier",
+    "country": "Fr",
+    "id": "davis-fr-st-dizier",
+    "name": "Saint-Dizier",
+    "lat": 48.6375,
+    "lon": 4.90833,
+    "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+    "geoLocator": "de Zeng, Saint-Dizier, PDF p. 326. Gazetteer independently dates a raid to 1944-07-17, 1944-05-09."
+  }
+]

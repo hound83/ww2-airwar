@@ -1,0 +1,10 @@
+{
+  "name": "ww2-airwar",
+  "compatibility_date": "2025-04-01",
+  "build": {
+    "command": "node scripts/build-cloudflare-assets.cjs"
+  },
+  "assets": {
+    "directory": "./.wrangler/atlas-assets"
+  }
+}

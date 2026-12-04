@@ -1,0 +1,1805 @@
+{
+  "fields": [
+    {
+      "id": "ashford",
+      "name": "Ashford",
+      "lat": 51.12702,
+      "lon": 0.8161,
+      "geoSource": "https://www.abct.org.uk/airfields/ashford/",
+      "geoLocator": "Airfields of Britain Conservation Trust, airfield location on the historical site map."
+    },
+    {
+      "id": "balice",
+      "name": "Kraków-Balice",
+      "lat": 50.07917,
+      "lon": 19.78778,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=4",
+      "geoLocator": "H. L. de Zeng IV, Poland, Balice entry (PDF p. 4). Approximate historical field position."
+    },
+    {
+      "id": "baneasa",
+      "name": "Bucharest-Băneasa",
+      "lat": 44.50278,
+      "lon": 26.08889,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Romania.pdf#page=13",
+      "geoLocator": "H. L. de Zeng IV, Romania, Bukarest-Băneasa entry (PDF p. 13). Approximate historical field position."
+    },
+    {
+      "id": "bardufoss",
+      "name": "Bardufoss",
+      "lat": 69.05833,
+      "lon": 18.53889,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Norway.pdf#page=7",
+      "geoLocator": "H. L. de Zeng IV, Norway, Bardufoss entry (PDF p. 7). Approximate historical field position."
+    },
+    {
+      "id": "bobruisk-unspecified",
+      "name": "Bobruisk (station, individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "bojary",
+      "name": "Bojary",
+      "lat": 54.26667,
+      "lon": 28.81667,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=91",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Bojary entry (PDF p. 91). Approximate historical field position."
+    },
+    {
+      "id": "boscombe-down",
+      "name": "Boscombe Down",
+      "lat": 51.15913,
+      "lon": -1.737,
+      "geoSource": "https://www.abct.org.uk/airfields/boscombe-down/",
+      "geoLocator": "Airfields of Britain Conservation Trust, airfield location on the historical site map."
+    },
+    {
+      "id": "bruesterort",
+      "name": "Brüsterort (Donskoye)",
+      "lat": 54.9375,
+      "lon": 19.99028,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf#page=98",
+      "geoLocator": "H. L. de Zeng IV, Germany [1937 Borders], Brüsterort entry (PDF p. 98). Approximate historical field position."
+    },
+    {
+      "id": "bydgoszcz",
+      "name": "Bydgoszcz (Bromberg)",
+      "lat": 53.10833,
+      "lon": 17.96111,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=10",
+      "geoLocator": "H. L. de Zeng IV, Poland, Bromberg entry (PDF p. 10). Approximate historical field position."
+    },
+    {
+      "id": "capodichino",
+      "name": "Naples-Capodichino",
+      "lat": 40.88056,
+      "lon": 14.28472,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Italy%20Sicily%20and%20Sardinia.pdf#page=151",
+      "geoLocator": "H. L. de Zeng IV, Italy Sicily and Sardinia, Naples-Capodichino entry (PDF p. 151). Approximate historical field position."
+    },
+    {
+      "id": "carpiquet",
+      "name": "Caen-Carpiquet",
+      "lat": 49.17778,
+      "lon": -0.45417,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf#page=76",
+      "geoLocator": "H. L. de Zeng IV, France, Caen-Carpiquet entry (PDF p. 76). Approximate historical field position."
+    },
+    {
+      "id": "challerange",
+      "name": "Challerange",
+      "lat": 49.3,
+      "lon": 4.73333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf#page=90",
+      "geoLocator": "H. L. de Zeng IV, France, Challerange entry (PDF p. 90). Approximate historical field position."
+    },
+    {
+      "id": "deelen",
+      "name": "Deelen",
+      "lat": 52.05417,
+      "lon": 5.875,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Netherlands.pdf#page=8",
+      "geoLocator": "H. L. de Zeng IV, Netherlands, Deelen entry (PDF p. 8). Approximate historical field position."
+    },
+    {
+      "id": "dokudowo",
+      "name": "Dokudowo (Dakudava)",
+      "lat": 54.33,
+      "lon": 28.87222,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=156",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Dokudowo entry (PDF p. 156). Approximate historical field position."
+    },
+    {
+      "id": "doubrovka",
+      "name": "Doubrovka (Normandie regiment)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "fornebu",
+      "name": "Oslo-Fornebu (land aerodrome)",
+      "lat": 59.9,
+      "lon": 10.62361,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Norway.pdf#page=29",
+      "geoLocator": "H. L. de Zeng IV, Norway, Oslo-Fornebu entry (PDF p. 29). Approximate historical field position."
+    },
+    {
+      "id": "gosport",
+      "name": "Gosport",
+      "lat": 50.80318,
+      "lon": -1.16263,
+      "geoSource": "https://www.abct.org.uk/airfields/gosport/",
+      "geoLocator": "Airfields of Britain Conservation Trust, airfield location on the historical site map."
+    },
+    {
+      "id": "grottaglie",
+      "name": "Grottaglie",
+      "lat": 40.52222,
+      "lon": 17.40556,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Italy%20Sicily%20and%20Sardinia.pdf#page=113",
+      "geoLocator": "H. L. de Zeng IV, Italy Sicily and Sardinia, Grottaglie entry (PDF p. 113). Approximate historical field position."
+    },
+    {
+      "id": "heraklion",
+      "name": "Heraklion",
+      "lat": 35.3375,
+      "lon": 25.18333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Greece%20Crete%20and%20the%20Dodecanese.pdf#page=29",
+      "geoLocator": "H. L. de Zeng IV, Greece Crete and the Dodecanese, Iraklion entry (PDF p. 29). Approximate historical field position."
+    },
+    {
+      "id": "kaunas-main",
+      "name": "Kaunas I (Aleksotas)",
+      "lat": 54.88278,
+      "lon": 23.87861,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Baltic%20States%20-%20Estonia%2C%20Latvia%20and%20Lithuania.pdf#page=48",
+      "geoLocator": "H. L. de Zeng IV, Baltic States - Estonia, Latvia and Lithuania, Kowno I entry (PDF p. 48). Approximate historical field position."
+    },
+    {
+      "id": "korsun",
+      "name": "Korsun landing ground",
+      "lat": 49.40444,
+      "lon": 31.295,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=303",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Korsun entry (PDF p. 303). Approximate historical field position."
+    },
+    {
+      "id": "kowno-unspecified",
+      "name": "Kowno/Kaunas (individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "lesjaskog",
+      "name": "Lesjaskog lake ice strip",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "liepaja-grobin",
+      "name": "Liepāja-Grobiņa",
+      "lat": 56.51667,
+      "lon": 21.09333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Baltic%20States%20-%20Estonia%2C%20Latvia%20and%20Lithuania.pdf#page=56",
+      "geoLocator": "H. L. de Zeng IV, Baltic States - Estonia, Latvia and Lithuania, Libau I entry (PDF p. 56). Approximate historical field position."
+    },
+    {
+      "id": "liepaja-north",
+      "name": "Liepāja-North (Šķēde)",
+      "lat": 56.57944,
+      "lon": 21.01806,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Baltic%20States%20-%20Estonia%2C%20Latvia%20and%20Lithuania.pdf#page=55",
+      "geoLocator": "H. L. de Zeng IV, Baltic States - Estonia, Latvia and Lithuania, Libau I entry (PDF p. 55). Approximate historical field position."
+    },
+    {
+      "id": "maleme",
+      "name": "Maleme",
+      "lat": 35.52917,
+      "lon": 23.83333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Greece%20Crete%20and%20the%20Dodecanese.pdf#page=44",
+      "geoLocator": "H. L. de Zeng IV, Greece Crete and the Dodecanese, Malemes entry (PDF p. 44). Approximate historical field position."
+    },
+    {
+      "id": "matschulitschi",
+      "name": "Minsk-Machulishchi",
+      "lat": 53.77417,
+      "lon": 27.58056,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=412",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Minsk-Matschulitschi entry (PDF p. 412). Approximate historical field position."
+    },
+    {
+      "id": "mikountani",
+      "name": "Mikountani (Normandie regiment)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "minsk-south",
+      "name": "Minsk-South",
+      "lat": 53.86472,
+      "lon": 27.54028,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=415",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Minsk/Süd entry (PDF p. 415). Approximate historical field position."
+    },
+    {
+      "id": "odiham",
+      "name": "Odiham",
+      "lat": 51.23614,
+      "lon": -0.94309,
+      "geoSource": "https://www.abct.org.uk/airfields/odiham/",
+      "geoLocator": "Airfields of Britain Conservation Trust, airfield location on the historical site map."
+    },
+    {
+      "id": "okecie",
+      "name": "Warsaw-Okęcie",
+      "lat": 52.16667,
+      "lon": 20.95,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=60",
+      "geoLocator": "H. L. de Zeng IV, Poland, Warschau-Okecie entry (PDF p. 60). Approximate historical field position."
+    },
+    {
+      "id": "orscha-unspecified",
+      "name": "Orsha (individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "peenemuende",
+      "name": "Peenemünde (Karlshagen)",
+      "lat": 54.15972,
+      "lon": 13.78472,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf#page=325",
+      "geoLocator": "H. L. de Zeng IV, Germany [1937 Borders], Karlshagen entry (PDF p. 325). Approximate historical field position."
+    },
+    {
+      "id": "pinsk",
+      "name": "Pinsk (Halewo)",
+      "lat": 52.15889,
+      "lon": 26.13389,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=523",
+      "geoLocator": "H. L. de Zeng IV, Russia and Ukraine, Pinsk entry (PDF p. 523). Approximate historical field position."
+    },
+    {
+      "id": "poniatow",
+      "name": "Poniatów dispersal field",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "przasnysz",
+      "name": "Przasnysz (Karwacz)",
+      "lat": 53.00417,
+      "lon": 20.92639,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=42",
+      "geoLocator": "H. L. de Zeng IV, Poland, Praschnitz entry (PDF p. 42). Approximate historical field position."
+    },
+    {
+      "id": "qrendi",
+      "name": "Qrendi",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "radzikow",
+      "name": "Radzików dispersal field",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "rakowice",
+      "name": "Kraków-Rakowice",
+      "lat": 50.08333,
+      "lon": 19.99444,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=23",
+      "geoLocator": "H. L. de Zeng IV, Poland, Krakau entry (PDF p. 23). Approximate historical field position."
+    },
+    {
+      "id": "ramitelli",
+      "name": "Ramitelli",
+      "lat": 41.89813,
+      "lon": 15.11338,
+      "geoSource": "https://cafriseabove.org/artifact/aerial-image-ramitelli-air-field/",
+      "geoLocator": "CAF RISE ABOVE, annotated historical aerial image; RAMITELLI runway and dispersal coordinates."
+    },
+    {
+      "id": "rethymno",
+      "name": "Rethymno (Retimo)",
+      "lat": 35.37639,
+      "lon": 24.56944,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Greece%20Crete%20and%20the%20Dodecanese.pdf#page=58",
+      "geoLocator": "H. L. de Zeng IV, Greece Crete and the Dodecanese, Rethymnon entry (PDF p. 58). Approximate historical field position."
+    },
+    {
+      "id": "sania-ramel",
+      "name": "Tétouan-Sania Ramel",
+      "lat": 35.59444,
+      "lon": -5.32,
+      "geoSource": "https://siamaroc.onda.ma/eAIP/AD/AD2GMTN.pdf#page=1",
+      "geoLocator": "Moroccan AIP, GMTN, AD 2.2, reference point for the present airport on the Tétouan site. This locates the airfield area."
+    },
+    {
+      "id": "setnesmoen",
+      "name": "Setnesmoen landing ground",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    },
+    {
+      "id": "sommervieu",
+      "name": "Sommervieu (B.8)",
+      "lat": 49.30063,
+      "lon": -0.66451,
+      "geoSource": "https://www.anciens-aerodromes.com/?p=132430",
+      "geoLocator": "Anciens Aérodromes, Sommervieu ALG-B8, Coordonnées."
+    },
+    {
+      "id": "stavg-sola",
+      "name": "Stavanger-Sola (land aerodrome)",
+      "lat": 58.87917,
+      "lon": 5.63333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Norway.pdf#page=36",
+      "geoLocator": "H. L. de Zeng IV, Norway, Stavanger-Sola/Land entry (PDF p. 36). Approximate historical field position."
+    },
+    {
+      "id": "tablada",
+      "name": "Seville-Tablada",
+      "lat": 37.366898,
+      "lon": -6.00632,
+      "geoSource": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/138315",
+      "geoLocator": "Spanish State Archives (PARES), Aeródromo de Tablada, coordinates for the historical site."
+    },
+    {
+      "id": "tafaroui",
+      "name": "Tafaraoui",
+      "lat": 35.5425,
+      "lon": -0.53222,
+      "geoSource": "https://fly.airmate.aero/index.php?code=DAOL&lang=en&page=airport_page",
+      "geoLocator": "Tafaraoui (DAOL), airfield reference point. Historic identification: USAF, Africa to the Alps, Torch landings."
+    },
+    {
+      "id": "tour-en-bessin",
+      "name": "Tour-en-Bessin (A-13)",
+      "lat": 49.29111,
+      "lon": -0.75139,
+      "geoSource": "https://www.forgottenairfields.com/airfield-tour-en-bessin-a-13-1362.html",
+      "geoLocator": "Forgotten Airfields, A-13 Tour-en-Bessin, approximate wartime runway location between Tour-en-Bessin and Sully."
+    },
+    {
+      "id": "udetfeld",
+      "name": "Udetfeld (Zendek)",
+      "lat": 50.47639,
+      "lon": 19.08194,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=57",
+      "geoLocator": "H. L. de Zeng IV, Poland, Udetfeld entry (PDF p. 57). Approximate historical field position."
+    },
+    {
+      "id": "warzyn",
+      "name": "Warzyn landing ground",
+      "lat": 50.61667,
+      "lon": 20.16667,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=61",
+      "geoLocator": "H. L. de Zeng IV, Poland, Warzyn entry (PDF p. 61). Approximate historical field position."
+    },
+    {
+      "id": "wethersfield",
+      "name": "Wethersfield",
+      "lat": 51.9717,
+      "lon": 0.50988,
+      "geoSource": "https://www.abct.org.uk/airfields/wethersfield/",
+      "geoLocator": "Airfields of Britain Conservation Trust, airfield location on the historical site map."
+    },
+    {
+      "id": "zemun",
+      "name": "Belgrade-Zemun",
+      "lat": 44.81389,
+      "lon": 20.40833,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Yugoslavia.pdf#page=13",
+      "geoLocator": "H. L. de Zeng IV, Yugoslavia, Belgrad-Semlin entry (PDF p. 13). Approximate historical field position."
+    },
+    {
+      "id": "zielonka",
+      "name": "Zielonka dispersal field",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": ""
+    }
+  ],
+  "observations": [
+    {
+      "field": "bobruisk-unspecified",
+      "campaign": "bagration",
+      "from": "1944-06-21",
+      "to": "1944-06-27",
+      "kind": "Station",
+      "text": "III./JG 51 is listed at this station. The unit list gives no individual runway.",
+      "source": "https://www.ww2.dk/air/jagd/jg51.htm",
+      "locator": "III. Gruppe station table",
+      "precision": "interval"
+    },
+    {
+      "field": "bobruisk-unspecified",
+      "campaign": "bagration",
+      "from": "1944-06-23",
+      "to": "1944-06-27",
+      "kind": "Station",
+      "text": "I./SG 10 is listed at this station. The unit list gives no individual runway.",
+      "source": "https://www.ww2.dk/air/attack/sg10.htm",
+      "locator": "I. Gruppe station table",
+      "precision": "interval"
+    },
+    {
+      "field": "bojary",
+      "campaign": "bagration",
+      "from": "1944-06-26",
+      "to": "1944-06-27",
+      "kind": "Station",
+      "text": "I./JG 51 is listed at this station. The separate order of battle places the same unit at Orsha on 26 June.",
+      "source": "https://www.ww2.dk/air/jagd/jg51.htm",
+      "locator": "I. Gruppe station table. The separate 26 June order of battle gives Orsha.",
+      "precision": "interval"
+    },
+    {
+      "field": "dokudowo",
+      "campaign": "bagration",
+      "from": "1944-06-25",
+      "to": "1944-06-26",
+      "kind": "Attack",
+      "text": "Soviet air attacks on the field are recorded on both days.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=156",
+      "locator": "H. L. de Zeng IV, Russia and Ukraine, Dokudowo entry, PDF p. 156, 25-26 Jun 44.",
+      "precision": "window"
+    },
+    {
+      "field": "dokudowo",
+      "campaign": "bagration",
+      "from": "1944-06-25",
+      "to": "1944-06-26",
+      "kind": "Station",
+      "text": "I./JG 51 is listed at this station.",
+      "source": "https://www.ww2.dk/air/jagd/jg51.htm",
+      "locator": "I. Gruppe station table",
+      "precision": "interval"
+    },
+    {
+      "field": "doubrovka",
+      "campaign": "bagration",
+      "from": "1944-07-15",
+      "to": "1944-07-15",
+      "kind": "Movement",
+      "text": "The French regiment’s chronology names Doubrovka as the departure field for its transfer.",
+      "source": "https://memorial-normandie-niemen.fr/deuxieme-campagne/",
+      "locator": "GC 3 Normandie · Deuxième campagne, 15 juillet.",
+      "precision": "day"
+    },
+    {
+      "field": "kaunas-main",
+      "campaign": "bagration",
+      "from": "1944-07-17",
+      "to": "1944-07-17",
+      "kind": "Field condition",
+      "text": "German forces withdrew after demolishing the field, including its runway.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Baltic%20States%20-%20Estonia%2C%20Latvia%20and%20Lithuania.pdf#page=49",
+      "locator": "H. L. de Zeng IV, Baltic States - Estonia, Latvia and Lithuania, Kowno I entry, PDF p. 49, 17 Jul 44.",
+      "precision": "day"
+    },
+    {
+      "field": "kowno-unspecified",
+      "campaign": "bagration",
+      "from": "1944-07-08",
+      "to": "1944-07-15",
+      "kind": "Station",
+      "text": "III./JG 51 is listed at this station. The unit list gives no individual runway.",
+      "source": "https://www.ww2.dk/air/jagd/jg51.htm",
+      "locator": "III. Gruppe station table",
+      "precision": "interval"
+    },
+    {
+      "field": "kowno-unspecified",
+      "campaign": "bagration",
+      "from": "1944-07-10",
+      "to": "1944-07-20",
+      "kind": "Station",
+      "text": "I./SG 10 is listed at this station. The unit list gives no individual runway.",
+      "source": "https://www.ww2.dk/air/attack/sg10.htm",
+      "locator": "I. Gruppe station table",
+      "precision": "interval"
+    },
+    {
+      "field": "matschulitschi",
+      "campaign": "bagration",
+      "from": "1944-06-27",
+      "to": "1944-06-30",
+      "kind": "Station",
+      "text": "III./JG 51 is listed at this station.",
+      "source": "https://www.ww2.dk/air/jagd/jg51.htm",
+      "locator": "III. Gruppe station table",
+      "precision": "interval"
+    },
+    {
+      "field": "mikountani",
+      "campaign": "bagration",
+      "from": "1944-07-15",
+      "to": "1944-07-15",
+      "kind": "Movement",
+      "text": "The French regiment was transferring to Mikountani. Its account describes one aircraft lost during that move.",
+      "source": "https://memorial-normandie-niemen.fr/deuxieme-campagne/",
+      "locator": "GC 3 Normandie · Deuxième campagne, 15 juillet.",
+      "precision": "day"
+    },
+    {
+      "field": "minsk-south",
+      "campaign": "bagration",
+      "from": "1944-06-30",
+      "to": "1944-07-02",
+      "kind": "Station",
+      "text": "III./JG 51 is listed at this station.",
+      "source": "https://www.ww2.dk/air/jagd/jg51.htm",
+      "locator": "III. Gruppe station table",
+      "precision": "interval"
+    },
+    {
+      "field": "minsk-south",
+      "campaign": "bagration",
+      "from": "1944-07-22",
+      "to": "1944-07-22",
+      "kind": "Field condition",
+      "text": "An aerial photograph shows an unusable landing area and demolished buildings. The photograph dates the observation.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=415",
+      "locator": "H. L. de Zeng IV, Russia and Ukraine, Minsk/Süd entry, PDF p. 415, 22 Jul 44.",
+      "precision": "day"
+    },
+    {
+      "field": "orscha-unspecified",
+      "campaign": "bagration",
+      "from": "1944-06-09",
+      "to": "1944-06-25",
+      "kind": "Station",
+      "text": "I./JG 51 is listed at this station. The unit list gives no individual runway.",
+      "source": "https://www.ww2.dk/air/jagd/jg51.htm",
+      "locator": "I. Gruppe station table, original start 29 March",
+      "precision": "interval"
+    },
+    {
+      "field": "pinsk",
+      "campaign": "bagration",
+      "from": "1944-07-02",
+      "to": "1944-07-08",
+      "kind": "Station",
+      "text": "III./JG 51 is listed at this station.",
+      "source": "https://www.ww2.dk/air/jagd/jg51.htm",
+      "locator": "III. Gruppe station table",
+      "precision": "interval"
+    },
+    {
+      "field": "pinsk",
+      "campaign": "bagration",
+      "from": "1944-07-14",
+      "to": "1944-07-14",
+      "kind": "Captured",
+      "text": "Soviet forces retook Pinsk; the airfield gazetteer dates the change of control.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=524",
+      "locator": "H. L. de Zeng IV, Russia and Ukraine, Pinsk entry, PDF p. 524, 14 Jul 44.",
+      "precision": "day"
+    },
+    {
+      "field": "zemun",
+      "campaign": "balkans",
+      "from": "1944-04-16",
+      "to": "1944-04-16",
+      "kind": "Attack",
+      "text": "The airfield and its repair facilities were bombed during the Allied raid.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Yugoslavia.pdf#page=14",
+      "locator": "H. L. de Zeng IV, Yugoslavia, Belgrad-Semlin entry, PDF p. 14, 16 Apr 44.",
+      "precision": "day"
+    },
+    {
+      "field": "zemun",
+      "campaign": "balkans",
+      "from": "1944-09-01",
+      "to": "1944-09-01",
+      "kind": "Field condition",
+      "text": "An inventory of visible aircraft identified German bombers, dive bombers and transports on the field.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Yugoslavia.pdf#page=14",
+      "locator": "H. L. de Zeng IV, Yugoslavia, Belgrad-Semlin entry, PDF p. 14, 1 Sep 44.",
+      "precision": "day"
+    },
+    {
+      "field": "liepaja-grobin",
+      "campaign": "baltic-courland",
+      "from": "1944-10-24",
+      "to": "1944-10-24",
+      "kind": "Field condition",
+      "text": "Waterlogged ground temporarily prevented aircraft from other stations using Grobiņa.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Baltic%20States%20-%20Estonia%2C%20Latvia%20and%20Lithuania.pdf#page=57",
+      "locator": "H. L. de Zeng IV, Baltic States - Estonia, Latvia and Lithuania, Libau I entry, PDF p. 57, 24 Oct 44.",
+      "precision": "day"
+    },
+    {
+      "field": "liepaja-grobin",
+      "campaign": "baltic-courland",
+      "from": "1944-12-12",
+      "to": "1944-12-12",
+      "kind": "Station",
+      "text": "The station return names elements of JG 54 and NSGr. 3 at Grobiņa.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Baltic%20States%20-%20Estonia%2C%20Latvia%20and%20Lithuania.pdf#page=57",
+      "locator": "H. L. de Zeng IV, Baltic States - Estonia, Latvia and Lithuania, Libau I entry, PDF p. 57, 12 Dec 44.",
+      "precision": "day"
+    },
+    {
+      "field": "liepaja-north",
+      "campaign": "baltic-courland",
+      "from": "1944-11-15",
+      "to": "1944-11-15",
+      "kind": "Operational use",
+      "text": "The entry identifies aircraft from NSGr. 3 using Liepāja-North.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Baltic%20States%20-%20Estonia%2C%20Latvia%20and%20Lithuania.pdf#page=56",
+      "locator": "H. L. de Zeng IV, Baltic States - Estonia, Latvia and Lithuania, Libau I entry, PDF p. 56, 15 Nov 44.",
+      "precision": "day"
+    },
+    {
+      "field": "liepaja-north",
+      "campaign": "baltic-courland",
+      "from": "1944-11-28",
+      "to": "1944-11-28",
+      "kind": "Field condition",
+      "text": "The gazetteer records Liepāja-North as fully serviceable.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Baltic%20States%20-%20Estonia%2C%20Latvia%20and%20Lithuania.pdf#page=56",
+      "locator": "H. L. de Zeng IV, Baltic States - Estonia, Latvia and Lithuania, Libau I entry, PDF p. 56, 28 Nov 44.",
+      "precision": "day"
+    },
+    {
+      "field": "minsk-south",
+      "campaign": "barbarossa",
+      "from": "1941-06-23",
+      "to": "1941-06-23",
+      "kind": "Attack",
+      "text": "German aircraft attacked the airfield. The German tally concerns claimed aircraft losses.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=415",
+      "locator": "H. L. de Zeng IV, Russia and Ukraine, Minsk/Süd entry, PDF p. 415, 23 Jun 41.",
+      "precision": "day"
+    },
+    {
+      "field": "minsk-south",
+      "campaign": "barbarossa",
+      "from": "1941-06-24",
+      "to": "1941-06-24",
+      "kind": "Attack",
+      "text": "The following day the German account again records an attack on parked Soviet aircraft.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=415",
+      "locator": "H. L. de Zeng IV, Russia and Ukraine, Minsk/Süd entry, PDF p. 415, 24 Jun 41.",
+      "precision": "day"
+    },
+    {
+      "field": "pinsk",
+      "campaign": "barbarossa",
+      "from": "1941-06-22",
+      "to": "1941-06-22",
+      "kind": "Station",
+      "text": "The gazetteer places 39 SBAP of 10 SAD at Pinsk when the invasion began.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=523",
+      "locator": "H. L. de Zeng IV, Russia and Ukraine, Pinsk entry, PDF p. 523, 22 Jun 41.",
+      "precision": "day"
+    },
+    {
+      "field": "grottaglie",
+      "campaign": "bigweek",
+      "from": "1944-02-20",
+      "to": "1944-02-25",
+      "kind": "Station",
+      "text": "The 449th Bomb Group was based at Grottaglie during Big Week.",
+      "source": "https://449th.com/grottaglie-italy/",
+      "locator": "449th Bombardment Group · Grottaglie field and arrival of the air echelon.",
+      "precision": "interval"
+    },
+    {
+      "field": "tibenham",
+      "campaign": "bigweek",
+      "from": "1944-02-20",
+      "to": "1944-02-25",
+      "kind": "Station",
+      "text": "The 445th Bomb Group station list brackets Big Week with its Tibenham posting of November 1943–May 1945.",
+      "source": "https://www.armyaircorpsmuseum.org/445th_Bombardment_Group.cfm",
+      "locator": "445th Bombardment Group · Stations, Tibenham.",
+      "precision": "interval"
+    },
+    {
+      "field": "wunstorf",
+      "campaign": "bigweek",
+      "from": "1944-02-20",
+      "to": "1944-02-20",
+      "kind": "Operational use",
+      "text": "The III./ZG 26 diary records departures from Wunstorf and damage to aircraft on the field.",
+      "source": "https://aviationtrails.co.uk/luftwaffe-pages/luftwaffe-diaries-big-week/",
+      "locator": "III./ZG 26 · 20 February, Wunstorf entries.",
+      "precision": "day"
+    },
+    {
+      "field": "wunstorf",
+      "campaign": "bigweek",
+      "from": "1944-02-21",
+      "to": "1944-02-21",
+      "kind": "Operational use",
+      "text": "The next day’s diary records another launch from the station.",
+      "source": "https://aviationtrails.co.uk/luftwaffe-pages/luftwaffe-diaries-big-week/",
+      "locator": "III./ZG 26 · 21 February.",
+      "precision": "day"
+    },
+    {
+      "field": "asch",
+      "campaign": "bodenplatte",
+      "from": "1944-11-20",
+      "to": "1944-11-20",
+      "kind": "Operational use",
+      "text": "Johnson records the field’s initial declaration for Allied military use. Earlier use by other operators is outside the USAAF register.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=31",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, Y-29, initial operational date. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "etain",
+      "campaign": "bodenplatte",
+      "from": "1944-09-10",
+      "to": "1944-09-10",
+      "kind": "Operational use",
+      "text": "Johnson records the field’s initial declaration for Allied military use. Earlier use by other operators is outside the USAAF register.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=25",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, A-82, initial operational date; for A-82 the index cross-references Étain to Verdun.",
+      "precision": "day"
+    },
+    {
+      "field": "leculot",
+      "campaign": "bodenplatte",
+      "from": "1944-10-28",
+      "to": "1944-10-28",
+      "kind": "Operational use",
+      "text": "Johnson records the field’s initial declaration for Allied military use. Earlier use by other operators is outside the USAAF register.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=26",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, A-89, initial operational date. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "metz",
+      "campaign": "bodenplatte",
+      "from": "1944-12-25",
+      "to": "1944-12-25",
+      "kind": "Operational use",
+      "text": "Johnson records the field’s initial declaration for Allied military use. Earlier use by other operators is outside the USAAF register.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=31",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, Y-34, initial operational date. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "ophoven",
+      "campaign": "bodenplatte",
+      "from": "1944-12-10",
+      "to": "1944-12-10",
+      "kind": "Operational use",
+      "text": "Johnson records the field’s initial declaration for Allied military use. Earlier use by other operators is outside the USAAF register.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=31",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, Y-32, initial operational date. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "sinttruiden",
+      "campaign": "bodenplatte",
+      "from": "1944-09-18",
+      "to": "1944-09-18",
+      "kind": "Operational use",
+      "text": "Johnson records the field’s initial declaration for Allied military use. Earlier use by other operators is outside the USAAF register.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=26",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, A-92, initial operational date. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "biggin-hill",
+      "campaign": "britain",
+      "from": "1940-08-18",
+      "to": "1940-08-18",
+      "kind": "Attack",
+      "text": "The RAF Museum identifies Biggin Hill among the airfield objectives on 18 August. It does not specify the field’s serviceability.",
+      "source": "https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/the-hardest-day/",
+      "locator": "The Hardest Day, airfield objectives for 18 August; the radar site at Poling is listed separately.",
+      "precision": "day"
+    },
+    {
+      "field": "biggin-hill",
+      "campaign": "britain",
+      "from": "1940-09-09",
+      "to": "1940-09-09",
+      "kind": "Operational use",
+      "text": "No. 92 Squadron fought near its station; its operations book records two pilots wounded.",
+      "source": "https://www.92-squadron.com/general-5-1",
+      "locator": "No. 92 Squadron RAF · September station heading and entry for 9 September.",
+      "precision": "day"
+    },
+    {
+      "field": "boscombe-down",
+      "campaign": "britain",
+      "from": "1940-08-01",
+      "to": "1940-08-31",
+      "kind": "Station",
+      "text": "The station chronology records No. 249 Squadron here during August. Exact arrival and departure days are unresolved in this extract.",
+      "source": "https://www.historyofwar.org/air/units/RAF/249_wwII.html",
+      "locator": "No. 249 Squadron RAF · Stations, August 1940.",
+      "precision": "window"
+    },
+    {
+      "field": "croydon",
+      "campaign": "britain",
+      "from": "1940-07-01",
+      "to": "1940-07-31",
+      "kind": "Station",
+      "text": "No. 1 Squadron RCAF trained here in July before moving to Northolt.",
+      "source": "https://www.canada.ca/en/air-force/services/history-heritage/battle-britain/timeline.html",
+      "locator": "No. 1 Squadron RCAF · July timeline.",
+      "precision": "window"
+    },
+    {
+      "field": "debden",
+      "campaign": "britain",
+      "from": "1940-08-19",
+      "to": "1940-08-19",
+      "kind": "Station",
+      "text": "The squadron chronology records the move of No. 601 Squadron to Debden.",
+      "source": "https://www.historyofwar.org/air/units/RAF/601_wwII.html",
+      "locator": "No. 601 Squadron RAF · Battle of Britain narrative, 17 June–7 September.",
+      "precision": "day"
+    },
+    {
+      "field": "duxford",
+      "campaign": "britain",
+      "from": "1940-07-01",
+      "to": "1940-07-31",
+      "kind": "Station",
+      "text": "Czechoslovak personnel formed No. 310 Squadron at Duxford during July.",
+      "source": "https://www.mo.gov.cz/assets/en/ministry-of-defence/newsroom/publication/arewue2_2015.pdf",
+      "locator": "No. 310 (Czechoslovak) Squadron RAF · Formation of the squadron.",
+      "precision": "window"
+    },
+    {
+      "field": "ford-yapton",
+      "campaign": "britain",
+      "from": "1940-08-18",
+      "to": "1940-08-18",
+      "kind": "Attack",
+      "text": "The RAF Museum identifies Ford (Yapton) among the airfield objectives on 18 August. It does not specify the field’s serviceability.",
+      "source": "https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/the-hardest-day/",
+      "locator": "The Hardest Day, airfield objectives for 18 August; the radar site at Poling is listed separately.",
+      "precision": "day"
+    },
+    {
+      "field": "gosport",
+      "campaign": "britain",
+      "from": "1940-08-18",
+      "to": "1940-08-18",
+      "kind": "Attack",
+      "text": "The RAF Museum identifies Gosport among the airfield objectives on 18 August. It does not specify the field’s serviceability.",
+      "source": "https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/the-hardest-day/",
+      "locator": "The Hardest Day, airfield objectives for 18 August; the radar site at Poling is listed separately.",
+      "precision": "day"
+    },
+    {
+      "field": "hornchurch",
+      "campaign": "britain",
+      "from": "1940-08-18",
+      "to": "1940-08-18",
+      "kind": "Attack",
+      "text": "The RAF Museum identifies Hornchurch among the airfield objectives on 18 August. It does not specify the field’s serviceability.",
+      "source": "https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/the-hardest-day/",
+      "locator": "The Hardest Day, airfield objectives for 18 August; the radar site at Poling is listed separately.",
+      "precision": "day"
+    },
+    {
+      "field": "hornchurch",
+      "campaign": "britain",
+      "from": "1940-08-27",
+      "to": "1940-08-27",
+      "kind": "Station",
+      "text": "The 603 Squadron history dates its move south to Hornchurch.",
+      "source": "https://www.historyofwar.org/air/units/RAF/603_wwII.html",
+      "locator": "No. 603 Squadron RAF · Battle of Britain, August 1940.",
+      "precision": "day"
+    },
+    {
+      "field": "kenley",
+      "campaign": "britain",
+      "from": "1940-08-18",
+      "to": "1940-08-18",
+      "kind": "Attack",
+      "text": "The RAF Museum identifies Kenley among the airfield objectives on 18 August. It does not specify the field’s serviceability.",
+      "source": "https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/the-hardest-day/",
+      "locator": "The Hardest Day, airfield objectives for 18 August; the radar site at Poling is listed separately.",
+      "precision": "day"
+    },
+    {
+      "field": "manston",
+      "campaign": "britain",
+      "from": "1940-08-12",
+      "to": "1940-08-12",
+      "kind": "Attack",
+      "text": "The station history documents the raid at Manston and reproduces the contemporary operational entries.",
+      "source": "https://www.manstonhistory.org.uk/manston-takes-the-full-force-of-luftwaffe-attack-against-airfields-12th-august-1940/",
+      "locator": "History of Manston Airfield, 12 August 1940, station and squadron narrative.",
+      "precision": "day"
+    },
+    {
+      "field": "manston",
+      "campaign": "britain",
+      "from": "1940-08-24",
+      "to": "1940-08-24",
+      "kind": "Field condition",
+      "text": "The raids left Manston temporarily unserviceable.",
+      "source": "https://www.manstonhistory.org.uk/heavy-luftwaffe-raids-on-manston-and-ramsgate-on-24th-august-1940-leave-the-airfield-unserviceable/",
+      "locator": "History of Manston Airfield, 24 August 1940, station and squadron records.",
+      "precision": "day"
+    },
+    {
+      "field": "north-weald",
+      "campaign": "britain",
+      "from": "1940-08-18",
+      "to": "1940-08-18",
+      "kind": "Attack",
+      "text": "The RAF Museum identifies North Weald among the airfield objectives on 18 August. It does not specify the field’s serviceability.",
+      "source": "https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/the-hardest-day/",
+      "locator": "The Hardest Day, airfield objectives for 18 August; the radar site at Poling is listed separately.",
+      "precision": "day"
+    },
+    {
+      "field": "north-weald",
+      "campaign": "britain",
+      "from": "1940-09-01",
+      "to": "1940-09-01",
+      "kind": "Station",
+      "text": "The squadron history places No. 249 Squadron at North Weald.",
+      "source": "https://www.historyofwar.org/air/units/RAF/249_wwII.html",
+      "locator": "No. 249 Squadron RAF · North Weald, September 1940.",
+      "precision": "day"
+    },
+    {
+      "field": "northolt",
+      "campaign": "britain",
+      "from": "1940-08-17",
+      "to": "1940-08-17",
+      "kind": "Operational use",
+      "text": "The Canadian squadron was declared operational at Northolt.",
+      "source": "https://www.canada.ca/en/air-force/services/history-heritage/battle-britain/timeline.html",
+      "locator": "No. 1 Squadron RCAF · Timeline, 17 August.",
+      "precision": "day"
+    },
+    {
+      "field": "northolt",
+      "campaign": "britain",
+      "from": "1940-08-31",
+      "to": "1940-08-31",
+      "kind": "Operational use",
+      "text": "No. 303 (Polish) Squadron was declared operational at Northolt.",
+      "source": "https://www.rafmuseum.org.uk/blog/polish-no-303-squadron-and-the-hurricane-80k/",
+      "locator": "No. 303 (Polish) Squadron RAF · Operational declaration.",
+      "precision": "day"
+    },
+    {
+      "field": "northolt",
+      "campaign": "britain",
+      "from": "1940-09-15",
+      "to": "1940-09-16",
+      "kind": "Operational use",
+      "text": "Polish ground personnel restored nine damaged Hurricanes overnight. This is aircraft maintenance at the field.",
+      "source": "https://www.rafmuseum.org.uk/blog/polish-no-303-squadron-and-the-hurricane-80k/",
+      "locator": "No. 303 (Polish) Squadron RAF · Ground personnel and the night after 15 September.",
+      "precision": "window"
+    },
+    {
+      "field": "tangmere",
+      "campaign": "britain",
+      "from": "1940-07-01",
+      "to": "1940-08-31",
+      "kind": "Station",
+      "text": "No. 601 Squadron is listed in the July–August station chronology. Its departure day is unspecified here.",
+      "source": "https://www.historyofwar.org/air/units/RAF/601_wwII.html",
+      "locator": "No. 601 Squadron RAF · Stations.",
+      "precision": "window"
+    },
+    {
+      "field": "thorney-island",
+      "campaign": "britain",
+      "from": "1940-08-18",
+      "to": "1940-08-18",
+      "kind": "Attack",
+      "text": "The RAF Museum identifies Thorney Island among the airfield objectives on 18 August. It does not specify the field’s serviceability.",
+      "source": "https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/the-hardest-day/",
+      "locator": "The Hardest Day, airfield objectives for 18 August; the radar site at Poling is listed separately.",
+      "precision": "day"
+    },
+    {
+      "field": "heraklion",
+      "campaign": "crete",
+      "from": "1941-05-30",
+      "to": "1941-05-30",
+      "kind": "Captured",
+      "text": "The field gazetteer dates the German takeover of Heraklion airfield to 30 May.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Greece%20Crete%20and%20the%20Dodecanese.pdf#page=29",
+      "locator": "H. L. de Zeng IV, Greece Crete and the Dodecanese, Iraklion entry, PDF p. 29, 30 May 1941.",
+      "precision": "day"
+    },
+    {
+      "field": "maleme",
+      "campaign": "crete",
+      "from": "1941-05-20",
+      "to": "1941-05-20",
+      "kind": "Attack",
+      "text": "German airborne troops fought the New Zealand defenders around Maleme airfield.",
+      "source": "https://nzhistory.govt.nz/war/the-battle-for-crete/the-battle-day-1-3",
+      "locator": "Day one, Maleme airfield",
+      "precision": "day"
+    },
+    {
+      "field": "maleme",
+      "campaign": "crete",
+      "from": "1941-05-21",
+      "to": "1941-05-21",
+      "kind": "Operational use",
+      "text": "German transports began landing mountain troops after the withdrawal of the New Zealand defenders.",
+      "source": "https://nzhistory.govt.nz/war/the-battle-for-crete/the-battle-day-1-3",
+      "locator": "Day two, Battle for Maleme",
+      "precision": "day"
+    },
+    {
+      "field": "maleme",
+      "campaign": "crete",
+      "from": "1941-05-23",
+      "to": "1941-05-23",
+      "kind": "Attack",
+      "text": "RAF aircraft attacked the newly occupied field; the gazetteer records German transports damaged there.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Greece%20Crete%20and%20the%20Dodecanese.pdf#page=45",
+      "locator": "H. L. de Zeng IV, Greece Crete and the Dodecanese, Malemes entry, PDF p. 45, 23 May 41.",
+      "precision": "day"
+    },
+    {
+      "field": "rethymno",
+      "campaign": "crete",
+      "from": "1941-05-20",
+      "to": "1941-05-20",
+      "kind": "Attack",
+      "text": "Australian and Greek troops defended the airstrip against the German airborne landing.",
+      "source": "https://www.awm.gov.au/collection/E84307",
+      "locator": "Australian War Memorial, Battle for Retimo, 20 May, airstrip and Australian battalions.",
+      "precision": "day"
+    },
+    {
+      "field": "korsun",
+      "campaign": "dnieper-korsun",
+      "from": "1944-02-08",
+      "to": "1944-02-08",
+      "kind": "Operational use",
+      "text": "The transport return distinguishes supplies landed at the airfield from those dropped into the pocket.",
+      "source": "https://www.rulit.me/books/the-korsun-pocket-the-encirclement-and-breakout-of-a-german-army-in-the-east-1944-read-432583-49.html",
+      "locator": "8 February, initial reports under Air Supplies to the Pocket. Landing and dropping have different reporting units.",
+      "precision": "day"
+    },
+    {
+      "field": "korsun",
+      "campaign": "dnieper-korsun",
+      "from": "1944-02-12",
+      "to": "1944-02-12",
+      "kind": "Field condition",
+      "text": "Mud and continued attacks ended the landing operation at Korsun and nearby strips. Deliveries continued by air drop.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=303",
+      "locator": "H. L. de Zeng IV, Russia and Ukraine, Korsun entry, PDF p. 303, 12 Feb 44.",
+      "precision": "day"
+    },
+    {
+      "field": "bruesterort",
+      "campaign": "east-prussia",
+      "from": "1945-04-14",
+      "to": "1945-04-14",
+      "kind": "Captured",
+      "text": "The airfield fell to Soviet troops during operations on the Samland Peninsula.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf#page=99",
+      "locator": "H. L. de Zeng IV, Germany [1937 Borders], Brüsterort entry, PDF p. 99, 14 Apr 45.",
+      "precision": "day"
+    },
+    {
+      "field": "przasnysz",
+      "campaign": "east-prussia",
+      "from": "1945-01-18",
+      "to": "1945-01-18",
+      "kind": "Captured",
+      "text": "Soviet forces took the landing ground during the January advance north of Warsaw.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=42",
+      "locator": "H. L. de Zeng IV, Poland, Praschnitz entry, PDF p. 42, 18 Jan 45.",
+      "precision": "day"
+    },
+    {
+      "field": "challerange",
+      "campaign": "france1940",
+      "from": "1940-05-10",
+      "to": "1940-05-10",
+      "kind": "Attack",
+      "text": "German bombers attacked Challerange on the opening day of the western offensive.",
+      "source": "https://www.ww2.dk/Airfields%20-%20France.pdf#page=90",
+      "locator": "H. L. de Zeng IV, France, Challerange entry, PDF p. 90, 10 May 40.",
+      "precision": "day"
+    },
+    {
+      "field": "hal-far",
+      "campaign": "malta",
+      "from": "1942-04-01",
+      "to": "1942-04-01",
+      "kind": "Field condition",
+      "text": "The runways were heavily cratered and Hal Far was temporarily unserviceable.",
+      "source": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/middle-east-campaigns-vol-xi-malta-june-1940-may-1945/",
+      "locator": "RAF Air Historical Branch, Malta, Chronological Summary, 1942-04-01.",
+      "precision": "day"
+    },
+    {
+      "field": "hal-far",
+      "campaign": "malta",
+      "from": "1942-04-11",
+      "to": "1942-04-11",
+      "kind": "Attack",
+      "text": "Six Hurricanes were destroyed or seriously damaged at Hal Far, reported as one combined category.",
+      "source": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/middle-east-campaigns-vol-xi-malta-june-1940-may-1945/",
+      "locator": "RAF Air Historical Branch, Malta, Chronological Summary, 1942-04-11.",
+      "precision": "day"
+    },
+    {
+      "field": "luqa",
+      "campaign": "malta",
+      "from": "1942-04-11",
+      "to": "1942-04-11",
+      "kind": "Attack",
+      "text": "The RAF recorded nine aircraft burnt out at Luqa.",
+      "source": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/middle-east-campaigns-vol-xi-malta-june-1940-may-1945/",
+      "locator": "RAF Air Historical Branch, Malta, Chronological Summary, 1942-04-11.",
+      "precision": "day"
+    },
+    {
+      "field": "luqa",
+      "campaign": "malta",
+      "from": "1942-04-12",
+      "to": "1942-04-12",
+      "kind": "Field condition",
+      "text": "The RAF recorded craters across the runways and dispersals and three Wellingtons burnt out.",
+      "source": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/middle-east-campaigns-vol-xi-malta-june-1940-may-1945/",
+      "locator": "RAF Air Historical Branch, Malta, Chronological Summary, 1942-04-12.",
+      "precision": "day"
+    },
+    {
+      "field": "luqa",
+      "campaign": "malta",
+      "from": "1942-10-13",
+      "to": "1942-10-13",
+      "kind": "Attack",
+      "text": "The main raids fell on Luqa; the RAF account describes limited damage at the field.",
+      "source": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/middle-east-campaigns-vol-xi-malta-june-1940-may-1945/",
+      "locator": "RAF Air Historical Branch, Malta, Chronological Summary, 1942-10-13.",
+      "precision": "day"
+    },
+    {
+      "field": "qrendi",
+      "campaign": "malta",
+      "from": "1942-11-10",
+      "to": "1942-11-10",
+      "kind": "Operational use",
+      "text": "The RAF Heraldry Trust dates the station opening to 10 November; it reports that no formal closure date is known.",
+      "source": "https://www.rafht.co.uk/index.php/2016/06/27/krendi-qrendi/",
+      "locator": "RAF Heraldry Trust, Krendi (Qrendi), station history.",
+      "precision": "day"
+    },
+    {
+      "field": "ta-kali",
+      "campaign": "malta",
+      "from": "1941-05-01",
+      "to": "1942-11-30",
+      "kind": "Station",
+      "text": "The station chronology lists No. 249 Squadron from May 1941 to November 1942. The boundaries have month precision.",
+      "source": "https://www.historyofwar.org/air/units/RAF/249_wwII.html",
+      "locator": "No. 249 Squadron RAF · Stations, Takali.",
+      "precision": "window"
+    },
+    {
+      "field": "ta-kali",
+      "campaign": "malta",
+      "from": "1942-04-03",
+      "to": "1942-04-03",
+      "kind": "Field condition",
+      "text": "Ta’ Qali was temporarily closed during the airfield attacks.",
+      "source": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/middle-east-campaigns-vol-xi-malta-june-1940-may-1945/",
+      "locator": "RAF Air Historical Branch, Malta, Chronological Summary, 1942-04-03.",
+      "precision": "day"
+    },
+    {
+      "field": "ta-kali",
+      "campaign": "malta",
+      "from": "1942-04-21",
+      "to": "1942-04-21",
+      "kind": "Attack",
+      "text": "The campaign narrative identifies aircraft losses at Ta’ Qali after the Calendar reinforcement.",
+      "source": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/middle-east-campaigns-vol-xi-malta-june-1940-may-1945/",
+      "locator": "RAF Air Historical Branch, Malta, Chronological Summary, 1942-04-21.",
+      "precision": "day"
+    },
+    {
+      "field": "ta-kali",
+      "campaign": "malta",
+      "from": "1942-10-14",
+      "to": "1942-10-14",
+      "kind": "Field condition",
+      "text": "Raids put Ta’ Qali temporarily out of use.",
+      "source": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/middle-east-campaigns-vol-xi-malta-june-1940-may-1945/",
+      "locator": "RAF Air Historical Branch, Malta, Chronological Summary, 1942-10-14.",
+      "precision": "day"
+    },
+    {
+      "field": "deelen",
+      "campaign": "marketgarden",
+      "from": "1944-09-03",
+      "to": "1944-09-03",
+      "kind": "Field condition",
+      "text": "After RAF raids on 15 August and 3 September, Deelen was reported badly damaged and unusable.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Netherlands.pdf#page=9",
+      "locator": "H. L. de Zeng IV, Netherlands, Deelen entry, PDF p. 9, 15 Aug 44.",
+      "precision": "day"
+    },
+    {
+      "field": "a-1",
+      "campaign": "normandy",
+      "from": "1944-09-05",
+      "to": "1944-09-05",
+      "kind": "Movement",
+      "text": "The USAAF register dates release from American control. Local or subsequent flying is outside this entry.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=16",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, A-1, date of release. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "a-10",
+      "campaign": "normandy",
+      "from": "1944-11-04",
+      "to": "1944-11-04",
+      "kind": "Movement",
+      "text": "The USAAF register dates release from American control. Local or subsequent flying is outside this entry.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=17",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, A-10, date of release. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "a-2",
+      "campaign": "normandy",
+      "from": "1944-09-15",
+      "to": "1944-09-15",
+      "kind": "Movement",
+      "text": "The USAAF register dates release from American control. Local or subsequent flying is outside this entry.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=16",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, A-2, date of release. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "a-3",
+      "campaign": "normandy",
+      "from": "1944-09-01",
+      "to": "1944-09-01",
+      "kind": "Movement",
+      "text": "The USAAF register dates release from American control. Local or subsequent flying is outside this entry.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=16",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, A-3, date of release. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "a-6",
+      "campaign": "normandy",
+      "from": "1944-09-18",
+      "to": "1944-09-18",
+      "kind": "Movement",
+      "text": "The USAAF register dates release from American control. Local or subsequent flying is outside this entry.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=16",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, A-6, date of release. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "a-7",
+      "campaign": "normandy",
+      "from": "1944-09-15",
+      "to": "1944-09-15",
+      "kind": "Movement",
+      "text": "The USAAF register dates release from American control. Local or subsequent flying is outside this entry.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=16",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, A-7, date of release. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "a-8",
+      "campaign": "normandy",
+      "from": "1944-10-05",
+      "to": "1944-10-05",
+      "kind": "Movement",
+      "text": "The USAAF register dates release from American control. Local or subsequent flying is outside this entry.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=16",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, A-8, date of release. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "a-9",
+      "campaign": "normandy",
+      "from": "1944-10-05",
+      "to": "1944-10-05",
+      "kind": "Movement",
+      "text": "The USAAF register dates release from American control. Local or subsequent flying is outside this entry.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=17",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, A-9, date of release. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "ashford",
+      "campaign": "normandy",
+      "from": "1944-06-01",
+      "to": "1944-06-30",
+      "kind": "Operational use",
+      "text": "The 406th Fighter Group used Ashford for Normandy cover and reconnaissance during June.",
+      "source": "https://www.armyaircorpsmuseum.org/406th_Fighter_Group.cfm",
+      "locator": "406th Fighter Group · History and stations, Normandy operations.",
+      "precision": "window"
+    },
+    {
+      "field": "carpiquet",
+      "campaign": "normandy",
+      "from": "1944-06-06",
+      "to": "1944-06-06",
+      "kind": "Field condition",
+      "text": "Station personnel demolished the runway on D-Day.",
+      "source": "https://www.ww2.dk/Airfields%20-%20France.pdf#page=77",
+      "locator": "H. L. de Zeng IV, France, Caen-Carpiquet entry, PDF p. 77, 6 Jun 44.",
+      "precision": "day"
+    },
+    {
+      "field": "carpiquet",
+      "campaign": "normandy",
+      "from": "1944-07-09",
+      "to": "1944-07-09",
+      "kind": "Captured",
+      "text": "Canadian troops took the field. It later served the Allies as B.17.",
+      "source": "https://www.ww2.dk/Airfields%20-%20France.pdf#page=77",
+      "locator": "H. L. de Zeng IV, France, Caen-Carpiquet entry, PDF p. 77, 9 Jul 44.",
+      "precision": "day"
+    },
+    {
+      "field": "odiham",
+      "campaign": "normandy",
+      "from": "1944-04-01",
+      "to": "1944-06-29",
+      "kind": "Station",
+      "text": "The station table places No. 430 Squadron RCAF at Odiham until the move to France.",
+      "source": "https://www.historyofwar.org/air/units/RCAF/430_wwII.html",
+      "locator": "No. 430 Squadron RCAF · Locations, Odiham.",
+      "precision": "interval"
+    },
+    {
+      "field": "sommervieu",
+      "campaign": "normandy",
+      "from": "1944-06-14",
+      "to": "1944-06-14",
+      "kind": "Construction",
+      "text": "Construction began at B.8 under the 24th Airfield Construction Group.",
+      "source": "https://www.anciens-aerodromes.com/?p=132430",
+      "locator": "Robinard, Sommervieu, Date de début de la construction.",
+      "precision": "day"
+    },
+    {
+      "field": "sommervieu",
+      "campaign": "normandy",
+      "from": "1944-06-29",
+      "to": "1944-08-14",
+      "kind": "Station",
+      "text": "No. 430 Squadron RCAF was stationed at the B.8 forward strip. The shared transfer date also appears in the preceding station entry.",
+      "source": "https://www.historyofwar.org/air/units/RCAF/430_wwII.html",
+      "locator": "No. 430 Squadron RCAF · Locations, B.8 Sommervieu.",
+      "precision": "interval"
+    },
+    {
+      "field": "tour-en-bessin",
+      "campaign": "normandy",
+      "from": "1944-07-28",
+      "to": "1944-07-28",
+      "kind": "Operational use",
+      "text": "Johnson records the field’s initial declaration for Allied military use. Earlier use by other operators is outside the USAAF register.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=17",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, A-13, initial operational date. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "tour-en-bessin",
+      "campaign": "normandy",
+      "from": "1944-08-05",
+      "to": "1944-08-05",
+      "kind": "Movement",
+      "text": "The 406th Fighter Group station list dates its move to Tour-en-Bessin to 5 August.",
+      "source": "https://www.armyaircorpsmuseum.org/406th_Fighter_Group.cfm",
+      "locator": "406th Fighter Group · Stations, Tour-en-Bassin.",
+      "precision": "day"
+    },
+    {
+      "field": "tour-en-bessin",
+      "campaign": "normandy",
+      "from": "1944-12-02",
+      "to": "1944-12-02",
+      "kind": "Movement",
+      "text": "The USAAF register dates release from American control. Local or subsequent flying is outside this entry.",
+      "source": "https://www.ww2gp.org/pdf/airfields/usaaf_european_airfields.pdf#page=17",
+      "locator": "D. C. Johnson, Continental Airfields, Part I, A-13, date of release. Definitions on printed p. 12.",
+      "precision": "day"
+    },
+    {
+      "field": "wethersfield",
+      "campaign": "normandy",
+      "from": "1944-07-18",
+      "to": "1944-07-18",
+      "kind": "Operational use",
+      "text": "The 416th Bomb Group mission record identifies Wethersfield as the place of take-off.",
+      "source": "https://www.416th.com/missions/mission101.html",
+      "locator": "416th Bombardment Group (Light) · Mission 101, place of take-off.",
+      "precision": "day"
+    },
+    {
+      "field": "tafaroui",
+      "campaign": "north-africa",
+      "from": "1942-11-08",
+      "to": "1942-11-08",
+      "kind": "Captured",
+      "text": "US ground forces secured Tafaraoui before the scattered airborne troops reached their objective.",
+      "source": "https://media.defense.gov/2010/May/25/2001330285/-1/-1/0/africa_to_the_alps.pdf#page=6",
+      "locator": "USAF, Africa to the Alps, Torch landings, PDF p. 6.",
+      "precision": "day"
+    },
+    {
+      "field": "tafaroui",
+      "campaign": "north-africa",
+      "from": "1942-11-08",
+      "to": "1942-11-08",
+      "kind": "Operational use",
+      "text": "Spitfires of the US 31st Fighter Group began operating from the captured field that afternoon.",
+      "source": "https://media.defense.gov/2010/May/25/2001330285/-1/-1/0/africa_to_the_alps.pdf#page=6",
+      "locator": "USAF, Africa to the Alps, 31st Fighter Group, PDF p. 6.",
+      "precision": "day"
+    },
+    {
+      "field": "bardufoss",
+      "campaign": "norway",
+      "from": "1940-05-21",
+      "to": "1940-05-21",
+      "kind": "Field condition",
+      "text": "The RAF narrative reports that the ground party had prepared the field to receive 263 Squadron’s Gladiators.",
+      "source": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/campaign-in-norway-april-june-1940/#page=88",
+      "locator": "RAF, Campaign in Norway, printed p. 86, Bardufoss and 21 May.",
+      "precision": "day"
+    },
+    {
+      "field": "bardufoss",
+      "campaign": "norway",
+      "from": "1940-05-28",
+      "to": "1940-05-28",
+      "kind": "Operational use",
+      "text": "Nos. 263 and 46 Squadrons flew patrols during the recapture of Narvik. The RAF narrative places the northern fighter operation at Bardufoss.",
+      "source": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/campaign-in-norway-april-june-1940/#page=91",
+      "locator": "RAF, Campaign in Norway, p. 89, Narvik operations of 28 May.",
+      "precision": "day"
+    },
+    {
+      "field": "fornebu",
+      "campaign": "norway",
+      "from": "1940-04-22",
+      "to": "1940-04-23",
+      "kind": "Attack",
+      "text": "An overnight RAF attack damaged German aircraft at the land aerodrome.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Norway.pdf#page=29",
+      "locator": "H. L. de Zeng IV, Norway, Oslo-Fornebu entry, PDF p. 29, 22/23 Apr 40.",
+      "precision": "window"
+    },
+    {
+      "field": "lesjaskog",
+      "campaign": "norway",
+      "from": "1940-04-24",
+      "to": "1940-04-24",
+      "kind": "Operational use",
+      "text": "No. 263 Squadron’s Gladiators reached the temporary strip on the frozen lake from HMS Glorious.",
+      "source": "https://www.rafmuseum.org.uk/documents/collections/72-A-472_Gladiator_II_N5628.pdf#page=1",
+      "locator": "RAF Museum, Gladiator N5628 individual history, pp. 1–2, 24 April.",
+      "precision": "day"
+    },
+    {
+      "field": "lesjaskog",
+      "campaign": "norway",
+      "from": "1940-04-25",
+      "to": "1940-04-25",
+      "kind": "Field condition",
+      "text": "Repeated attacks damaged the ice strip. The surviving flyable Gladiators left the lake that evening.",
+      "source": "https://www.rafmuseum.org.uk/documents/collections/72-A-472_Gladiator_II_N5628.pdf#page=2",
+      "locator": "RAF Museum, Gladiator N5628 individual history, p. 2, 25 April.",
+      "precision": "day"
+    },
+    {
+      "field": "setnesmoen",
+      "campaign": "norway",
+      "from": "1940-04-25",
+      "to": "1940-04-25",
+      "kind": "Movement",
+      "text": "Five surviving serviceable Gladiators transferred to Setnesmoen from the ice strip at Lesjaskog.",
+      "source": "https://www.rafmuseum.org.uk/documents/collections/72-A-472_Gladiator_II_N5628.pdf#page=2",
+      "locator": "RAF Museum, Gladiator N5628 individual history, p. 2, evening of 25 April.",
+      "precision": "day"
+    },
+    {
+      "field": "stavg-sola",
+      "campaign": "norway",
+      "from": "1940-04-11",
+      "to": "1940-04-11",
+      "kind": "Attack",
+      "text": "The gazetteer records an RAF attack on the occupied airfield.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Norway.pdf#page=37",
+      "locator": "H. L. de Zeng IV, Norway, Stavanger-Sola/Land entry, PDF p. 37, 11 Apr 40.",
+      "precision": "day"
+    },
+    {
+      "field": "balice",
+      "campaign": "poland",
+      "from": "1939-09-01",
+      "to": "1939-09-01",
+      "kind": "Attack",
+      "text": "The surprise attack at the airstrip caught the commander of 121 Escadrille as he took off.",
+      "source": "https://muzeumlotnictwa.pl/lotnicy-2-pulku-lotniczego/",
+      "locator": "Polish Aviation Museum, biographies of 2 Air Regiment, 121 Eskadra and 1 September at Balice.",
+      "precision": "day"
+    },
+    {
+      "field": "okecie",
+      "campaign": "poland",
+      "from": "1939-08-29",
+      "to": "1939-08-29",
+      "kind": "Movement",
+      "text": "IV/1 Fighter Squadron Group under Adam Kowalczyk left Okęcie for its mobilization field at Poniatów.",
+      "source": "https://szlak.powiat-legionowski.pl/pl/d/7ca1fd1c36dec1d71eaa5a5c414a7009#page=2",
+      "locator": "K. Klimaszewski, Lotnisko polowe w folwarku Poniatów, p. 2, 29 August.",
+      "precision": "day"
+    },
+    {
+      "field": "poniatow",
+      "campaign": "poland",
+      "from": "1939-08-29",
+      "to": "1939-08-29",
+      "kind": "Station",
+      "text": "The 113th and 114th fighter escadrilles dispersed to Poniatów before the invasion.",
+      "source": "https://ipn.gov.pl/ftp/pamiecpl/pamiecpl_09_2013.pdf#page=48",
+      "locator": "Pamięć.pl, September 2013, printed p. 45, 29 August mobilization.",
+      "precision": "day"
+    },
+    {
+      "field": "poniatow",
+      "campaign": "poland",
+      "from": "1939-09-01",
+      "to": "1939-09-01",
+      "kind": "Station",
+      "text": "Ten PZL P.7s of 123 Escadrille joined the field early that morning according to the district history.",
+      "source": "https://szlak.powiat-legionowski.pl/pl/d/7ca1fd1c36dec1d71eaa5a5c414a7009#page=2",
+      "locator": "K. Klimaszewski, p. 2, account of 1 September.",
+      "precision": "day"
+    },
+    {
+      "field": "poniatow",
+      "campaign": "poland",
+      "from": "1939-09-03",
+      "to": "1939-09-03",
+      "kind": "Movement",
+      "text": "113 Escadrille left Poniatów after orders to move to Radzików.",
+      "source": "https://szlak.powiat-legionowski.pl/pl/d/7ca1fd1c36dec1d71eaa5a5c414a7009#page=3",
+      "locator": "K. Klimaszewski, p. 3, 3 September departure.",
+      "precision": "day"
+    },
+    {
+      "field": "radzikow",
+      "campaign": "poland",
+      "from": "1939-09-03",
+      "to": "1939-09-03",
+      "kind": "Movement",
+      "text": "The order transferring the fighter units from Poniatów names Radzików as destination; the recorded same-day departure was by 113 Escadrille.",
+      "source": "https://szlak.powiat-legionowski.pl/pl/d/7ca1fd1c36dec1d71eaa5a5c414a7009#page=3",
+      "locator": "K. Klimaszewski, p. 3, 3 September orders and departure.",
+      "precision": "day"
+    },
+    {
+      "field": "rakowice",
+      "campaign": "poland",
+      "from": "1939-09-01",
+      "to": "1939-09-01",
+      "kind": "Attack",
+      "text": "German bombing damaged the main hangar; it survives in the Polish Aviation Museum.",
+      "source": "https://muzeumlotnictwa.pl/en/about-the-museum/museum-history/",
+      "locator": "Polish Aviation Museum, history timeline, 1 September 1939 and caption of post-raid photograph.",
+      "precision": "day"
+    },
+    {
+      "field": "zielonka",
+      "campaign": "poland",
+      "from": "1939-08-29",
+      "to": "1939-08-29",
+      "kind": "Station",
+      "text": "The 111th and 112th fighter escadrilles dispersed to the concealed field near Warsaw.",
+      "source": "https://ipn.gov.pl/ftp/pamiecpl/pamiecpl_09_2013.pdf#page=48",
+      "locator": "Pamięć.pl, September 2013, printed p. 45, Januszewicz and 112 Eskadra.",
+      "precision": "day"
+    },
+    {
+      "field": "capodichino",
+      "campaign": "reichdefense",
+      "from": "1944-05-28",
+      "to": "1944-05-28",
+      "kind": "Movement",
+      "text": "The 332nd Fighter Group left Capodichino when it transferred to Ramitelli.",
+      "source": "https://media.defense.gov/2025/Jun/12/2003737849/-1/-1/0/TUSKEGEE%20AIRMEN%20CHRONOLOGY.PDF",
+      "locator": "332d Fighter Group · Chronology, 28 May 1944.",
+      "precision": "day"
+    },
+    {
+      "field": "grafton-underwood",
+      "campaign": "reichdefense",
+      "from": "1943-06-22",
+      "to": "1943-06-22",
+      "kind": "Operational use",
+      "text": "The 384th Bomb Group flew its first European combat operation after deploying to Grafton Underwood.",
+      "source": "https://384thbombardmentgroupmuseum.org.uk/discover/about-the-384th",
+      "locator": "384th Bombardment Group · Group history, arrival and first mission.",
+      "precision": "day"
+    },
+    {
+      "field": "ramitelli",
+      "campaign": "reichdefense",
+      "from": "1944-05-28",
+      "to": "1944-05-28",
+      "kind": "Movement",
+      "text": "The 332nd Fighter Group transferred to Ramitelli, its new fighter escort base.",
+      "source": "https://media.defense.gov/2025/Jun/12/2003737849/-1/-1/0/TUSKEGEE%20AIRMEN%20CHRONOLOGY.PDF",
+      "locator": "332d Fighter Group · Chronology, 28 May 1944.",
+      "precision": "day"
+    },
+    {
+      "field": "baneasa",
+      "campaign": "romania",
+      "from": "1944-08-26",
+      "to": "1944-08-26",
+      "kind": "Attack",
+      "text": "The US Fifteenth Air Force bombed the field. Its reports claimed damage to aircraft and buildings.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Romania.pdf#page=13",
+      "locator": "H. L. de Zeng IV, Romania, Bukarest-Băneasa entry, PDF p. 13, 26 Aug 44.",
+      "precision": "day"
+    },
+    {
+      "field": "qrendi",
+      "campaign": "sicily",
+      "from": "1943-06-01",
+      "to": "1943-09-30",
+      "kind": "Station",
+      "text": "No. 185 Squadron’s station list identifies Qrendi in June–September. It supported the invasion from Malta.",
+      "source": "https://www.historyofwar.org/air/units/RAF/185_wwII.html",
+      "locator": "No. 185 Squadron RAF · Stations, Qrendi.",
+      "precision": "window"
+    },
+    {
+      "field": "sania-ramel",
+      "campaign": "spain",
+      "from": "1936-07-20",
+      "to": "1936-07-20",
+      "kind": "Operational use",
+      "text": "Three Fokker transports began flying the cross-strait airlift from the Tétouan field.",
+      "source": "https://publicaciones.defensa.gob.es/media/downloadable/files/links/a/e/aeroplano_21.pdf#page=84",
+      "locator": "Aeroplano 21, Spanish Ministry of Defence, PDF p. 84, 20 July flights between Sania Ramel and Tablada.",
+      "precision": "day"
+    },
+    {
+      "field": "tablada",
+      "campaign": "spain",
+      "from": "1936-07-20",
+      "to": "1936-07-20",
+      "kind": "Operational use",
+      "text": "Fokker transports carried troops across the Strait to Seville-Tablada.",
+      "source": "https://publicaciones.defensa.gob.es/media/downloadable/files/links/a/e/aeroplano_21.pdf#page=84",
+      "locator": "Aeroplano 21, Spanish Ministry of Defence, PDF p. 84, 20 July flights between Sania Ramel and Tablada.",
+      "precision": "day"
+    },
+    {
+      "field": "tablada",
+      "campaign": "spain",
+      "from": "1936-08-25",
+      "to": "1936-08-25",
+      "kind": "Station",
+      "text": "An Italian pilot’s archival photograph is captioned at Tablada airfield, confirming the site’s continued use.",
+      "source": "https://www.associazione4stormo.it/archivio-dequal/",
+      "locator": "Associazione 4° Stormo Gorizia, Archivio Dequal, deq027, Aeroporto di Tablada-Sevilla, 25 agosto 1936.",
+      "precision": "day"
+    },
+    {
+      "field": "peenemuende",
+      "campaign": "v-weapons",
+      "from": "1943-08-17",
+      "to": "1943-08-18",
+      "kind": "Field condition",
+      "text": "The research complex suffered heavy damage in the night raid. The gazetteer records that the airfield escaped the bombing.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf#page=326",
+      "locator": "H. L. de Zeng IV, Germany [1937 Borders], Karlshagen entry, PDF p. 326, 17/18 Aug 43.",
+      "precision": "window"
+    },
+    {
+      "field": "peenemuende",
+      "campaign": "v-weapons",
+      "from": "1944-07-18",
+      "to": "1944-07-18",
+      "kind": "Field condition",
+      "text": "The raid damaged the research complex; the gazetteer distinguishes the airfield, which escaped damage.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf#page=326",
+      "locator": "H. L. de Zeng IV, Germany [1937 Borders], Karlshagen entry, PDF p. 326, 18 Jul 44.",
+      "precision": "day"
+    },
+    {
+      "field": "peenemuende",
+      "campaign": "v-weapons",
+      "from": "1944-08-04",
+      "to": "1944-08-04",
+      "kind": "Field condition",
+      "text": "The airfield again appears to have escaped damage during the raid on the complex.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf#page=326",
+      "locator": "H. L. de Zeng IV, Germany [1937 Borders], Karlshagen entry, PDF p. 326, 4 Aug 44.",
+      "precision": "day"
+    },
+    {
+      "field": "bydgoszcz",
+      "campaign": "vistula-oder",
+      "from": "1945-01-23",
+      "to": "1945-01-23",
+      "kind": "Captured",
+      "text": "Soviet forces took the airfield at Bydgoszcz.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=10",
+      "locator": "H. L. de Zeng IV, Poland, Bromberg entry, PDF p. 10, 23 Jan 45.",
+      "precision": "day"
+    },
+    {
+      "field": "udetfeld",
+      "campaign": "vistula-oder",
+      "from": "1945-01-18",
+      "to": "1945-01-20",
+      "kind": "Movement",
+      "text": "The field was evacuated and its facilities demolished as the Soviet advance approached.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=58",
+      "locator": "H. L. de Zeng IV, Poland, Udetfeld entry, PDF p. 58, 18-20 Jan 45.",
+      "precision": "window"
+    },
+    {
+      "field": "warzyn",
+      "campaign": "vistula-oder",
+      "from": "1945-01-14",
+      "to": "1945-01-14",
+      "kind": "Movement",
+      "text": "The German unit evacuated the strip and destroyed two of its remaining aircraft there.",
+      "source": "https://www.ww2.dk/Airfields%20-%20Poland.pdf#page=61",
+      "locator": "H. L. de Zeng IV, Poland, Warzyn entry, PDF p. 61, 14 Jan 45.",
+      "precision": "day"
+    }
+  ]
+}

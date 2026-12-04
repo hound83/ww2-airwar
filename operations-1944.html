@@ -8,6 +8,9 @@
   <meta name="description" content="Source-linked Allied bombing and German air defence records from January to July 1944.">
   <title>Air operations, January–July 1944 | European Air War Atlas</title>
   <link rel="stylesheet" href="./dist/operations-1944.css">
+  <script defer src="./dist/archive-playback-places.js"></script>
+  <script defer src="./dist/archive-aerial-data.js"></script>
+  <script defer src="./dist/archive-airfield-data.js"></script>
   <script defer src="./dist/operations-1944.js"></script>
 </head>
 <body>
@@ -23,6 +26,7 @@
       <h1>Air operations<br><em>January–July 1944</em></h1>
       <p>Compare Allied bombing and tactical air operations with German reports. Open each record for its scope and source.</p>
       <div class="intro-links">
+        <a href="#archive-playback">Play the records</a>
         <a href="#coverage">Monthly coverage</a>
         <a id="json-download" href="./research/transcriptions/operations-january-june-1944.json" download>Download timeline (JSON)</a>
         <a id="davis-download" href="./research/transcriptions/davis-western-targets-may-july-1944.csv" download>Download Davis target rows (CSV)</a>
@@ -55,6 +59,8 @@
             <option value="both">Dates with both sides</option>
             <option value="linked">Matched or possible links</option>
             <option value="returns">German loss evidence</option>
+            <option value="aerial">Dated aerial photograph of a reported place</option>
+            <option value="airfield">Identified airfield in the mission worksheet</option>
           </select></label>
           <label class="query">Location, unit or mission <input type="search" name="q" placeholder="e.g. Schweinfurt"></label>
         </form>
@@ -62,6 +68,21 @@
         <button type="button" id="csv-download" disabled>Download filtered records (CSV)</button>
       </div>
       <noscript><p>The timeline requires JavaScript. The source-linked timeline JSON is available above.</p></noscript>
+      <details class="panel archive-playback" id="archive-playback">
+        <summary>Play the filtered records <span class="muted" id="archive-playback-count"></span></summary>
+        <div class="archive-playback-controls">
+          <label>Archive record <select id="archive-playback-record" disabled></select></label>
+          <div class="archive-playback-actions" role="group" aria-label="Record playback">
+            <button type="button" id="archive-playback-prev" disabled>Previous</button>
+            <button type="button" id="archive-playback-play" aria-pressed="false" disabled>Play</button>
+            <button type="button" id="archive-playback-next" disabled>Next</button>
+          </div>
+        </div>
+        <p id="archive-playback-status" class="muted" role="status"></p>
+        <div id="archive-playback-map"></div>
+        <div id="archive-playback-frame"></div>
+        <p class="archive-playback-footer"><a href="./map-coverage.html">Map and source coverage</a></p>
+      </details>
       <div id="days"></div>
       <button type="button" id="more" hidden>Show more dates</button>
     </section>

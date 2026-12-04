@@ -1,0 +1,20 @@
+# Historical playback evidence
+
+The supplementary sequences in the Campaign Explorer draw on the existing specialist dossiers and the convoy tables. Each frame links to its historical source and its corresponding Atlas record. A campaign episode, mission case and diary entry can describe the same action at different scales. Their sequences stay separate, so adding their row counts would not give the number of unique missions flown.
+
+| Sequence | Published records used | Geographic meaning |
+| --- | ---: | --- |
+| Mission evidence across 20 campaigns | 78 | 41 entries mark an explicitly named area, field or identifiable point in the account. The label states whether it concerns a departure, attack, affected town or regional operation. The other accounts retain their narrative and source. |
+| Bagration / Malta / Sicily | 15 / 16 / 23 | Positions and date ranges follow the corresponding specialist dossiers. A displayed start date can open a multi-day case. |
+| Defence of the Reich | 13 | Markers show reported target areas. |
+| Bodenplatte chronology | 16 | Seven records refer to a particular mapped site. The remaining records describe the wider operation. |
+| Big Week archive | 15 | Selected RAF, USAAF and German records from 19–25 February, including the preceding night. The source archive includes other wartime activities on those days. An absent day in this sequence has no selected record. |
+| No. 403 Squadron at Dieppe | 6 | The squadron diary dates three patrols, the arrival over Dieppe and two landings. The unreported landing locations and the third patrol's offshore position are left unplotted. [19 August diary transcription](https://rcaf403squadron.wordpress.com/2015/12/14/august-1942/) |
+| Narvik daily reporting | 18 | One row per diary date. RAF area totals and No. 263 Squadron’s counts retain their separate populations, approximate and unquantified values and explicit zeroes. The point identifies the regional reporting area. [Published returns](../../narvik.html) |
+| North Atlantic / Arctic convoys | 40 / 156 | Each departure and arrival is an endpoint record. Port and inlet positions are approximate. Named accompanying destinations, areas with no specific port, and PQ 17’s arrival range are preserved as printed. No positions between ports are supplied. [North Atlantic Table 32](https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/UK-RN-II-14.html#table32) · [Arctic Tables A/B](https://www.forposterityssake.ca/RCN-DOCS/RCND1649.pdf) |
+
+**Geographic sources.** Mission records, port names and wartime chronology remain separate from the point used to display a place. The small location registers retain individual source URLs with each point. Port-centre coordinates use the NGA World Port Index. Hvalfjord and Kola Inlet reuse the Arctic dossier’s geographical references. UK waterway centres and modern town-centre reference coordinates come from GeoNames under CC BY 4.0, rounded to three decimal places. A town-centre point represents the labelled vicinity, never an inferred runway, gun position or historical route. [World Port Index layer](https://services-eu1.arcgis.com/BuS9rtTsYEV5C0xh/arcgis/rest/services/World_Port_Index/FeatureServer/0) · [GeoNames data and attribution](https://www.geonames.org/export/) · [Licence](https://creativecommons.org/licenses/by/4.0/)
+
+**Date limits.** The stored date for a period is its first recorded day. The full window appears in the frame. For QP 13, the original table dates Reykjavík specifically while also listing Loch Ewe as a destination. Its arrival marker and date therefore refer only to Reykjavík. The North Atlantic transcription expands the year in all 40 dates as 1943. [Source audit](atlas-v12-campaign-expansion.md)
+
+The 2,103-record 1944 archive contains mission narratives alongside command totals, daily loss returns, strength snapshots and estimates. The selected Big Week records remain traceable there. Monthly Balkan evacuation totals and annual Romanian oil output remain in their reporting tables. Their reporting period does not establish a daily event or position.

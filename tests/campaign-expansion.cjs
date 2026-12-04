@@ -48,6 +48,13 @@ assert.equal(arctic.filter(r=>r.direction==="eastbound").length,42);
 assert.equal(arctic.filter(r=>r.direction==="westbound").length,36);
 for (const r of arctic) assert.equal(r.sailed,r.arrived+r.returned+r.aircraft+r.submarine+r.surface+r.mines+r.foundered,r.convoy);
 assert.equal(atlantic.length,20);
+for (const passage of atlantic) {
+  assert.match(passage.departure,/^1943-/);
+  assert.match(passage.arrival,/^1943-/);
+  assert.ok(passage.departure <= passage.arrival && passage.departurePort && passage.arrivalPort);
+}
+assert.equal(atlantic[0].departure,"1943-04-06");
+assert.equal(atlantic.at(-1).arrival,"1943-06-04");
 assert.equal(atlantic.find(r=>r.convoy==="ONS 5").stragglersLostToEnemy,2);
 assert.equal(atlantic.find(r=>r.convoy==="HX 235").collisionLosses,1);
 assert.equal(atlantic.find(r=>r.convoy==="SC 130").inConvoyLostToEnemy,0);

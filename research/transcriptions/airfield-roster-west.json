@@ -1,0 +1,1348 @@
+{
+  "locations": [
+    {
+      "campaign": "bigweek",
+      "place": "Ansbach",
+      "field": "ansbach",
+      "name": "Ansbach",
+      "lat": 49.30833,
+      "lon": 10.64167,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Ansbach historical field entry, PDF p. 24.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Cambrai-Épinoy",
+      "field": "cambrai-epinoy",
+      "name": "Cambrai-Épinoy",
+      "lat": 50.22222,
+      "lon": 3.16944,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Cambrai-Épinoy historical field entry, PDF p. 82.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Cormeilles",
+      "field": "cormeilles-station-unspecified",
+      "name": "Cormeilles (station, individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The station is identified only to the named locality."
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Fels am Wagram",
+      "field": "fels-am-wagram",
+      "name": "Fels am Wagram",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Hildesheim",
+      "field": "hildesheim",
+      "name": "Hildesheim",
+      "lat": 52.18083,
+      "lon": 9.94722,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Hildesheim historical field entry, PDF p. 289.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Husum",
+      "field": "husum",
+      "name": "Husum",
+      "lat": 54.5,
+      "lon": 9.06667,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Husum historical field entry, PDF p. 301.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Jüterbog-Waldlager",
+      "field": "juterbog-waldlager",
+      "name": "Jüterbog-Waldlager",
+      "lat": 51.99583,
+      "lon": 12.99722,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Jüterbog-Waldlager historical field entry, PDF p. 317.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Leipheim",
+      "field": "davis-ge-leipheim",
+      "name": "Leipheim",
+      "lat": 48.44028,
+      "lon": 10.23333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Leipheim, PDF p. 388. Gazetteer independently dates a raid to 1944-07-19.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Ludwigslust",
+      "field": "ludwigslust",
+      "name": "Ludwigslust",
+      "lat": 53.3,
+      "lon": 11.50556,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Ludwigslust historical field entry, PDF p. 412.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Mainz-Finthen",
+      "field": "mainz-finthen",
+      "name": "Mainz-Finthen",
+      "lat": 49.96667,
+      "lon": 8.15,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Mainz-Finthen historical field entry, PDF p. 424.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Mönchengladbach",
+      "field": "monchengladbach",
+      "name": "Mönchengladbach",
+      "lat": 51.18056,
+      "lon": 6.39306,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, München-Gladbach historical field entry, PDF p. 452.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Neubiberg",
+      "field": "neubiberg",
+      "name": "Neubiberg",
+      "lat": 48.07361,
+      "lon": 11.64167,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Neubiberg historical field entry, PDF p. 466.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Oettingen",
+      "field": "oettingen",
+      "name": "Oettingen",
+      "lat": 48.925,
+      "lon": 10.53889,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Oettingen historical field entry, PDF p. 503.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Oldenburg",
+      "field": "davis-ge-oldenburg",
+      "name": "Oldenburg",
+      "lat": 53.17778,
+      "lon": 8.175,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Oldenburg, PDF p. 506. Gazetteer independently dates a raid to 1944-05-30.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Parchim",
+      "field": "parchim",
+      "name": "Parchim",
+      "lat": 53.42778,
+      "lon": 11.78611,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Parchim historical field entry, PDF p. 517.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Rheine",
+      "field": "rheine-station-unspecified",
+      "name": "Rheine (station, individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The station is identified only to the named locality."
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Rotenburg",
+      "field": "davis-ge-rotenburg",
+      "name": "Rotenburg",
+      "lat": 53.12778,
+      "lon": 9.35833,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Rotenburg, PDF p. 579. Gazetteer independently dates a raid to 1944-05-30.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Stendal",
+      "field": "stendal",
+      "name": "Stendal",
+      "lat": 52.63333,
+      "lon": 11.83333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Stendal historical field entry, PDF p. 627.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Stuttgart-Echterdingen",
+      "field": "stuttgart-echterdingen",
+      "name": "Stuttgart-Echterdingen",
+      "lat": 48.6875,
+      "lon": 9.20417,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Echterdingen, historical field heading on PDF p. 151.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Völkenrode",
+      "field": "volkenrode",
+      "name": "Völkenrode",
+      "lat": 52.29722,
+      "lon": 10.44722,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Völkenrode, historical field heading on PDF p. 669.",
+      "note": ""
+    },
+    {
+      "campaign": "bigweek",
+      "place": "Wiesbaden-Erbenheim",
+      "field": "wiesbaden-erbenheim",
+      "name": "Wiesbaden-Erbenheim",
+      "lat": 50.04861,
+      "lon": 8.32222,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Wiesbaden-Erbenheim historical field entry, PDF p. 700.",
+      "note": ""
+    },
+    {
+      "campaign": "bodenplatte",
+      "place": "Asch (Y-29)",
+      "field": "asch",
+      "name": "Asch / Zutendaal",
+      "lat": 50.95,
+      "lon": 5.6,
+      "geoSource": "./research/transcriptions/bodenplatte-1945-01-01.json",
+      "geoLocator": "Y-29",
+      "note": ""
+    },
+    {
+      "campaign": "bodenplatte",
+      "place": "Babenhausen",
+      "field": "babenhausen",
+      "name": "Babenhausen",
+      "lat": 49.955556,
+      "lon": 8.970833,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf#page=33",
+      "geoLocator": "de Zeng, Babenhausen, Hesse; the unit list on PDF p. 34 places II./JG 4 here in December 1944–January 1945. PDF p. 33.",
+      "note": ""
+    },
+    {
+      "campaign": "bodenplatte",
+      "place": "Darmstadt-Griesheim",
+      "field": "darmstadt-griesheim",
+      "name": "Darmstadt-Griesheim",
+      "lat": 49.85278,
+      "lon": 8.58889,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Darmstadt-Griesheim historical field entry, PDF p. 118.",
+      "note": ""
+    },
+    {
+      "campaign": "bodenplatte",
+      "place": "Eindhoven (B.78)",
+      "field": "eindhoven",
+      "name": "Eindhoven",
+      "lat": 51.45,
+      "lon": 5.38,
+      "geoSource": "./research/transcriptions/bodenplatte-1945-01-01.json",
+      "geoLocator": "B-78",
+      "note": ""
+    },
+    {
+      "campaign": "bodenplatte",
+      "place": "Frankfurt/Rhein-Main",
+      "field": "frankfurt-rhein-main",
+      "name": "Frankfurt/Rhein-Main",
+      "lat": 50.04444,
+      "lon": 8.59028,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Frankfurt – Rhein-Main, historical field heading on PDF p. 188.",
+      "note": ""
+    },
+    {
+      "campaign": "dieppe",
+      "place": "Abbeville",
+      "field": "abbeville-station-unspecified",
+      "name": "Abbeville (station, individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The station is identified only to the named locality."
+    },
+    {
+      "campaign": "dieppe",
+      "place": "Beaumont-le-Roger",
+      "field": "davis-fr-beaumont-le-roger",
+      "name": "Beaumont-le-Roger",
+      "lat": 49.09444,
+      "lon": 0.78889,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Beaumont-le-Roger, PDF p. 37. Named field in the worksheet and matching gazetteer entry.",
+      "note": ""
+    },
+    {
+      "campaign": "dieppe",
+      "place": "Eindhoven",
+      "field": "eindhoven",
+      "name": "Eindhoven",
+      "lat": 51.45,
+      "lon": 5.38,
+      "geoSource": "./research/transcriptions/bodenplatte-1945-01-01.json",
+      "geoLocator": "B-78",
+      "note": ""
+    },
+    {
+      "campaign": "dieppe",
+      "place": "Maupertus",
+      "field": "maupertus",
+      "name": "Maupertus",
+      "lat": 49.65,
+      "lon": -1.47083,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Cherbourg-Maupertus, historical field heading on PDF p. 104.",
+      "note": ""
+    },
+    {
+      "campaign": "dieppe",
+      "place": "Saint-Omer",
+      "field": "saint-omer-station-unspecified",
+      "name": "Saint-Omer (station, individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The station is identified only to the named locality."
+    },
+    {
+      "campaign": "dieppe",
+      "place": "Tricqueville",
+      "field": "tricqueville",
+      "name": "Tricqueville",
+      "lat": 49.3375,
+      "lon": 0.4625,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Triqueville, historical field heading on PDF p. 366.",
+      "note": ""
+    },
+    {
+      "campaign": "dieppe",
+      "place": "Wevelgem",
+      "field": "wevelgem",
+      "name": "Wevelgem",
+      "lat": 50.81944,
+      "lon": 3.20833,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Belgium%20and%20Luxembourg.pdf",
+      "geoLocator": "de Zeng, Wevelghem, historical field heading on PDF p. 37.",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Bönninghardt",
+      "field": "bonninghardt",
+      "name": "Bönninghardt",
+      "lat": 51.57083,
+      "lon": 6.48333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Bönninghardt historical field entry, PDF p. 73.",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Cambrai",
+      "field": "cambrai-station-unspecified",
+      "name": "Cambrai (station, individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The station is identified only to the named locality."
+    },
+    {
+      "campaign": "france1940",
+      "place": "Dortmund",
+      "field": "dortmund",
+      "name": "Dortmund",
+      "lat": 51.541667,
+      "lon": 7.558333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf#page=139",
+      "geoLocator": "de Zeng, Dortmund-Brackel airfield; the unit list dates II./JG 26 to January–July 1940. PDF p. 139.",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Dreux",
+      "field": "dreux",
+      "name": "Dreux–Vernouillet",
+      "lat": 48.70556,
+      "lon": 1.36389,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Dreux (Dreux-Vernouillet), PDF p. 147.",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Essen-Mülheim",
+      "field": "essen-mulheim",
+      "name": "Essen-Mülheim",
+      "lat": 51.40806,
+      "lon": 6.94167,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Essen-Mülheim historical field entry, PDF p. 170.",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Gelsenkirchen-Buer",
+      "field": "gelsenkirchen-buer",
+      "name": "Gelsenkirchen-Buer",
+      "lat": 51.55556,
+      "lon": 7.06806,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Gelsenkirchen-Buer historical field entry, PDF p. 216.",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Hopsten",
+      "field": "hopsten",
+      "name": "Hopsten",
+      "lat": 52.34444,
+      "lon": 7.54167,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Hopsten historical field entry, PDF p. 296.",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Kirchenhellen",
+      "field": "kirchenhellen",
+      "name": "Kirchenhellen",
+      "lat": 51.61389,
+      "lon": 6.86667,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf",
+      "geoLocator": "de Zeng, Kirchhellen historical field entry, PDF p. 339.",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Krefeld",
+      "field": "krefeld",
+      "name": "Krefeld",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Laon-Chambry",
+      "field": "laon-chambry",
+      "name": "Laon-Chambry",
+      "lat": 49.59778,
+      "lon": 3.63611,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Laon-Chambry historical field entry, PDF p. 198.",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Le Zoute",
+      "field": "knokke",
+      "name": "Knokke / Le Zoute",
+      "lat": 51.356,
+      "lon": 3.349,
+      "geoSource": "https://en.wikipedia.org/wiki/Advanced_landing_ground",
+      "geoLocator": "B-83, Knokke–Le Zoute",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Niedermendig",
+      "field": "niedermendig",
+      "name": "Niedermendig",
+      "lat": 50.3625,
+      "lon": 7.308333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Germany%20%5B1937%20Borders%5D.pdf#page=487",
+      "geoLocator": "de Zeng, Nieder Mendig / Niedermendig airfield. PDF p. 487.",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Nivelles",
+      "field": "nivelles",
+      "name": "Nivelles",
+      "lat": 50.59444,
+      "lon": 4.35833,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Belgium%20and%20Luxembourg.pdf",
+      "geoLocator": "de Zeng, Nivelles historical field entry, PDF p. 26.",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Schaffen",
+      "field": "schaffen",
+      "name": "Schaffen",
+      "lat": 51.00417,
+      "lon": 5.06667,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Belgium%20and%20Luxembourg.pdf",
+      "geoLocator": "de Zeng, Diest-Schaffen historical field entry, PDF p. 14.",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Schiphol, later Buiksloot",
+      "field": "schiphol",
+      "name": "Amsterdam–Schiphol",
+      "lat": 52.3125,
+      "lon": 4.8,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Netherlands.pdf",
+      "geoLocator": "de Zeng, Amsterdam-Schiphol, PDF p. 5. First of two published historical positions.",
+      "note": "Departure and later dispersal at two separately named fields."
+    },
+    {
+      "campaign": "france1940",
+      "place": "Schiphol, later Buiksloot",
+      "field": "buiksloot",
+      "name": "Buiksloot",
+      "lat": 52.4,
+      "lon": 4.9,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Netherlands.pdf#page=4",
+      "geoLocator": "de Zeng, Amsterdam/Nord (Buiksloot) emergency landing ground; source coordinate to whole minutes. PDF p. 4.",
+      "note": "Departure and later dispersal at two separately named fields."
+    },
+    {
+      "campaign": "france1940",
+      "place": "Suippes",
+      "field": "suippes",
+      "name": "Suippes",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Vitry-le-François",
+      "field": "vitry-le-francois",
+      "name": "Vitry-le-François",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": ""
+    },
+    {
+      "campaign": "france1940",
+      "place": "Wez-Thuisy",
+      "field": "wez-thuisy",
+      "name": "Wez-Thuisy",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": ""
+    },
+    {
+      "campaign": "italy",
+      "place": "Asa",
+      "field": "asa",
+      "name": "Asa",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": ""
+    },
+    {
+      "campaign": "italy",
+      "place": "Capaccio",
+      "field": "capaccio",
+      "name": "Capaccio",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": ""
+    },
+    {
+      "campaign": "italy",
+      "place": "Paestum",
+      "field": "paestum",
+      "name": "Paestum",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": ""
+    },
+    {
+      "campaign": "italy",
+      "place": "Sele",
+      "field": "sele",
+      "name": "Sele",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": ""
+    },
+    {
+      "campaign": "italy",
+      "place": "Tusciano",
+      "field": "tusciano",
+      "name": "Tusciano",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": ""
+    },
+    {
+      "campaign": "malta",
+      "place": "Gela",
+      "field": "gela-station-unspecified",
+      "name": "Gela (station, individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The station is identified only to the named locality."
+    },
+    {
+      "campaign": "malta",
+      "place": "San Pietro",
+      "field": "biscari",
+      "name": "Biscari / San Pietro",
+      "lat": 37.095833,
+      "lon": 14.494444,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20Italy%20Sicily%20and%20Sardinia.pdf#page=212",
+      "geoLocator": "de Zeng, San Pietro (Biscari), PDF p. 212, historical airfield reference point.",
+      "preferredPosition": true,
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Aldermaston",
+      "field": "aldermaston",
+      "name": "Aldermaston",
+      "lat": 51.366920471191,
+      "lon": -1.1423330307007,
+      "geoSource": "https://www.abct.org.uk/airfields/aldermaston/",
+      "geoLocator": "ABCT historical airfield location marker, Aldermaston.",
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Balderton",
+      "field": "balderton",
+      "name": "Balderton",
+      "lat": 53.038277076824,
+      "lon": -0.78342403267743,
+      "geoSource": "https://www.abct.org.uk/airfields/balderton/",
+      "geoLocator": "ABCT historical airfield location marker, Balderton.",
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Barkston Heath",
+      "field": "barkston-heath",
+      "name": "Barkston Heath",
+      "lat": 52.960607367341,
+      "lon": -0.56049406528473,
+      "geoSource": "https://www.abct.org.uk/airfields/barkston-heath/",
+      "geoLocator": "ABCT historical airfield location marker, Barkston Heath.",
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Chilbolton",
+      "field": "chilbolton",
+      "name": "Chilbolton",
+      "lat": 51.140608661312,
+      "lon": -1.4416331283865,
+      "geoSource": "https://www.abct.org.uk/airfields/chilbolton/",
+      "geoLocator": "ABCT historical airfield location marker, Chilbolton.",
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Cottesmore",
+      "field": "cottesmore",
+      "name": "Cottesmore",
+      "lat": 52.731873735009,
+      "lon": -0.6543712153798,
+      "geoSource": "https://www.abct.org.uk/airfields/cottesmore/",
+      "geoLocator": "ABCT historical airfield location marker, Cottesmore.",
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Folkingham",
+      "field": "folkingham",
+      "name": "Folkingham",
+      "lat": 52.857949039432,
+      "lon": -0.4434771835804,
+      "geoSource": "https://www.abct.org.uk/airfields/folkingham/",
+      "geoLocator": "ABCT historical airfield location marker, Folkingham.",
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Fulbeck",
+      "field": "fulbeck",
+      "name": "Fulbeck",
+      "lat": 53.049024080738,
+      "lon": -0.65869210811798,
+      "geoSource": "https://www.abct.org.uk/airfields/fulbeck/",
+      "geoLocator": "ABCT historical airfield location marker, Fulbeck.",
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Greenham Common",
+      "field": "greenham-common",
+      "name": "Greenham Common",
+      "lat": 51.37895402257,
+      "lon": -1.2808176068938,
+      "geoSource": "https://www.abct.org.uk/airfields/greenham-common/",
+      "geoLocator": "ABCT historical airfield location marker, Greenham Common.",
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Langar",
+      "field": "langar",
+      "name": "Langar",
+      "lat": 52.893521439306,
+      "lon": -0.90371494198916,
+      "geoSource": "https://www.abct.org.uk/airfields/langar/",
+      "geoLocator": "ABCT historical airfield location marker, Langar.",
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Membury",
+      "field": "membury",
+      "name": "Membury",
+      "lat": 51.473808208689,
+      "lon": -1.5590925216675,
+      "geoSource": "https://www.abct.org.uk/airfields/membury/",
+      "geoLocator": "ABCT historical airfield location marker, Membury.",
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Ramsbury",
+      "field": "ramsbury",
+      "name": "Ramsbury",
+      "lat": 51.43109618401,
+      "lon": -1.6109943389893,
+      "geoSource": "https://www.abct.org.uk/airfields/ramsbury/",
+      "geoLocator": "ABCT historical airfield location marker, Ramsbury.",
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Saltby",
+      "field": "saltby",
+      "name": "Saltby",
+      "lat": 52.828864225091,
+      "lon": -0.71431964635849,
+      "geoSource": "https://www.abct.org.uk/airfields/saltby/",
+      "geoLocator": "ABCT historical airfield location marker, Saltby.",
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Spanhoe",
+      "field": "spanhoe",
+      "name": "Spanhoe",
+      "lat": 52.565287888511,
+      "lon": -0.62281632423401,
+      "geoSource": "https://www.abct.org.uk/airfields/spanhoe/",
+      "geoLocator": "ABCT historical airfield location marker, Spanhoe.",
+      "note": ""
+    },
+    {
+      "campaign": "marketgarden",
+      "place": "Welford Park",
+      "field": "welford-park",
+      "name": "Welford Park",
+      "lat": 51.467875015188,
+      "lon": -1.3982014656067,
+      "geoSource": "https://www.abct.org.uk/airfields/welford/",
+      "geoLocator": "ABCT historical airfield location marker, Welford Park.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Bircham Newton",
+      "field": "bircham-newton",
+      "name": "Bircham Newton",
+      "lat": 52.876140337323,
+      "lon": 0.65056377649307,
+      "geoSource": "https://www.abct.org.uk/airfields/bircham-newton/",
+      "geoLocator": "ABCT historical airfield location marker, Bircham Newton.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Brize Norton",
+      "field": "brize-norton",
+      "name": "Brize Norton",
+      "lat": 51.750654736771,
+      "lon": -1.5792690515518,
+      "geoSource": "https://www.abct.org.uk/airfields/brize-norton/",
+      "geoLocator": "ABCT historical airfield location marker, Brize Norton.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Castle Archdale",
+      "field": "castle-archdale",
+      "name": "Castle Archdale",
+      "lat": 54.480537414551,
+      "lon": -7.7271041870117,
+      "geoSource": "https://www.abct.org.uk/airfields/castle-archdale/",
+      "geoLocator": "ABCT historical airfield location marker, Castle Archdale.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Champfleury–La Perthe",
+      "field": "champfleuryla-perthe",
+      "name": "Champfleury–La Perthe",
+      "lat": 48.6125,
+      "lon": 3.96528,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, La Perthe, historical field heading on PDF p. 200.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Chivenor",
+      "field": "chivenor",
+      "name": "Chivenor",
+      "lat": 51.088681114825,
+      "lon": -4.1540795795736,
+      "geoSource": "https://www.abct.org.uk/airfields/chivenor/",
+      "geoLocator": "ABCT historical airfield location marker, Chivenor.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Cormeilles-en-Vexin",
+      "field": "cormeilles-en-vexin",
+      "name": "Cormeilles-en-Vexin",
+      "lat": 49.09861,
+      "lon": 2.03333,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Cormeilles-en-Vexin, historical field heading on PDF p. 119.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Croft",
+      "field": "croft",
+      "name": "Croft",
+      "lat": 54.45417,
+      "lon": -1.5625,
+      "geoSource": "https://www.rafweb.org/Stations/Stations-C.htm",
+      "geoLocator": "Croft, North Yorkshire, station location. Nos. 431 and 434 arrived in December 1943.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Davidstow Moor",
+      "field": "davidstow-moor",
+      "name": "Davidstow Moor",
+      "lat": 50.63583351279,
+      "lon": -4.6174112064764,
+      "geoSource": "https://www.abct.org.uk/airfields/davidstow-moor/",
+      "geoLocator": "ABCT historical airfield location marker, Davidstow Moor.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Dishforth",
+      "field": "dishforth",
+      "name": "Dishforth",
+      "lat": 54.140997197257,
+      "lon": -1.4192969799042,
+      "geoSource": "https://www.abct.org.uk/airfields/dishforth/",
+      "geoLocator": "ABCT historical airfield location marker, Dishforth.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Dreux",
+      "field": "dreux",
+      "name": "Dreux–Vernouillet",
+      "lat": 48.70556,
+      "lon": 1.36389,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Dreux (Dreux-Vernouillet), PDF p. 147.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "East Moor",
+      "field": "east-moor",
+      "name": "East Moor",
+      "lat": 54.069468989288,
+      "lon": -1.0846917629242,
+      "geoSource": "https://www.abct.org.uk/airfields/east-moor/",
+      "geoLocator": "ABCT historical airfield location marker, East Moor.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Fairford",
+      "field": "fairford",
+      "name": "Fairford",
+      "lat": 51.681875275983,
+      "lon": -1.7799862623215,
+      "geoSource": "https://www.abct.org.uk/airfields/fairford/",
+      "geoLocator": "ABCT historical airfield location marker, Fairford.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Gransden Lodge",
+      "field": "gransden-lodge",
+      "name": "Gransden Lodge",
+      "lat": 52.177777272179,
+      "lon": -0.11304469406605,
+      "geoSource": "https://www.abct.org.uk/airfields/gransden-lodge/",
+      "geoLocator": "ABCT historical airfield location marker, Gransden Lodge.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Harwell",
+      "field": "harwell",
+      "name": "Harwell",
+      "lat": 51.574871063232,
+      "lon": -1.3116079568863,
+      "geoSource": "https://www.abct.org.uk/airfields/harwell/",
+      "geoLocator": "ABCT historical airfield location marker, Harwell.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Holmsley South",
+      "field": "holmsley-south",
+      "name": "Holmsley South",
+      "lat": 50.788586622828,
+      "lon": -1.700988650322,
+      "geoSource": "https://www.abct.org.uk/airfields/holmsley-south/",
+      "geoLocator": "ABCT historical airfield location marker, Holmsley South.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Horne",
+      "field": "horne",
+      "name": "Horne",
+      "lat": 51.172478204934,
+      "lon": -0.082259573042393,
+      "geoSource": "https://www.abct.org.uk/airfields/horne/",
+      "geoLocator": "ABCT historical airfield location marker, Horne.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Hunsdon",
+      "field": "hunsdon",
+      "name": "Hunsdon",
+      "lat": 51.805080413818,
+      "lon": 0.068520158529282,
+      "geoSource": "https://www.abct.org.uk/airfields/hunsdon/",
+      "geoLocator": "ABCT historical airfield location marker, Hunsdon.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Hurn",
+      "field": "hurn",
+      "name": "Hurn",
+      "lat": 50.778808807378,
+      "lon": -1.8408015966415,
+      "geoSource": "https://www.abct.org.uk/airfields/hurn/",
+      "geoLocator": "ABCT historical airfield location marker, Hurn.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Keevil",
+      "field": "keevil",
+      "name": "Keevil",
+      "lat": 51.313040560096,
+      "lon": -2.1117181053269,
+      "geoSource": "https://www.abct.org.uk/airfields/keevil/",
+      "geoLocator": "ABCT historical airfield location marker, Keevil.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Laval",
+      "field": "laval",
+      "name": "Laval",
+      "lat": 48.03056,
+      "lon": -0.74056,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Laval historical field entry, PDF p. 204.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Leeming",
+      "field": "leeming",
+      "name": "Leeming",
+      "lat": 54.299854719415,
+      "lon": -1.5387134552002,
+      "geoSource": "https://www.abct.org.uk/airfields/leeming/",
+      "geoLocator": "ABCT historical airfield location marker, Leeming.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Lille-Vendeville and Denain",
+      "field": "davis-fr-lille-vendeville",
+      "name": "Lille-Vendeville",
+      "lat": 50.57083,
+      "lon": 3.10139,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Lille-Vendeville, PDF p. 220. Named field in the worksheet and matching gazetteer entry.",
+      "note": "The source lists two fields for this reporting population."
+    },
+    {
+      "campaign": "normandy",
+      "place": "Lille-Vendeville and Denain",
+      "field": "davis-fr-denain-prouvy",
+      "name": "Denain",
+      "lat": 50.32917,
+      "lon": 3.45833,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Denain, PDF p. 131. Named field in the worksheet and matching gazetteer entry.",
+      "note": "The source lists two fields for this reporting population."
+    },
+    {
+      "campaign": "normandy",
+      "place": "Linton-on-Ouse",
+      "field": "linton-on-ouse",
+      "name": "Linton-on-Ouse",
+      "lat": 54.0375,
+      "lon": -1.25,
+      "geoSource": "https://www.rafweb.org/Stations/Stations-L.htm",
+      "geoLocator": "Linton-on-Ouse, station location and 1943–45 occupancy by Nos. 408 and 426.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Lupcourt",
+      "field": "lupcourt-station-unspecified",
+      "name": "Lupcourt (station, individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The station is identified only to the named locality."
+    },
+    {
+      "campaign": "normandy",
+      "place": "Middleton St George",
+      "field": "middleton-st-george",
+      "name": "Middleton St George",
+      "lat": 54.511322867653,
+      "lon": -1.4224445819855,
+      "geoSource": "https://www.abct.org.uk/airfields/middleton-st-george/",
+      "geoLocator": "ABCT historical airfield location marker, Middleton St George.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Montdidier",
+      "field": "davis-fr-montdidier",
+      "name": "Montdidier",
+      "lat": 49.67361,
+      "lon": 2.56667,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Montdidier, PDF p. 252. Gazetteer independently dates a raid to 1944-07-14.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Montdidier → Le Mans",
+      "field": "davis-fr-montdidier",
+      "name": "Montdidier",
+      "lat": 49.67361,
+      "lon": 2.56667,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Montdidier, PDF p. 252. Gazetteer independently dates a raid to 1944-07-14.",
+      "note": "Movement between two named stations within this reporting window."
+    },
+    {
+      "campaign": "normandy",
+      "place": "Montdidier → Le Mans",
+      "field": "le-mans",
+      "name": "Le Mans",
+      "lat": 47.95417,
+      "lon": 0.20389,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Le Mans historical field entry, PDF p. 209.",
+      "note": "Movement between two named stations within this reporting window."
+    },
+    {
+      "campaign": "normandy",
+      "place": "Odiham",
+      "field": "odiham",
+      "name": "Odiham",
+      "lat": 51.23614,
+      "lon": -0.94309,
+      "geoSource": "https://www.abct.org.uk/airfields/odiham/",
+      "geoLocator": "Airfields of Britain Conservation Trust, airfield location on the historical site map.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Rennes",
+      "field": "rennes-station-unspecified",
+      "name": "Rennes (station, individual field unspecified)",
+      "lat": null,
+      "lon": null,
+      "geoSource": "",
+      "geoLocator": "",
+      "note": "The station is identified only to the named locality."
+    },
+    {
+      "campaign": "normandy",
+      "place": "Saint-André-de-l’Eure",
+      "field": "davis-fr-st-andre-del-eure",
+      "name": "Saint-André-de-l’Eure",
+      "lat": 48.89167,
+      "lon": 1.26389,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Saint-André-de-l’Eure, PDF p. 320. Named field in the worksheet and matching gazetteer entry.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Skipton-on-Swale",
+      "field": "skipton-on-swale",
+      "name": "Skipton-on-Swale",
+      "lat": 54.225684394897,
+      "lon": -1.4303140640259,
+      "geoSource": "https://www.abct.org.uk/airfields/skipton-on-swale/",
+      "geoLocator": "ABCT historical airfield location marker, Skipton-on-Swale.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Tholthorpe",
+      "field": "tholthorpe",
+      "name": "Tholthorpe",
+      "lat": 54.10601579661,
+      "lon": -1.2652690410614,
+      "geoSource": "https://www.abct.org.uk/airfields/tholthorpe/",
+      "geoLocator": "ABCT historical airfield location marker, Tholthorpe.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "West Malling",
+      "field": "west-malling",
+      "name": "West Malling",
+      "lat": 51.270441,
+      "lon": 0.40487,
+      "geoSource": "https://www.abct.org.uk/airfields/west-malling/",
+      "geoLocator": "Airfields of Britain Conservation Trust, location of the Airfield marker on the site map.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Winkleigh",
+      "field": "winkleigh",
+      "name": "Winkleigh",
+      "lat": 50.86794615393,
+      "lon": -3.9597237110138,
+      "geoSource": "https://www.abct.org.uk/airfields/winkleigh/",
+      "geoLocator": "ABCT historical airfield location marker, Winkleigh.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Wittering",
+      "field": "wittering",
+      "name": "Wittering",
+      "lat": 52.613037645851,
+      "lon": -0.47588926553726,
+      "geoSource": "https://www.abct.org.uk/airfields/wittering/",
+      "geoLocator": "ABCT historical airfield location marker, Wittering.",
+      "note": ""
+    },
+    {
+      "campaign": "normandy",
+      "place": "Évreux/Fauville",
+      "field": "evreux-fauville",
+      "name": "Évreux/Fauville",
+      "lat": 49.025,
+      "lon": 1.22222,
+      "geoSource": "https://www.ww2.dk/Airfields%20-%20France.pdf",
+      "geoLocator": "de Zeng, Évreux-Fauville historical field entry, PDF p. 157.",
+      "note": ""
+    }
+  ],
+  "held": [
+    {
+      "campaign": "britain",
+      "place": "Laon/Couvron in the return · Calais-Marck in the station chronology (unresolved)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "britain",
+      "place": "Laon/Couvron in the return · Coquelles in the station chronology (unresolved)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "britain",
+      "place": "Montreuil in the return · Fiennes in the station chronology (unresolved)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "britain",
+      "place": "Pas-de-Calais",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "britain",
+      "place": "Pas-de-Calais in the return · Husum in the station chronology (unresolved)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "britain",
+      "place": "Pas-de-Calais in the return · Zerbst to Neuruppin on 7 September in the station chronology (unresolved)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "britain",
+      "place": "Saint-Omer and Saint-Inglevert in the return · Jever in the station chronology (unresolved)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "britain",
+      "place": "Saint-Omer in the return · Saint-Inglevert/Pihen in the station chronology (unresolved)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "britain",
+      "place": "Sempy in the return · Guînes in the station chronology (unresolved)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "britain",
+      "place": "South Holland in the return · Campagne-lès-Guînes in the station chronology (unresolved)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "britain",
+      "place": "South Holland in the return · Guînes-Sud in the station chronology (unresolved)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "britain",
+      "place": "South Holland in the return · Hermelinghen in the station chronology (unresolved)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "britain",
+      "place": "Wissant in the return · Sempy in the station chronology (unresolved)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "britain",
+      "place": "Étaples in the return · Guînes in the station chronology (unresolved)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "italy",
+      "place": "HMS Attacker",
+      "reason": "Shipboard aviation; the source identifies a mobile carrier rather than a shore airfield."
+    },
+    {
+      "campaign": "italy",
+      "place": "HMS Battler",
+      "reason": "Shipboard aviation; the source identifies a mobile carrier rather than a shore airfield."
+    },
+    {
+      "campaign": "italy",
+      "place": "HMS Hunter",
+      "reason": "Shipboard aviation; the source identifies a mobile carrier rather than a shore airfield."
+    },
+    {
+      "campaign": "italy",
+      "place": "HMS Stalker",
+      "reason": "Shipboard aviation; the source identifies a mobile carrier rather than a shore airfield."
+    },
+    {
+      "campaign": "italy",
+      "place": "HMS Unicorn",
+      "reason": "Shipboard aviation; the source identifies a mobile carrier rather than a shore airfield."
+    },
+    {
+      "campaign": "malta",
+      "place": "Malta",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "malta",
+      "place": "Sardinia",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "normandy",
+      "place": "Chartres / Villacoublay (accounts differ)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "normandy",
+      "place": "Montdidier → Le Mans / Flers (accounts differ)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    },
+    {
+      "campaign": "normandy",
+      "place": "Reims / Vertus (accounts differ)",
+      "reason": "Source lists a region or conflicting locations; a single airfield cannot be established."
+    }
+  ]
+}

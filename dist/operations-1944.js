@@ -20,6 +20,13 @@
   const dateText = day => dateLabel.format(new Date(day + "T00:00:00Z"));
   let data, byId, linksById, bilateral, filtered = [], limit = 12;
 
+  const playback = document.getElementById("archive-playback");
+  const playbackPart = name => document.getElementById("archive-playback-" + name);
+  const playbackRecord = playbackPart("record"), playbackPrev = playbackPart("prev"), playbackNext = playbackPart("next");
+  const playbackPlay = playbackPart("play"), playbackMap = playbackPart("map"), playbackFrame = playbackPart("frame");
+  const playbackCount = playbackPart("count"), playbackStatus = playbackPart("status");
+  let activeRecordId = "", playbackIndex = 0, playbackTimer = null, playbackOptionsDirty = true;
+
   function sourceUrl(id, page) {
     return data.sources[id].url + (page ? "#page=" + page : "");
   }
@@ -43,20 +50,24 @@
     }).join("");
   }
 
-  function card(record) {
+  function recordDetails(record) {
     const metrics = Object.entries(record.metrics).map(([key, value]) =>
       '<div><dt>' + escape(data.metrics[key]) + '</dt><dd>' + escape(record.qualifiers?.[key] || "") + fmt(value) +
       (record.derivedMetrics?.includes(key) ? ' <small>(derived)</small>' : '') + '</dd></div>').join("");
     const details = [record.units, record.aircraft].filter(Boolean).join(" · ");
     const refs = (record.references || []).map(ref => '<p>' + sourceLink(ref.source, ref.locator, ref.sourcePage) + '</p>').join("");
-    return '<details class="record"><summary><span class="title">' + escape(displayTitle(record)) +
-      '</span><span class="command">' + escape(data.forces[record.force].label) + ' · ' + escape(data.kinds[record.kind]) +
-      (record.endDate ? ' · through ' + dateText(record.endDate) : '') + '</span></summary><div class="details">' +
-      (details ? '<p>' + escape(details) + '</p>' : '') +
+    return (details ? '<p>' + escape(details) + '</p>' : '') +
       (record.localities?.length > 3 ? '<p>Reported locations · ' + escape(record.localities.join(", ")) + '</p>' : '') +
       (metrics ? '<dl class="metrics">' + metrics + '</dl>' : '<p class="muted">Aircraft counts unavailable in this entry.</p>') +
       (record.note ? '<p>' + escape(record.note) + '</p>' : '') + evidenceFor(record) +
-      '<p>' + sourceLink(record.source, record.locator, record.sourcePage) + ' · ' + escape(data.sources[record.source].type) + '</p>' + refs + '</div></details>';
+      '<p>' + sourceLink(record.source, record.locator, record.sourcePage) + ' · ' + escape(data.sources[record.source].type) + '</p>' + refs;
+  }
+
+  function card(record) {
+    return '<details class="record"><summary><span class="title">' + escape(displayTitle(record)) +
+      '</span><span class="command">' + escape(data.forces[record.force].label) + ' · ' + escape(data.kinds[record.kind]) +
+      (record.endDate ? ' · through ' + dateText(record.endDate) : '') + '</span></summary><div class="details">' +
+      recordDetails(record) + '</div></details>';
   }
 
   function side(records, side) {
@@ -69,8 +80,11 @@
     return [field("from").value || full[0], field("to").value || full[1]];
   }
 
-  function updateURL() {
-    const params = new URLSearchParams(window.AtlasReading?.params);
+  function updateURL(hash = location.hash) {
+    const params = new URLSearchParams(location.search);
+    for (const key of ["from", "to", "preset", "force", "q", "evidence", "playback"]) params.delete(key);
+    for (const [key, value] of Object.entries(window.AtlasReading?.params || {})) params.set(key, value);
+    if (playback.open && filtered.length && activeRecordId) params.set("playback", activeRecordId);
     const [from, to] = currentRange();
     if (from !== full[0]) params.set("from", from);
     if (to !== full[1]) params.set("to", to);
@@ -78,11 +92,153 @@
       if (field(name).value.trim()) params.set(name, field(name).value.trim());
     }
     const query = params.toString();
-    history.replaceState(null, "", location.pathname + (query ? "?" + query : "") + location.hash);
+    history.replaceState(null, "", location.pathname + (query ? "?" + query : "") + hash);
     for (const button of presets) {
       const [start, end] = ranges[button.dataset.range];
       button.setAttribute("aria-pressed", String(start === from && end === to));
     }
+  }
+
+  function pausePlayback() {
+    clearInterval(playbackTimer);
+    playbackTimer = null;
+    playbackPlay.textContent = "Play";
+    playbackPlay.setAttribute("aria-pressed", "false");
+  }
+
+  function relatedPlaybackLinks(record) {
+    const links = linksById.get(record.id) || [];
+    const peers = new Set(links.flatMap(link => link.records).filter(id => id !== record.id));
+    if (!peers.size) return "";
+    const items = [...peers].map(id => {
+      const peer = byId.get(id);
+      const query = new URLSearchParams(location.search);
+      if (!filtered.some(row => row.id === id)) {
+        for (const key of ["from", "to", "preset", "force", "q", "evidence"]) query.delete(key);
+      }
+      query.set("playback", id);
+      return '<li><a href="?' + escape(query.toString()) + '#archive-playback">' +
+        escape(dateText(peer.date) + " · " + displayTitle(peer)) + '</a></li>';
+    });
+    return '<p><strong>Related archive records</strong></p><ul>' + items.join("") + '</ul>';
+  }
+
+  function aerialEvidence(record) {
+    const catalogue = window.AtlasArchiveAerial;
+    const photo = catalogue?.photos[catalogue.recordPhotos[record.id]];
+    if (!photo) {
+      return '<p id="archive-aerial-note" class="muted">' +
+        (catalogue ? "" : "The aerial-search index could not be loaded.") + '</p>';
+    }
+    const monthOnly = photo.date.length === 7;
+    const observed = new Date((monthOnly ? photo.date + "-01" : photo.date) + "T00:00:00Z");
+    const printedDate = observed.toLocaleDateString("en-GB", {
+      year: "numeric", month: monthOnly ? "long" : "short", day: monthOnly ? undefined : "numeric", timeZone: "UTC"
+    });
+    const first = record.date.slice(0, photo.date.length);
+    const last = (record.endDate || record.date).slice(0, photo.date.length);
+    const when = photo.date < first ? "Earlier photograph" : photo.date > last ? "Later photograph" :
+      monthOnly ? "Photograph from the same month" : "Photograph from the record period";
+    const source = photo.url.startsWith("https://data.geopf.fr/") ? "IGN scan (TIFF)" : "Historic England catalogue";
+    const subject = photo.basis === "identified airfield" ? " covering the worksheet airfield" : " covering a mapped locality";
+    return '<p id="archive-aerial-note"><strong>' + when + subject + '</strong><br><a href="' +
+      escape(photo.url) + '">' + escape(photo.place + " · " + printedDate + " · " + source) + '</a></p>';
+  }
+
+  function fieldEvidence(record) {
+    const fields = window.AtlasArchiveAirfields?.[record.id];
+    if (!fields?.length) return "";
+    const previousDay = new Date(record.date + "T00:00:00Z");
+    previousDay.setUTCDate(previousDay.getUTCDate() - 1);
+    const from = previousDay.toISOString().slice(0, 10), to = record.endDate || record.date;
+    const items = fields.map(field => {
+      const params = new URLSearchParams({campaign: "western-missions", field: field.id, from, to, archiveRecord: record.id});
+      return '<a href="./airfields.html?' + escape(params.toString()) + '">' + escape(field.name) + '</a>';
+    });
+    return '<p id="archive-field-links"><strong>Airfields identified in the mission worksheet</strong><br>' +
+      'Compare ' + dateText(from) + ' and ' + dateText(to) + ' · ' + items.join(' · ') + '</p>';
+  }
+
+  function renderPlayback() {
+    const visible = playback.open && filtered.length > 0;
+    const record = visible ? filtered[playbackIndex] : null;
+    playbackRecord.disabled = !visible;
+    playbackPrev.disabled = !visible || playbackIndex === 0;
+    playbackNext.disabled = !visible || playbackIndex === filtered.length - 1;
+    playbackPlay.disabled = !visible || filtered.length < 2;
+    if (!record) {
+      playbackStatus.textContent = playback.open ? "No records match these filters." : "";
+      playbackFrame.replaceChildren();
+      window.AtlasArchivePlaces?.draw(playbackMap, null, []);
+      return;
+    }
+    if (playbackOptionsDirty) {
+      playbackRecord.innerHTML = filtered.map(row => '<option value="' + escape(row.id) + '">' +
+        escape(dateText(row.date) + " · " + data.forces[row.force].label + " · " + displayTitle(row)) + '</option>').join("");
+      playbackOptionsDirty = false;
+    }
+    playbackRecord.value = record.id;
+    playbackStatus.textContent = "Record " + number.format(playbackIndex + 1) + " of " + number.format(filtered.length) +
+      " · " + dateText(record.date) + (record.endDate && record.endDate !== record.date ? " through " + dateText(record.endDate) : "") + " 1944";
+    playbackFrame.innerHTML = '<article><h3>' + escape(displayTitle(record)) + '</h3><p>' +
+      escape(data.forces[record.force].label + " · " + data.kinds[record.kind]) + '</p><div class="details">' +
+      aerialEvidence(record) + fieldEvidence(record) + recordDetails(record) + relatedPlaybackLinks(record) + '</div></article>';
+    const photoNote = playbackFrame.querySelector("#archive-aerial-note");
+    const drawing = window.AtlasArchivePlaces?.draw(playbackMap, record, filtered);
+    if (!photoNote.textContent) {
+      photoNote.textContent = "The search found no aerial photograph linked to this record in the IGN and Historic England indexes.";
+      drawing?.then(mapped => {
+        if (!photoNote.isConnected || !Number.isInteger(mapped)) return;
+        photoNote.textContent = mapped ?
+          "The IGN and Historic England indexes yielded no wartime photograph covering the mapped localities." :
+          "The source records gave no mapped locality or identified airfield for this search of the IGN and Historic England aerial indexes.";
+      });
+    }
+  }
+
+  function selectPlayback(index, automatic = false) {
+    if (!automatic || index >= filtered.length - 1) pausePlayback();
+    playbackIndex = Math.max(0, Math.min(index, filtered.length - 1));
+    activeRecordId = filtered[playbackIndex]?.id || "";
+    updateURL("#archive-playback");
+    renderPlayback();
+  }
+
+  function syncPlayback() {
+    pausePlayback();
+    playbackIndex = Math.max(0, filtered.findIndex(row => row.id === activeRecordId));
+    if (filtered.length) activeRecordId = filtered[playbackIndex].id;
+    const end = filtered.reduce((latest, row) => (row.endDate || row.date) > latest ? (row.endDate || row.date) : latest, "");
+    playbackCount.textContent = filtered.length ? number.format(filtered.length) + " records · " + dateText(filtered[0].date) +
+      " – " + dateText(end) + " 1944" : "0 records";
+    playbackOptionsDirty = true;
+    if (!filtered.length) playbackRecord.replaceChildren();
+  }
+
+  function bindPlayback(params) {
+    activeRecordId = params.get("playback") || "";
+    playback.open = playback.open || Boolean(activeRecordId || location.hash === "#archive-playback");
+    playbackRecord.addEventListener("change", () => selectPlayback(playbackRecord.selectedIndex));
+    playbackPrev.addEventListener("click", () => selectPlayback(playbackIndex - 1));
+    playbackNext.addEventListener("click", () => selectPlayback(playbackIndex + 1));
+    playbackPlay.addEventListener("click", () => {
+      if (playbackTimer !== null) { pausePlayback(); return; }
+      if (filtered.length < 2) return;
+      if (playbackIndex === filtered.length - 1) selectPlayback(0);
+      playbackPlay.textContent = "Pause";
+      playbackPlay.setAttribute("aria-pressed", "true");
+      playbackTimer = setInterval(() => selectPlayback(playbackIndex + 1, true), 4000);
+    });
+    playback.addEventListener("toggle", () => {
+      pausePlayback();
+      updateURL(playback.open ? "#archive-playback" : location.hash === "#archive-playback" ? "" : location.hash);
+      renderPlayback();
+    });
+    window.addEventListener("hashchange", () => {
+      if (location.hash === "#archive-playback") playback.open = true;
+    });
+    document.addEventListener("visibilitychange", () => { if (document.hidden) pausePlayback(); });
+    window.addEventListener("pagehide", pausePlayback);
   }
 
   function renderDays() {
@@ -118,10 +274,14 @@
       (evidence !== "both" || hasBilateral(record)) &&
       (evidence !== "linked" || linksById.has(record.id)) &&
       (evidence !== "returns" || ["loss-return", "loss-type"].includes(record.kind)) &&
+      (evidence !== "aerial" || Object.hasOwn(window.AtlasArchiveAerial?.recordPhotos || {}, record.id)) &&
+      (evidence !== "airfield" || Object.hasOwn(window.AtlasArchiveAirfields || {}, record.id)) &&
       (!q || searchText([record.name, record.units, record.aircraft, ...(record.localities || [])]
         .filter(Boolean).join(" ")).includes(q))) : [];
     limit = 12;
+    syncPlayback();
     updateURL();
+    renderPlayback();
     renderDays();
   }
 
@@ -213,6 +373,7 @@
     coverageForce.addEventListener("change", renderCoverage);
     more.addEventListener("click", () => { limit += 12; renderDays(); });
     csv.addEventListener("click", downloadCsv);
+    bindPlayback(params);
     renderCoverage();
     applyFilters();
   }

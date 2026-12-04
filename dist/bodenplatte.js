@@ -268,6 +268,7 @@
       updateMarkers?.(field, controls.outcome.value);
       $("field-code").textContent = field.code + " · " + field.country + " · " + field.status;
       $("field-name").textContent = field.name;
+      $("field-comparison").href = "./airfields.html?campaign=bodenplatte&field=" + encodeURIComponent(field.id);
       $("field-story").textContent = field.story || "";
       $("field-story").hidden = !field.story;
       $("field-allied").textContent = field.allied;

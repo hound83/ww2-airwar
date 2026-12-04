@@ -38,6 +38,7 @@ const matching=()=>D.campaigns.filter(matches);
 const visibleOnMap=()=>matching().filter(c=>state.all||active(c));
 function cancelPlay(){if(state.play!==null){clearInterval(state.play);state.play=null;}$("play-time").textContent="▶ Play";}
 function updateMonth(month){
+ window.AtlasPlayback?.navigate();
  window.AtlasNormandyOperations?.onNavigate();
  if(monthIdx(month)<0||monthIdx(month)>LMAX-LMIN)return;
  state.month=month;
@@ -59,6 +60,7 @@ function recordCampaignSelection(id, moment) {
  window.history.replaceState(window.history.state, "", url);
 }
 function pickCampaign(id,fly=true,share=false){
+ window.AtlasPlayback?.navigate();
  window.AtlasNormandyOperations?.onNavigate();
  const c=D.campaigns.find(x=>x.id===id);if(!c)return;cancelPlay();
  const changed=state.selected!==id;
@@ -81,7 +83,7 @@ function pickCampaign(id,fly=true,share=false){
  }
  if(fly&&state.map){const z=state.map.getZoom();state.map.flyTo([c.focus.lat,c.focus.lng],Math.max(6,Math.min(9,z)),{duration:.6});}
 }
-function selectMoment(cId,date,lat,lng,title,share=false){
+function selectMoment(cId,date,lat,lng,title,share=false,fly=true){
  pickCampaign(cId,false);
  if(date&&date.slice(0,7)!==state.month)updateMonth(date.slice(0,7));
  const c=D.campaigns.find(x=>x.id===cId);
@@ -89,9 +91,10 @@ function selectMoment(cId,date,lat,lng,title,share=false){
  state.selectedMoment=date+"|"+title;
  if (share) recordCampaignSelection(cId, {date, title});
  renderMoments();
- if(state.map)state.map.flyTo([lat,lng],Math.max(7,Math.min(10,state.map.getZoom())),{duration:.6});
+ if(fly&&state.map)state.map.flyTo([lat,lng],Math.max(7,Math.min(10,state.map.getZoom())),{duration:.6});
 }
 function selectChapter(id,fit=true){
+ window.AtlasPlayback?.navigate();
  window.AtlasNormandyOperations?.onNavigate();
  const c=D.campaigns.find(x=>x.id===state.selected),ch=c?.chapters?.find(x=>x.id===id);
  if((c?.story || c?.episodeMap) && ch){cancelPlay();state.month=ch.start.slice(0,7);renderTime();}
@@ -247,7 +250,7 @@ function setupMap(){
 function drawMap(){
  if(!state.mapMarkers||!state.map)return;
  state.mapMarkers.clearLayers();
- if(window.AtlasNormandyOperations?.draw(state))return;
+ if(window.AtlasPlayback?.draw(state) || window.AtlasNormandyOperations?.draw(state))return;
  const L=window.L,cs=visibleOnMap();
  const selectedCampaign=D.campaigns.find(c=>c.id===state.selected);
  const chosenPhase=selectedCampaign?.chapters?.find(ch=>ch.id===state.selectedChapter);
@@ -491,7 +494,19 @@ function momentUrl(campaign, moment) {
 }
 const studyDate = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 
+function syncMapLinks(campaign, operation) {
+ let query = "campaign=" + encodeURIComponent(campaign) + (operation ? "&operation=" + encodeURIComponent(operation) : "");
+ const position = window.AtlasPlayback?.position?.(campaign, operation);
+ if (position) query += "&playback=" + encodeURIComponent(position.series) + "&moment=" + position.moment;
+ const chapter = window.AtlasReading?.params?.fromChapter;
+ if (chapter) query += "&fromChapter=" + encodeURIComponent(chapter);
+ for (const [id, file] of [["open-airfield-dates","airfields.html"],["open-aerial-photos","aerial-comparison.html"],["open-map-coverage","map-coverage.html"]]) {
+  const link = $(id);
+  if (link) link.href = "./" + file + "?" + query;
+ }
+}
 function renderDossier(){
+ syncMapLinks(state.selected);
  const c=D.campaigns.find(x=>x.id===state.selected);
  const study = window.AtlasCampaignStudies?.[c?.id] || window.AtlasExpansionIndex?.studies[c?.id];
  const chapterLink = $("dossier-europe");
@@ -740,7 +755,7 @@ function renderSources(){
  const unique=new Map(catalogue.map(x=>[x.url,x]));
  $("source-catalogue").innerHTML=[...unique.values()].map(x=>'<article><b>'+esc(x.name)+'</b><small>'+esc(x.detail)+'</small><a target="_blank" rel="noopener noreferrer" href="'+esc(x.url)+'">Open original ↗</a></article>').join("");
 }
-function update(){renderTime();renderDossier();renderCampaignList();renderMoments();drawMap();window.AtlasNormandyOperations?.sync();}
+function update(){renderTime();renderDossier();renderCampaignList();renderMoments();drawMap();window.AtlasNormandyOperations?.sync();window.AtlasPlayback?.sync();}
 function init(){
  // Keep the originating campaign when Back reloads the document after a case study.
  $("dossier-facts-jump").addEventListener("click", event => {
@@ -807,5 +822,5 @@ function init(){
  renderLosses();renderForces();
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
-window.GrandAirWarV77={campaigns:D.campaigns,groupEvidence,renderBritainClaimReview,lossRows,groupRows,forcePoints,clipEuropeanLand:europeanLand,visibleOnMap,choose:pickCampaign,chooseMoment:selectMoment,chooseChapter:selectChapter,setMonth:updateMonth,monthIdx,atIdx,selected:()=>state.selected,selectedChapter:()=>state.selectedChapter,active,map:()=>state.map,refreshMap:drawMap};
+window.GrandAirWarV77={syncMapLinks,campaigns:D.campaigns,groupEvidence,renderBritainClaimReview,lossRows,groupRows,forcePoints,clipEuropeanLand:europeanLand,visibleOnMap,choose:pickCampaign,chooseMoment:selectMoment,chooseChapter:selectChapter,setMonth:updateMonth,monthIdx,atIdx,selected:()=>state.selected,selectedChapter:()=>state.selectedChapter,active,map:()=>state.map,refreshMap:drawMap};
 })();

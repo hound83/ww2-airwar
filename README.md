@@ -1,6 +1,8 @@
 # European Air War Atlas (1936–May 1945)
 
-**Current public version · v12.0.** The Campaign Explorer contains 42 dossiers. The expansion adds 22 campaigns, 93 dated episodes and 95 source-scoped figures across the Atlantic, northern and western Europe, the Mediterranean, North Africa and the Eastern Front. Four reporting tables add 114 convoy, evacuation and oil records. [Explore the new campaigns](https://hound83.github.io/ww2-airwar/campaign-expansion.html) · [Source and scope notes](research/sources/atlas-v12-campaign-expansion.md)
+**Current public version · v13.0.** Follow all 42 campaigns on the historical map, play a dated operation, compare the evidence for an airfield on two dates, or slide an archive photograph over a map of the same ground. The coverage report lists the missing dates, geographic positions and photographs by campaign, operation and location. [Open the Atlas on Cloudflare](https://ww2-airwar.hound83.workers.dev/) · [Play Operation Cobra](https://ww2-airwar.hound83.workers.dev/grand-air-war-v80?campaign=normandy&playback=cobra#campaign-playback) · [Airfield dates](https://ww2-airwar.hound83.workers.dev/airfields) · [Aerial photographs](https://ww2-airwar.hound83.workers.dev/aerial-comparison) · [Coverage report](https://ww2-airwar.hound83.workers.dev/map-coverage) · [Dekkingsrapport in het Nederlands](https://ww2-airwar.hound83.workers.dev/dekkingsrapport)
+
+**v12.0 campaign expansion.** The Campaign Explorer contains 42 dossiers. The expansion adds 22 campaigns, 93 dated episodes and 95 source-scoped figures across the Atlantic, northern and western Europe, the Mediterranean, North Africa and the Eastern Front. Four reporting tables add 114 convoy, evacuation and oil records. [Explore the new campaigns](https://hound83.github.io/ww2-airwar/campaign-expansion.html) · [Source and scope notes](research/sources/atlas-v12-campaign-expansion.md)
 
 **v11.0, What changed because aircraft flew?** Seven studies compare supply received, shipping and beach cover, and German industrial recovery. The dossier audit reviews 40 questions across 20 campaigns and identifies the next record needed for each side. [Read the studies](https://hound83.github.io/ww2-airwar/operational-effects.html) · [Explore the dossier audit](https://hound83.github.io/ww2-airwar/dossier-audit.html) · [Research notes](research/sources/atlas-v11-operational-effects.md)
 
@@ -84,7 +86,7 @@ Historical coverage is incomplete by design. **Unobserved does not mean zero.** 
 
 ## Architecture
 
-This is a **static GitHub Pages site** (HTML, CSS, JavaScript; no backend/database). Avoid unnecessary framework migrations.
+Cloudflare Workers Static Assets serves the Atlas on its production domain. GitHub Pages publishes the same HTML, CSS, JavaScript and historical data.
 
 | Location | Purpose |
 |---|---|
@@ -94,12 +96,14 @@ This is a **static GitHub Pages site** (HTML, CSS, JavaScript; no backend/databa
 | `physics/research-model-v2.4.html` | Frozen hosted research physics snapshot; do not confuse with physics repo |
 | `research/transcriptions/` | Source-backed canonical research input records |
 | `research/sources/` | Evidence, rights, outstanding source verification and provenance |
-| `scripts/build-web.cjs` | Rebuilds performance data and hosted `index.html` |
+| `scripts/build-web.cjs` | Rebuilds the hosted pages, map evidence, CSVs and both coverage reports |
 | `tests/` | Data, build, rendering, source-coverage and interactive regression checks |
 
 The v7.5 registry currently includes four source-transcribed test configurations, 89 research placeholders and two illustrative references. The four source-transcribed configurations are **not** independently calibrated model results.
 
 ## Develop and verify
+
+`npm run build` regenerates the Atlas and places the public files in `.wrangler/atlas-assets`. The connected `ww2-airwar` Worker uses `wrangler.jsonc` for preview and production deployments.
 
 Node.js **22+** recommended. No npm install required for standard tests.
 

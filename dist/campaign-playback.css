@@ -1,0 +1,32 @@
+.campaign-playback { margin: 14px 0; border: 1px solid #536864; border-radius: 12px; background: #15292d; color: #ebede6; }
+.campaign-playback[hidden] { display: none; }
+.campaign-playback > summary { cursor: pointer; padding: 11px 16px; }
+.campaign-playback > summary strong { margin-inline: 5px 12px; color: #f0d8a4; }
+#playback-caption { color: #b6c8c0; }
+.playback-body { padding: 0 16px 13px; }
+.playback-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 14px; }
+.playback-controls label { display: grid; min-width: 0; gap: 2px; color: #c1cfc7; font-size: .88em; }
+.playback-controls select, .playback-buttons button { min-height: 36px; border: 1px solid #698276; border-radius: 6px; background: #102227; color: #f4ede0; padding: 4px 8px; max-width: 100%; }
+.playback-controls label:nth-child(2) { flex: 1 1 15rem; }
+.playback-buttons { display: flex; gap: 4px; }
+.playback-buttons button { min-width: 40px; }
+.playback-buttons button:disabled { opacity: .44; cursor: default; }
+#playback-play { min-width: 74px; }
+#playback-frame { margin: 12px 0 6px; }
+#playback-dateline { font-size: .87em; color: #d7bf8e; }
+#playback-title { margin: 2px 0; font-size: 1.2em; }
+#playback-note { margin: 2px 0; max-width: 100ch; }
+.playback-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 7px 18px; font-size: .92em; }
+.playback-links a, .playback-links summary { color: #a4dacc; }
+.playback-links summary { cursor: pointer; }
+.playback-links ul { margin: 4px 0; padding-left: 18px; }
+.playback-place { display: block; width: 20px; height: 20px; border-radius: 50%; border: 3px solid #273536; background: #ffce68; box-shadow: 0 0 0 3px #fff4d2; }
+.playback-place.arrived { animation: playback-arrival .7s ease-out; }
+@keyframes playback-arrival { from { box-shadow: 0 0 0 11px #fff2c2; } to { box-shadow: 0 0 0 3px #fff4d2; } }
+.operation-place.playback-arrived > i { animation: playback-arrival .7s ease-out; }
+@media (prefers-reduced-motion: reduce) { .playback-place.arrived, .operation-place.playback-arrived > i { animation: none; } }
+@media (max-width: 540px) {
+  #playback-caption { display: block; margin-left: 17px; }
+  .playback-controls label { flex: 1 1 100%; }
+  .playback-buttons button, .playback-controls select { min-height: 42px; }
+}

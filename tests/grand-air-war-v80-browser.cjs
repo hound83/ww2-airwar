@@ -21,6 +21,10 @@ const check=async()=>{
  const browser=await chromium.launch({headless:true,args:["--no-sandbox"],...(process.env.ATLAS_CHROMIUM_PATH?{executablePath:process.env.ATLAS_CHROMIUM_PATH}:{})});
  try{
   await require("./campaign-expansion-browser.cjs")(browser,base);
+  await require("./campaign-playback-browser.cjs")(browser,base);
+  await require("./airfield-comparison-browser.cjs")(browser,base);
+  await require("./aerial-comparison-browser.cjs")(browser,base);
+  await require("./historical-map-links-browser.cjs")(browser,base);
   await require("./operational-effects-browser.cjs")(browser,base,root);
   await require("./campaign-evidence-browser.cjs")(browser,base);
   await require("./force-rosters-browser.cjs")(browser,base,root);

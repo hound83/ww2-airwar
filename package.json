@@ -1,0 +1,7 @@
+{
+  "name": "ww2-airwar",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-web.cjs && node scripts/build-cloudflare-assets.cjs"
+  }
+}

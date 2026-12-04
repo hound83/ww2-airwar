@@ -1,0 +1,109 @@
+{
+  "id": "operations-1944",
+  "name": "Air operations, January–July 1944",
+  "url": "./operations-1944.html#archive-playback",
+  "first_date": "1944-01-01",
+  "last_date": "1944-07-31",
+  "records": 2103,
+  "mapped_records": 777,
+  "distinct_start_dates": 213,
+  "period_records": 1095,
+  "locality_register": "./research/transcriptions/operations-1944-places.json",
+  "towns": 228,
+  "source_labels": 398,
+  "records_with_town_or_printed_coordinates": 775,
+  "records_with_worksheet_airfields": 24,
+  "worksheet_airfields": 48,
+  "records_mapped_only_by_worksheet_airfield": 2,
+  "records_with_source_coordinates": 2,
+  "by_kind": [
+    {
+      "id": "mission",
+      "name": "Numbered mission",
+      "records": 162,
+      "mapped_records": 113,
+      "distinct_start_dates": 127,
+      "period_records": 0
+    },
+    {
+      "id": "raid",
+      "name": "Diary raid",
+      "records": 699,
+      "mapped_records": 412,
+      "distinct_start_dates": 150,
+      "period_records": 639
+    },
+    {
+      "id": "support",
+      "name": "Support mission",
+      "records": 644,
+      "mapped_records": 62,
+      "distinct_start_dates": 157,
+      "period_records": 453
+    },
+    {
+      "id": "fighter-mission",
+      "name": "Fighter mission",
+      "records": 12,
+      "mapped_records": 5,
+      "distinct_start_dates": 12,
+      "period_records": 0
+    },
+    {
+      "id": "command-day",
+      "name": "Command daily report",
+      "records": 124,
+      "mapped_records": 114,
+      "distinct_start_dates": 124,
+      "period_records": 0
+    },
+    {
+      "id": "loss-return",
+      "name": "Command loss evidence",
+      "records": 165,
+      "mapped_records": 0,
+      "distinct_start_dates": 134,
+      "period_records": 0
+    },
+    {
+      "id": "unit-action",
+      "name": "Formation report",
+      "records": 35,
+      "mapped_records": 23,
+      "distinct_start_dates": 20,
+      "period_records": 3
+    },
+    {
+      "id": "estimate",
+      "name": "Allied intelligence estimate",
+      "records": 8,
+      "mapped_records": 3,
+      "distinct_start_dates": 8,
+      "period_records": 0
+    },
+    {
+      "id": "strength",
+      "name": "Order of battle",
+      "records": 1,
+      "mapped_records": 0,
+      "distinct_start_dates": 1,
+      "period_records": 0
+    },
+    {
+      "id": "loss-type",
+      "name": "Aircraft type and role within command return",
+      "records": 197,
+      "mapped_records": 0,
+      "distinct_start_dates": 34,
+      "period_records": 0
+    },
+    {
+      "id": "target-summary",
+      "name": "Bombing worksheet summary",
+      "records": 56,
+      "mapped_records": 45,
+      "distinct_start_dates": 50,
+      "period_records": 0
+    }
+  ]
+}
