@@ -13,3 +13,5 @@ scripts/
 tests/
 v80-qa-*
 operations-1944-qa-*
+package.json
+package-lock.json
