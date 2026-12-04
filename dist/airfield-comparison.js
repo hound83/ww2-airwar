@@ -87,6 +87,7 @@
   function updateUrl(){
     const url=new URL(location.href);
     if (!matchesSelection(url.searchParams)) {url.searchParams.delete("playback");url.searchParams.delete("moment");}
+    if (campaignId!=="western-missions" || fieldId!==url.searchParams.get("field")) url.searchParams.delete("archiveRecord");
     for(const [key,val] of [["campaign",campaignId],["operation",operationId],["field",fieldId],["from",$("from").value],["to",$("to").value]]){
       if(val)url.searchParams.set(key,val);else url.searchParams.delete(key);
     }
@@ -116,7 +117,12 @@
     $("atlas-back").href=explorer.href;
     for(const [id,file] of [["coverage","map-coverage.html"],["air-photos","aerial-comparison.html"]]) $(id).href="./"+file+(context.size?"?"+context:"");
     const dossier=$("dossier");dossier.hidden=campaignId==="all";
-    if(campaignId==="western-missions"){dossier.textContent="Open mission ledger →";dossier.href="./operations-1944.html";}
+    if(campaignId==="western-missions"){
+      const id=origin.get("archiveRecord");
+      const fromRecord=fieldId===origin.get("field") && /^us8-1944-\d{2}-\d{2}-davis-\d+$/.test(id || "");
+      dossier.textContent=fromRecord?"Return to the mission record →":"Open mission ledger →";
+      dossier.href="./operations-1944.html"+(fromRecord?"?playback="+encodeURIComponent(id)+"#archive-playback":"");
+    }
     else {dossier.textContent=context.has("playback")?"Return to playback →":operationId?"Operation dossier →":"Campaign dossier →";dossier.href=explorer.href;}
     if (window.AtlasStationMap) {
       window.AtlasStationMap.render($("field-map"),scoped,fieldId,id=>chooseField(id));

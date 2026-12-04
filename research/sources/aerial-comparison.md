@@ -20,7 +20,11 @@ IGN frame 7016 of mission 1315-0321 covers the western approaches to Avranches o
 
 NIMH image 2155_032315 shows the old grass airfield between the harbour and the rail approaches. Its catalogue supplies the range 1920–1940; a precise year or day is unknown. It supplies geographical context for the Low Countries campaign. The original photograph is oblique. Eleven observations around the road, dike and railway perimeter fit a projective ground-plane transformation to the Kadaster historical map through 1944. The displayed crop stays inside the photographic frame. Withholding each mapped observation changes its predicted ground position by 6–40 m. Building heights remain subject to perspective displacement. The photographed area is a historical airport, distinct from today's Rotterdam The Hague Airport. [NIMH source and CC BY-SA 4.0 licence](https://commons.wikimedia.org/wiki/File:NIMH_-_2155_032315_-_Aerial_photograph_of_Waalhaven,_The_Netherlands.jpg) · [Kadaster sheet](https://www.arcgis.com/home/item.html?id=981e67cb4a5141eb816305cdaaa1f1b9)
 
-The rectified Waalhaven photograph is an adaptation under the same CC BY-SA 4.0 terms. Credit **Nederlands Instituut voor Militaire Historie, object 2155_032315**, photographer unknown; cropped, rectified and converted by the European Air War Atlas. The associated Kadaster map is a separate viewport and retains its own attribution.
+The rectified Waalhaven photograph is an adaptation under the same CC BY-SA 4.0 terms. Credit **Nederlands Instituut voor Militaire Historie / Wikimedia Commons, object 2155_032315**. The photographer is unknown. The European Air War Atlas cropped, rectified and converted the image. The associated Kadaster map retains its own attribution.
+
+## Amsterdam · Schiphol’s original airfield (catalogued 1920–1940)
+
+NIMH object 2011-5223 depicts the original field at Schiphol. Five identifiable runway junctions and endpoints register the photograph to the Kadaster sheet through 1963. Two reserved junctions near the centre each differ by approximately 22 m. Differences at fitted perimeter points reach 64 m. The triangular runway layout remained recognisable on the later map, which also records postwar extensions. The crop covers the historic field. The museum’s catalogue supplies the range 1920–1940. The image documents the setting of the May 1940 fighting. Credit **Nederlands Instituut voor Militaire Historie / Wikimedia Commons**, photographer unknown, CC BY-SA 4.0. The Atlas crop and rectification retain that licence. [NIMH photograph and reuse terms](https://commons.wikimedia.org/wiki/File:NIMH_-_2011_-_5223_-_Aerial_photograph_of_Schiphol,_The_Netherlands.jpg) · [Kadaster map and reuse terms](https://www.arcgis.com/home/item.html?id=2ac815cfaff340bb8ea455eaf7b0a8e7)
 
 ## Paris · 11 August 1944
 
@@ -35,6 +39,26 @@ The Lublin mosaic is a rectified compilation of 1944 German aerial photographs p
 ## Cardonville · the future A‑3 field
 
 The RAF exposure of 18 August 1942 shows farmland that later became the A‑3 advanced landing ground. The June 1944 construction and operational dates are documented separately in the airfield comparison. Viewers can highlight the later field centre; the runway had yet to be constructed on the photographed day. Alignment against the later IGN orthophotography used 149 matched controls and 23 withheld checks; the 90th-percentile holdout distance was about 8 m. [IGN photographic archive](https://remonterletemps.ign.fr/telecharger/) · [Plan IGN](https://geoservices.ign.fr/planign)
+
+## Barcelona · 17 March 1938
+
+An Italian Air Force photograph captures smoke rising above Barcelona on the second day of the 16–18 March 1938 raids. The Eixample’s regular intersections and the streets of Ciutat Vella allow the viewer to identify the footprint. Spain’s 1956–57 Army Map Service orthophotography provided 145 spatially spaced matches. The 29 reserved checks gave a median discrepancy of about 2 m. The present-day IGN street map is a separate, attributed CC BY 4.0 layer. [Photograph and public-domain record](https://commons.wikimedia.org/wiki/File:Barcelona_bombing_(1938).jpg) · [Museu d’Història de Barcelona](https://www.barcelona.cat/museuhistoria/sites/default/files/activitats_pdf/2022-09/diari_ING.pdf#page=9) · [Georeferenced historical flights](https://pnoa.ign.es/pnoa-imagen/fotogramas-y-ortofotos-historicas)
+
+## London · after the Blitz
+
+The RAF photographed London’s West End in August 1945. The Ordnance Survey mosaic, sheet 51/2980 N.E., gives the month of exposure. Four printed national grid intersections locate the crop. Leicester Square and the junctions around Coventry Street and Shaftesbury Avenue provide checks on the present-day OpenStreetMap reference. The view records the district about four years after the end of the Blitz. [Texas A&M catalogue and sheet](https://digitalcollections.library.tamu.edu/do/04343092-c396-40b9-9b9e-14e1612a9bc6) · [Ordnance Survey copyright](https://www.ordnancesurvey.co.uk/governance/crown-copyright) · [OpenStreetMap credit and data licence](https://www.openstreetmap.org/copyright)
+
+## Malta · Ta’ Qali and Ħal Far
+
+No. 69 Squadron RAF photographed the craters at Ta’ Qali on 29 April 1942. An Italian Air Force exposure records bomb bursts at Ħal Far in 1941. The source supplies a year for Ħal Far. The Atlas checked the airfield and its surrounding roads against the Maltese Planning Authority’s 2012 and 2018 orthophotography. The median discrepancies at the seven and nine withheld points were approximately 7 m and 6 m respectively. The modern BKG TopPlusOpen reference maps show later development. The viewer identifies the dated source list and the dl-de/by-2-0 licence. [RAF Ta’ Qali photograph](https://commons.wikimedia.org/wiki/File:RAF_Ta_Kali_aerial_photo_1942.jpg) · [Italian Ħal Far photograph](https://commons.wikimedia.org/wiki/File:RAF_Hal_Far_under_attack_1941.jpg) · [Malta Planning Authority orthoimagery](https://portal.data.gov.mt/en_GB/dataset/orthoimagery-2012) · [Map terms](https://www.govdata.de/dl-de/by-2-0)
+
+## Warsaw · Old Town in 1945
+
+Museum of Warsaw print AF 18238/35 shows the ruined Old Town after the 1944 uprising. The museum dates the print to 1945. Its exact relation to the January advance is unknown. The museum’s image was registered against the city’s historical orthophotography. Of 147 spatially separated matches, 28 withheld checks gave a median discrepancy of 1.2 m and a 90th percentile of 2.1 m. Present-day OpenStreetMap outlines identify Castle Square, the cathedral site and the Market Square, including reconstructed buildings. [Museum object, dating and rights](https://kolekcje.muzeumwarszawy.pl/en/objects/3759/) · [City map portal](https://mapa.um.warszawa.pl/) · [OpenStreetMap credit and data licence](https://www.openstreetmap.org/copyright)
+
+## Mondeville · 17 July 1944
+
+IGN frame 4059, mission 1512-0331, shows Clopée and the Orne in Mondeville on the eve of Goodwood and the accompanying Canadian Operation Atlantic. The Canadian Army’s plan names Mondeville. An Imperial War Museums newsreel catalogues Canadian troops moving through the suburb during Atlantic. The image documents the ground before that advance. Six spatially withheld checks among 27 matches gave a median discrepancy of 2.3 m and a 90th percentile of 4.9 m against the 1950–65 IGN orthophotography. Both the archival frame and the separate modern Plan IGN reference fall under France’s Licence Ouverte 2.0. [IGN photographic archive](https://remonterletemps.ign.fr/telecharger/) · [Canadian Army plan](https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/reports/ahq-reports/ahq058.pdf#page=178) · [IWM record of Mondeville during Atlantic](https://film.iwmcollections.org.uk/record/32783)
 
 ## Scope and gaps
 

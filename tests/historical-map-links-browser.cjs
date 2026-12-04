@@ -12,6 +12,8 @@ module.exports = async function(browser,base) {
       await entry.click();
       await page.waitForFunction(()=>document.activeElement?.id==="operation-cobra");
       assert.match(await page.locator("#operation-cobra").innerText(),/Cobra/i);
+      const dutchURL = new URL(await page.getByRole("link",{name:"Nederlands"}).evaluate(a=>a.href));
+      assert.equal(dutchURL.searchParams.get("operation"),"cobra","switching report language retains the chosen operation");
       await page.locator("#scope").selectOption("fields");
       await page.locator("#search").fill("Helsinki–Malmi");
       const hits=page.locator("tbody tr:visible");

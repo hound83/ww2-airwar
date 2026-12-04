@@ -5,28 +5,8 @@ const {csv} = require("../dist/force-rosters-shared.js");
 const root = path.resolve(__dirname, "..");
 const read = file => fs.readFileSync(path.join(root, "research/transcriptions", file), "utf8");
 const json = file => JSON.parse(read(file));
-function readCsv(file) {
-  const input = read(file).replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
-  const rows = [];
-  let row = [], field = "", quoted = false;
-  for (let i=0; i<input.length; i++) {
-    const ch=input[i];
-    if (ch === '"') {
-      if (quoted && input[i+1] === '"') { field += '"'; i++; }
-      else quoted = !quoted;
-    } else if (!quoted && (ch === "," || ch === "\n")) {
-      row.push(field); field = "";
-      if (ch === "\n") { rows.push(row); row=[]; }
-    } else field += ch;
-  }
-  if (quoted) throw Error("Unclosed quotation in "+file);
-  if (row.length || field) { row.push(field); rows.push(row); }
-  const headers = rows.shift();
-  return rows.map(fields => {
-    if (fields.length !== headers.length) throw Error("Column mismatch in "+file);
-    return Object.fromEntries(headers.map((header,i) => [header,fields[i]]));
-  });
-}
+const parseCsv = require("./parse-csv.cjs");
+const readCsv = file => parseCsv(read(file), file);
 const campaigns = json("campaign-force-coverage.json");
 const geography = json("deployment-stations.json");
 const stations = geography.stations;

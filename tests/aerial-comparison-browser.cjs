@@ -53,6 +53,18 @@ module.exports = async function(browser,base) {
       assert.match(await page.locator("#plate-title").innerText(),/Malmi/);
       assert.match(await page.locator("#map-label").innerText(),/present/);
       assert.match(await page.locator("#atlas-back").getAttribute("href"),/airfields\.html\?.*field=helsinki-malmi/);
+      await visit("?campaign=normandy&field=a-3");
+      assert.match(await page.locator("#context").innerText(),/18 August 1942/);
+      const landmark = page.locator("#landmark-choices button").first();
+      await landmark.focus();
+      await landmark.press("Enter");
+      assert.equal(await landmark.getAttribute("aria-pressed"),"true");
+      assert.ok(await page.locator("#landmark-pin").isVisible());
+      await landmark.press("Enter");
+      assert.equal(await page.locator("#landmark-pin").isVisible(),false);
+      await visit("?campaign=bagration");
+      await page.locator("#source-details summary").click();
+      assert.ok(await page.locator("#additional-sources a[href*='govdata.de/dl-de/by-2-0']").isVisible());
       await visit("?campaign=arctic-convoys&photo=wolfheze-gliders");
       assert.ok(await page.locator("#gap").isVisible());
       assert.equal(await page.locator("#comparison").isVisible(),false);

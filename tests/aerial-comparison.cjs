@@ -27,6 +27,10 @@ for (const p of plates) {
   const record = register.find(r => r.id === p.id);
   assert.ok(record && record.registration, p.id+" registration");
   assert.deepEqual(Array.from(p.bbox),record.boundsWGS84);
+  assert.equal(record.rasterSize[0] * 2, record.rasterSize[1] * 3);
+  for (const key of ["campaigns","operations","fields"]) {
+    assert.deepEqual(Array.from(p[key]),record[key],p.id + " " + key);
+  }
   for (const layer of ["image","map"]) {
     assert.ok(p[layer].startsWith("./dist/assets/aerial/"));
     const data = fs.readFileSync(path.join(root,p[layer]));

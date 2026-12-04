@@ -1,0 +1,38 @@
+'use strict';
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const {archiveAirfields} = require('../scripts/build-archive-airfields.cjs');
+const archive = require('../research/transcriptions/operations-january-june-1944.json');
+const {fields} = require('../dist/airfield-comparison-data.json');
+const actual = archiveAirfields(archive, fields);
+const context = {window: {}};
+vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../dist/archive-airfield-data.js'), 'utf8'), context);
+assert.equal(JSON.stringify(context.window.AtlasArchiveAirfields), JSON.stringify(actual));
+assert.equal(Object.keys(actual).length, 24);
+assert.equal(Object.values(actual).flat().length, 71);
+assert.equal(new Set(Object.values(actual).flat().map(x => x.id)).size, 48);
+for (const mapped of Object.values(actual).flat()) {
+  const field = fields[mapped.id];
+  assert.equal(field.identity, 'airfield');
+  assert.ok(Number.isFinite(mapped.lat) && Number.isFinite(mapped.lng));
+  assert.equal(mapped.lat, field.lat);
+  assert.equal(mapped.lng, field.lon);
+  assert.equal(mapped.geoSource, field.geoSource);
+  assert.equal(mapped.geoLocator, field.geoLocator);
+  assert.ok(mapped.geoSource && mapped.geoLocator);
+}
+const sample = 'us8-1944-05-01-davis-332';
+assert.deepEqual(actual[sample].map(x => x.id), ['davis-fr-montdidier','davis-fr-roye-amy']);
+assert.equal(actual['us8-1944-05-01-332'], undefined, 'the narrative of the same numbered mission has a different source');
+assert.equal(actual['us8-1944-05-04-davis-338'], undefined, 'the Alkmaar reporting label does not identify a verified airfield');
+const record = archive.records.find(r => r.id === sample);
+const station = structuredClone(fields['davis-fr-roye-amy']);
+const obs = station.observations.find(o => o.from === record.date && o.campaign === 'western-missions');
+const tiny = {...archive, records:[record]};
+obs.from = '1944-05-02';
+assert.throws(() => archiveAirfields(tiny, {station}), /workbook or date/);
+obs.from = record.date; obs.source += '?other=workbook';
+assert.throws(() => archiveAirfields(tiny, {station}), /workbook or date/);
+console.log('PASS 24 mission summaries link 48 verified airfields through exact Davis workbook rows (71 distinct mission/field pairs).');

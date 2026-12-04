@@ -86,7 +86,7 @@ Historical coverage is incomplete by design. **Unobserved does not mean zero.** 
 
 ## Architecture
 
-This is a **static GitHub Pages site** (HTML, CSS, JavaScript; no backend/database). Avoid unnecessary framework migrations.
+Cloudflare Workers Static Assets serves the Atlas on its production domain. GitHub Pages publishes the same HTML, CSS, JavaScript and historical data.
 
 | Location | Purpose |
 |---|---|
@@ -96,12 +96,14 @@ This is a **static GitHub Pages site** (HTML, CSS, JavaScript; no backend/databa
 | `physics/research-model-v2.4.html` | Frozen hosted research physics snapshot; do not confuse with physics repo |
 | `research/transcriptions/` | Source-backed canonical research input records |
 | `research/sources/` | Evidence, rights, outstanding source verification and provenance |
-| `scripts/build-web.cjs` | Rebuilds performance data and hosted `index.html` |
+| `scripts/build-web.cjs` | Rebuilds the hosted pages, map evidence, CSVs and both coverage reports |
 | `tests/` | Data, build, rendering, source-coverage and interactive regression checks |
 
 The v7.5 registry currently includes four source-transcribed test configurations, 89 research placeholders and two illustrative references. The four source-transcribed configurations are **not** independently calibrated model results.
 
 ## Develop and verify
+
+`npm run build` regenerates the Atlas and places the public files in `.wrangler/atlas-assets`. The connected `ww2-airwar` Worker uses `wrangler.jsonc` for preview and production deployments.
 
 Node.js **22+** recommended. No npm install required for standard tests.
 

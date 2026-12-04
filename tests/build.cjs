@@ -2,17 +2,17 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process');
 const root=path.resolve(__dirname,'..'),parent=path.resolve(os.tmpdir()),tmp=fs.mkdtempSync(path.join(parent,'airwar-build-'));
 try{
- for(const folder of ['dist','scripts','research/transcriptions'])fs.mkdirSync(path.join(tmp,folder),{recursive:true});
+ for(const folder of ['dist','scripts','research/transcriptions','research/exports'])fs.mkdirSync(path.join(tmp,folder),{recursive:true});
  // The historical views join the shared transcription catalogue. Exercise that complete
  // input set with LF and CRLF, including new research files as they are added.
- const files=[];
+ const files=["research/exports/operations-1944-aerial-search.csv"];
  for (const [folder,extensions] of [['scripts',/\.cjs$/],['dist',/\.(?:js|css|html|svg)$/],['research/transcriptions',/\.(?:csv|json|geojson)$/]]) {
    for (const entry of fs.readdirSync(path.join(root,folder),{withFileTypes:true})) {
      if (entry.isFile() && extensions.test(entry.name)) files.push(folder+'/'+entry.name);
    }
  }
  const expansionOutputs=["campaign-expansion.html","dist/campaign-expansion-data.js",...["episodes","figures","sources","atlantic-passages","arctic-passages","balkan-airlift","romanian-oil"].map(f=>"research/exports/v12-"+f+".csv")];
- const mapOutputs=["dekkingsrapport.html","research/exports/airfield-unresolved-stations.csv","research/exports/playback-archive-coverage.json","dist/playback-evidence-data.js","research/exports/playback-coverage.csv","dist/airfield-comparison-data.json","research/exports/airfield-coverage.csv","research/exports/airfield-observations.csv","map-coverage.html"];
+ const mapOutputs=["dist/archive-airfield-data.js","dist/archive-aerial-data.js","dekkingsrapport.html","research/exports/airfield-unresolved-stations.csv","research/exports/playback-archive-coverage.json","dist/playback-evidence-data.js","research/exports/playback-coverage.csv","dist/airfield-comparison-data.json","research/exports/airfield-coverage.csv","research/exports/airfield-observations.csv","map-coverage.html"];
  const build=()=>cp.execFileSync(process.execPath,[path.join(tmp,'scripts/build-web.cjs')],{stdio:'pipe'});
  for(const file of files)fs.writeFileSync(path.join(tmp,file),fs.readFileSync(path.join(root,file),'utf8').replace(/\r\n/g,'\n'));
  build();
@@ -87,5 +87,6 @@ require("./campaign-expansion.cjs");
 require("./campaign-playback.cjs");
 require("./playback-evidence.cjs");
 require("./airfield-comparison.cjs");
+require("./archive-airfields.cjs");
 require("./aerial-comparison.cjs");
 require("./historical-map-coverage.cjs");

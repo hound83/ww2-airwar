@@ -1,4 +1,4 @@
-/* Register of reported names with an independently identified town. */
+/* Reported towns, printed coordinates and airfields identified by original worksheet row. */
 (function () {
   'use strict';
   function indexPlaces(places) {
@@ -23,8 +23,14 @@
     }
     return [...positions.values()];
   }
+  function mappedLocations(record, index, fieldIndex) {
+    const fields = (fieldIndex?.[record.id] || []).map(field => ({...field, town: field.name, airfield: true}));
+    const localities = locations(record, index).filter(place =>
+      !fields.some(field => field.lat === place.lat && field.lng === place.lng));
+    return [...localities, ...fields];
+  }
   if (typeof module !== 'undefined' && module.exports) {
-    module.exports = {indexPlaces, locations};
+    module.exports = {indexPlaces, locations, mappedLocations};
     return;
   }
   const registerUrl = new URL('../research/transcriptions/operations-1944-places.json', document.currentScript.src);
@@ -40,7 +46,7 @@
   }
   function viewBox(filtered, index) {
     let west = 180, east = -180, south = 90, north = -90;
-    for (const record of filtered) for (const p of locations(record, index)) {
+    for (const record of filtered) for (const p of mappedLocations(record, index, window.AtlasArchiveAirfields)) {
       west = Math.min(west, p.lng); east = Math.max(east, p.lng);
       south = Math.min(south, p.lat); north = Math.max(north, p.lat);
     }
@@ -60,41 +66,62 @@
     try {
       const index = await load();
       if (tokens.get(container) !== token) return;
-      const points = locations(record, index);
+      const points = mappedLocations(record, index, window.AtlasArchiveAirfields);
       if (!points.length) {
         container.textContent = 'No mapped locality for this record.';
-        return;
+        return 0;
       }
       if (filtered !== previousFilter) {
         bounds = viewBox(filtered, index); previousFilter = filtered;
       }
       const figure = document.createElement('figure');
       const svg = svgNode('svg', {viewBox: bounds.join(' '), role: 'img',
-        'aria-label': 'Approximate location of ' + points.map(p => p.town).join(', ')});
+        'aria-label': 'Source locations for this record: ' + points.map(p => p.town).join(', ')});
       svg.append(svgNode('image', {href: landUrl.href, x: 0, y: 0, width: 360, height: 180}));
       const radius = Math.max(bounds[2] / 120, bounds[3] / 46);
       for (const p of points) {
-        const dot = svgNode('circle', {cx: p.lng + 180, cy: 90 - p.lat, r: radius, fill: '#e5ae44', stroke: '#273329',
-          'stroke-width': radius / 2});
-        const title = svgNode('title', {}); title.textContent = p.town; dot.append(title); svg.append(dot);
+        const x = p.lng + 180, y = 90 - p.lat;
+        const mark = p.airfield ? svgNode('path', {
+          d: 'M ' + x + ' ' + (y - radius) + ' l ' + radius + ' ' + radius + ' l ' + -radius + ' ' + radius +
+            ' l ' + -radius + ' ' + -radius + ' Z', fill: '#fff2c4', 'data-point-type': 'airfield', 'data-field': p.id
+        }) : svgNode('circle', {cx: x, cy: y, r: radius, fill: '#e5ae44', 'data-point-type': p.reported ? 'source-coordinate' : 'town'});
+        mark.setAttribute('stroke', '#273329');
+        mark.setAttribute('stroke-width', radius / 2);
+        const title = svgNode('title', {});
+        title.textContent = p.airfield ? 'Airfield recorded on the worksheet · ' + p.town : p.town;
+        mark.append(title); svg.append(mark);
       }
       const caption = document.createElement('figcaption');
-      caption.append(points.some(p => p.reported) ? 'Coordinates in the source · ' :
-        'Reported town ' + (points.length === 1 ? 'vicinity' : 'vicinities') + ' · ');
-      points.forEach((p, i) => {
-        if (i) caption.append(', ');
-        if (p.reported) { caption.append(p.town); return; }
-        const link = document.createElement('a');
-        link.href = 'https://www.geonames.org/' + p.id + '/'; link.textContent = p.town; caption.append(link);
-      });
+      const towns = points.filter(p => !p.airfield && !p.reported);
+      const reported = points.filter(p => p.reported);
+      const fields = points.filter(p => p.airfield);
+      function addGroup(label, places) {
+        if (!places.length) return;
+        const line = document.createElement('div');
+        line.append(label + ' · ');
+        places.forEach((p, i) => {
+          if (i) line.append(', ');
+          if (p.reported) { line.append(p.town); return; }
+          const link = document.createElement('a');
+          link.href = p.airfield ? p.geoSource : 'https://www.geonames.org/' + p.id + '/';
+          if (p.airfield) link.title = p.geoLocator;
+          link.textContent = p.town; line.append(link);
+        });
+        caption.append(line);
+      }
+      addGroup(towns.length === 1 ? 'Reported town vicinity' : 'Reported town vicinities', towns);
+      addGroup('Coordinates in the source', reported);
+      addGroup(fields.length === 1 ? 'Airfield recorded on the worksheet' : 'Airfields recorded on the worksheet', fields);
       const credits = document.createElement('small');
       const attribution = document.createElement('a');
       attribution.href = 'https://creativecommons.org/licenses/by/4.0/'; attribution.textContent = 'CC BY 4.0';
       const coast = document.createElement('a');
       coast.href = 'https://www.naturalearthdata.com/'; coast.textContent = 'Natural Earth';
-      if (points.some(p => !p.reported)) credits.append('GeoNames towns rounded to 0.1° (', attribution, '). ');
+      if (fields.length) credits.append('Diamonds mark the airfields named as targets in the worksheet. ');
+      if (towns.length) credits.append('GeoNames towns rounded to 0.1° (', attribution, '). ');
       credits.append('Coastline from ', coast, '.');
       caption.append(credits); figure.append(svg, caption); container.append(figure);
+      return points.length;
     } catch {
       if (tokens.get(container) === token) container.textContent = 'The locality map could not be loaded.';
     }

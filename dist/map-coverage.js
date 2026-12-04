@@ -35,6 +35,11 @@
   for (const anchor of document.querySelectorAll('header nav a,tbody tr a')) {
     const url = new URL(anchor.href);
     const file = url.pathname.split('/').pop();
+    if (['dekkingsrapport.html','map-coverage.html'].includes(file) && anchor.closest('header')) {
+      links.copy(params, url.searchParams, links.scopeKeys);
+      anchor.href = url.href;
+      continue;
+    }
     if (!['grand-air-war-v80.html','airfields.html','aerial-comparison.html'].includes(file)) continue;
     links.copy(params, url.searchParams, ['fromChapter']);
     // The header and the selected row are the walk back to the same selection.

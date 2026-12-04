@@ -5,12 +5,16 @@
   "first_date": "1944-01-01",
   "last_date": "1944-07-31",
   "records": 2103,
-  "mapped_records": 775,
+  "mapped_records": 777,
   "distinct_start_dates": 213,
   "period_records": 1095,
   "locality_register": "./research/transcriptions/operations-1944-places.json",
   "towns": 228,
   "source_labels": 398,
+  "records_with_town_or_printed_coordinates": 775,
+  "records_with_worksheet_airfields": 24,
+  "worksheet_airfields": 48,
+  "records_mapped_only_by_worksheet_airfield": 2,
   "records_with_source_coordinates": 2,
   "by_kind": [
     {
@@ -97,7 +101,7 @@
       "id": "target-summary",
       "name": "Bombing worksheet summary",
       "records": 56,
-      "mapped_records": 43,
+      "mapped_records": 45,
       "distinct_start_dates": 50,
       "period_records": 0
     }

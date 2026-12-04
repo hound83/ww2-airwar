@@ -40,9 +40,11 @@ console.log('Built GitHub Pages index.html ('+Buffer.byteLength(html)+' bytes; '
 
 // The visual coverage report uses the generated operations, station register and playback evidence.
 require('./build-playback-evidence.cjs');
+require('./build-airfield-comparison.cjs');
+require('./build-archive-airfields.cjs').build();
+require('./build-archive-aerial.cjs');
 const {loadCatalogue, coverageCsv, archiveCoverage} = require('./build-playback-coverage.cjs');
 fs.writeFileSync(path.join(root,'research/exports/playback-coverage.csv'),coverageCsv(loadCatalogue()));
 fs.writeFileSync(path.join(root,'research/exports/playback-archive-coverage.json'),JSON.stringify(archiveCoverage(),null,2)+'\n');
-require('./build-airfield-comparison.cjs');
 require('./build-historical-coverage.cjs');
 require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'build-historical-coverage.cjs'),'--dutch',path.join(root,'dekkingsrapport.html')]);

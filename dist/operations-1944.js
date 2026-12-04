@@ -123,6 +123,42 @@
     return '<p><strong>Related archive records</strong></p><ul>' + items.join("") + '</ul>';
   }
 
+  function aerialEvidence(record) {
+    const catalogue = window.AtlasArchiveAerial;
+    const photo = catalogue?.photos[catalogue.recordPhotos[record.id]];
+    if (!photo) {
+      return '<p id="archive-aerial-note" class="muted">' +
+        (catalogue ? "" : "The aerial-search index could not be loaded.") + '</p>';
+    }
+    const monthOnly = photo.date.length === 7;
+    const observed = new Date((monthOnly ? photo.date + "-01" : photo.date) + "T00:00:00Z");
+    const printedDate = observed.toLocaleDateString("en-GB", {
+      year: "numeric", month: monthOnly ? "long" : "short", day: monthOnly ? undefined : "numeric", timeZone: "UTC"
+    });
+    const first = record.date.slice(0, photo.date.length);
+    const last = (record.endDate || record.date).slice(0, photo.date.length);
+    const when = photo.date < first ? "Earlier photograph" : photo.date > last ? "Later photograph" :
+      monthOnly ? "Photograph from the same month" : "Photograph from the record period";
+    const source = photo.url.startsWith("https://data.geopf.fr/") ? "IGN scan (TIFF)" : "Historic England catalogue";
+    const subject = photo.basis === "identified airfield" ? " covering the worksheet airfield" : " covering a mapped locality";
+    return '<p id="archive-aerial-note"><strong>' + when + subject + '</strong><br><a href="' +
+      escape(photo.url) + '">' + escape(photo.place + " · " + printedDate + " · " + source) + '</a></p>';
+  }
+
+  function fieldEvidence(record) {
+    const fields = window.AtlasArchiveAirfields?.[record.id];
+    if (!fields?.length) return "";
+    const previousDay = new Date(record.date + "T00:00:00Z");
+    previousDay.setUTCDate(previousDay.getUTCDate() - 1);
+    const from = previousDay.toISOString().slice(0, 10), to = record.endDate || record.date;
+    const items = fields.map(field => {
+      const params = new URLSearchParams({campaign: "western-missions", field: field.id, from, to, archiveRecord: record.id});
+      return '<a href="./airfields.html?' + escape(params.toString()) + '">' + escape(field.name) + '</a>';
+    });
+    return '<p id="archive-field-links"><strong>Airfields identified in the mission worksheet</strong><br>' +
+      'Compare ' + dateText(from) + ' and ' + dateText(to) + ' · ' + items.join(' · ') + '</p>';
+  }
+
   function renderPlayback() {
     const visible = playback.open && filtered.length > 0;
     const record = visible ? filtered[playbackIndex] : null;
@@ -146,8 +182,18 @@
       " · " + dateText(record.date) + (record.endDate && record.endDate !== record.date ? " through " + dateText(record.endDate) : "") + " 1944";
     playbackFrame.innerHTML = '<article><h3>' + escape(displayTitle(record)) + '</h3><p>' +
       escape(data.forces[record.force].label + " · " + data.kinds[record.kind]) + '</p><div class="details">' +
-      recordDetails(record) + relatedPlaybackLinks(record) + '</div></article>';
-    window.AtlasArchivePlaces?.draw(playbackMap, record, filtered);
+      aerialEvidence(record) + fieldEvidence(record) + recordDetails(record) + relatedPlaybackLinks(record) + '</div></article>';
+    const photoNote = playbackFrame.querySelector("#archive-aerial-note");
+    const drawing = window.AtlasArchivePlaces?.draw(playbackMap, record, filtered);
+    if (!photoNote.textContent) {
+      photoNote.textContent = "The search found no aerial photograph linked to this record in the IGN and Historic England indexes.";
+      drawing?.then(mapped => {
+        if (!photoNote.isConnected || !Number.isInteger(mapped)) return;
+        photoNote.textContent = mapped ?
+          "The IGN and Historic England indexes yielded no wartime photograph covering the mapped localities." :
+          "The source records gave no mapped locality or identified airfield for this search of the IGN and Historic England aerial indexes.";
+      });
+    }
   }
 
   function selectPlayback(index, automatic = false) {
@@ -228,6 +274,8 @@
       (evidence !== "both" || hasBilateral(record)) &&
       (evidence !== "linked" || linksById.has(record.id)) &&
       (evidence !== "returns" || ["loss-return", "loss-type"].includes(record.kind)) &&
+      (evidence !== "aerial" || Object.hasOwn(window.AtlasArchiveAerial?.recordPhotos || {}, record.id)) &&
+      (evidence !== "airfield" || Object.hasOwn(window.AtlasArchiveAirfields || {}, record.id)) &&
       (!q || searchText([record.name, record.units, record.aircraft, ...(record.localities || [])]
         .filter(Boolean).join(" ")).includes(q))) : [];
     limit = 12;

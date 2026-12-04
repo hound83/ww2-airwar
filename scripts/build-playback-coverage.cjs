@@ -29,12 +29,14 @@ function coverageCsv(catalogue) {
   return rows.map(row => row.map(quote).join(',')).join('\n') + '\n';
 }
 function archiveCoverage() {
-  const {indexPlaces, locations} = require('../dist/archive-playback-places.js');
+  const {indexPlaces, locations, mappedLocations} = require('../dist/archive-playback-places.js');
+  const {archiveAirfields} = require('./build-archive-airfields.cjs');
   const data = require('../research/transcriptions/operations-january-june-1944.json');
   const registry = require('../research/transcriptions/operations-1944-places.json');
   const index = indexPlaces(registry.places);
+  const fields = archiveAirfields(data, require('../dist/airfield-comparison-data.json').fields);
   const scope = rows => ({
-    records: rows.length, mapped_records: rows.filter(r => locations(r, index).length).length,
+    records: rows.length, mapped_records: rows.filter(r => mappedLocations(r, index, fields).length).length,
     distinct_start_dates: new Set(rows.map(r => r.date)).size, period_records: rows.filter(r => r.endDate).length
   });
   return {
@@ -42,6 +44,10 @@ function archiveCoverage() {
     first_date: data.period[0], last_date: data.period[1], ...scope(data.records),
     locality_register: './research/transcriptions/operations-1944-places.json',
     towns: registry.places.length, source_labels: index.size,
+    records_with_town_or_printed_coordinates: data.records.filter(r => locations(r, index).length).length,
+    records_with_worksheet_airfields: Object.keys(fields).length,
+    worksheet_airfields: new Set(Object.values(fields).flat().map(f => f.id)).size,
+    records_mapped_only_by_worksheet_airfield: data.records.filter(r => fields[r.id] && !locations(r, index).length).length,
     records_with_source_coordinates: data.records.filter(r => locations(r, index).some(p => p.reported)).length,
     by_kind: Object.entries(data.kinds).map(([id, name]) =>
       ({id, name, ...scope(data.records.filter(r => r.kind === id))}))

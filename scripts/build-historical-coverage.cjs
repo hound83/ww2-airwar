@@ -11,14 +11,15 @@ const context = {window:{}};
 vm.runInNewContext(read("dist/aerial-comparison-data.js"), context);
 const plates = context.window.AtlasAerialPhotos.plates;
 const catalogue = loadCatalogue();
-const base = "https://ww2-airwar.hound83.workers.dev/";
+const baseArg = process.argv.indexOf("--public-base");
+const offlineBase = baseArg>=0 ? new URL(process.argv[baseArg+1]) : null;
 const language = process.argv.includes("--dutch") ? "nl" : "en";
 const dutch = language === "nl";
 const t = (en, nl) => dutch ? nl : en;
 const escape = value => String(value ?? "").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 const href = (file, query, hash) => {
   const relative = "./" + file + (query ? "?" + new URLSearchParams(query) : "") + (hash ? "#" + hash : "");
-  return dutch ? new URL(relative,base).href : relative;
+  return offlineBase ? new URL(relative,offlineBase).href : relative;
 };
 const link = (url, label) => '<a href="'+escape(url)+'">'+escape(label)+'</a>';
 const small = text => "<small>"+escape(text)+"</small>";
@@ -171,6 +172,13 @@ const summary=t("Coverage for the 1936–45 Atlas release. A photograph covers i
 const guidance=t("Start with campaigns missing both an image and airfield dates. Then fill the second date for locations with one reporting period. A dossier can describe the same event as its campaign chronology; record totals count entries in each sequence.","Begin bij campagnes die zowel een uitgelijnde luchtfoto als gedateerde vliegvelden missen. Zoek daarna een tweede datum voor locaties met één waarnemingsperiode. Een gebeurtenis kan in een campagne én een operatiedossier staan. De aantallen tellen vermeldingen in de afzonderlijke tijdlijnen.");
 const archive = JSON.parse(read("research/exports/playback-archive-coverage.json"));
 const unlocated = archive.records - archive.mapped_records;
+const photoRegister = require("./parse-csv.cjs")(read("research/exports/operations-1944-aerial-search.csv"),"operations-1944-aerial-search.csv");
+const laterEarlier = photoRegister.filter(r=>r.catalogue_or_scan && Number(r.in_window_frames)===0).length;
+const inWindow = photoRegister.filter(r=>Number(r.in_window_frames)>0).length;
+vm.runInNewContext(read("dist/archive-airfield-data.js"),context);
+const identifiedFields = Object.keys(context.window.AtlasArchiveAirfields).length;
+const archiveImages = t(laterEarlier+" reports link directly to an archive photo of a recorded locality on a different date. "+inWindow+" have a frame within the report dates in the two geographic catalogues. "+identifiedFields+" reports link to specific airfields through matching source worksheet rows.",
+  "Bij "+laterEarlier+" rapporten kun je rechtstreeks een opname van een genoemde plaats op een andere datum openen. Voor "+inWindow+" rapporten vonden de twee geografische catalogi een opname binnen de rapportagedatums. Bij "+identifiedFields+" rapporten kun je via een overeenkomstige bronregel doorklikken naar de vliegvelden.");
 const archiveNote1944 = t(
   "The separate 1944 mission ledger plays through "+archive.records.toLocaleString("en")+" reports on "+archive.distinct_start_dates+" dates. "+archive.mapped_records+" records have a verified locality. Another "+unlocated.toLocaleString("en")+" currently play as text only.",
   "Het aparte missieregister van 1944 bevat "+archive.records.toLocaleString("nl")+" rapporten op "+archive.distinct_start_dates+" datums. Voor "+archive.mapped_records+" rapporten is een plaats bevestigd. De overige "+unlocated.toLocaleString("nl")+" kun je als tekst afspelen."
@@ -195,7 +203,7 @@ const html = `<!doctype html>
     <ul class="intro">${outstanding.map(note=>"<li>"+escape(note)+"</li>").join("")}</ul>
     ${candidates?'<p class="intro">'+t("Fields with archive leads","Vliegvelden met archiefsporen")+' · '+candidates+'</p>':""}
     <p class="intro">${guidance} ${survey}</p>
-    <p class="intro">${archiveNote1944} ${link(href("operations-1944.html",null,"archive-playback"),t("Open the 1944 ledger","Open het missieregister"))}</p>
+    <p class="intro">${archiveNote1944} ${archiveImages} ${link(href("operations-1944.html",null,"archive-playback"),t("Open the 1944 ledger","Open het missieregister"))} · ${link(href("operations-1944.html",{evidence:"aerial"},"archive-playback"),t("Missions with archive photographs","Missies met archieffoto’s"))} · ${link(href("operations-1944.html",{evidence:"airfield"},"archive-playback"),t("Missions with identified fields","Missies met geïdentificeerde vliegvelden"))}</p>
     <nav class="links">${links.map(([url,label])=>link(href(url),label)).join(" ")}</nav>
     <div class="controls">
       <label>${t("Show","Toon")}<select id="scope"><option value="">${t("Everything","Alles")}</option>${scopeOptions}</select></label>

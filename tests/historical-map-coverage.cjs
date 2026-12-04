@@ -27,6 +27,18 @@ for (const id of Object.keys(fields)) assert.ok(rows.has("field-"+id),id);
 for (const [scope, keys] of Object.entries(expectedKeys)) {
   assert.deepEqual(Object.keys(archive[scope]).sort(), keys.sort(), scope+" archive-search coverage");
 }
+const register = JSON.parse(read("research/transcriptions/aerial-comparison-register.json"));
+const photoContext = {window:{}};
+require("node:vm").runInNewContext(read("dist/aerial-comparison-data.js"),photoContext);
+const plates = Array.from(photoContext.window.AtlasAerialPhotos.plates);
+for (const scope of ["campaigns","operations","fields"]) {
+  for (const [id, evidence] of Object.entries(archive[scope])) {
+    const expected = plates.filter(p=>p[scope].includes(id)).map(p=>p.id).sort();
+    assert.deepEqual((evidence.registeredPlates || []).slice().sort(),expected,scope+"/"+id+" registered aerial photographs");
+  }
+  for(const p of plates) for(const id of p[scope]) assert.ok(archive[scope][id],scope+"/"+id);
+}
+assert.equal(plates.length,register.length);
 const dutch = read("dekkingsrapport.html");
 assert.match(dutch,/<html lang="nl">/);
 assert.deepEqual(new Set([...dutch.matchAll(/<tr id="([^"]+)"/g)].map(match=>match[1])),rows);

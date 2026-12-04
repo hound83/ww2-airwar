@@ -2,6 +2,15 @@
   {
     "id": "wolfheze-gliders",
     "date": "1944-09-17",
+    "campaigns": [
+      "marketgarden"
+    ],
+    "operations": [],
+    "fields": [],
+    "rasterSize": [
+      1080,
+      720
+    ],
     "boundsWGS84": [
       5.77309201968746,
       52.003143687333,
@@ -63,6 +72,15 @@
   {
     "id": "helsinki-harbour",
     "date": "1943",
+    "campaigns": [
+      "finland"
+    ],
+    "operations": [],
+    "fields": [],
+    "rasterSize": [
+      1080,
+      720
+    ],
     "boundsWGS84": [
       24.93625827313864,
       60.1611154450817,
@@ -95,6 +113,17 @@
   {
     "id": "helsinki-malmi",
     "date": "1943",
+    "campaigns": [
+      "finland"
+    ],
+    "operations": [],
+    "fields": [
+      "helsinki-malmi"
+    ],
+    "rasterSize": [
+      1080,
+      720
+    ],
     "boundsWGS84": [
       25.02548285195967,
       60.24420462195424,
@@ -116,6 +145,17 @@
   {
     "id": "avranches-cobra",
     "date": "1944-07-25",
+    "campaigns": [
+      "normandy"
+    ],
+    "operations": [
+      "cobra"
+    ],
+    "fields": [],
+    "rasterSize": [
+      960,
+      640
+    ],
     "boundsWGS84": [
       -1.3841931543466668,
       48.673313467726324,
@@ -305,6 +345,15 @@
   {
     "id": "paris-august",
     "date": "1944-08-11",
+    "campaigns": [
+      "normandy"
+    ],
+    "operations": [],
+    "fields": [],
+    "rasterSize": [
+      960,
+      640
+    ],
     "boundsWGS84": [
       2.358422210135111,
       48.85595006361812,
@@ -333,7 +382,12 @@
           1800,
           1807
         ],
-        "referenceBounds3857": 7818,
+        "referenceBounds3857": [
+          260717.9117,
+          6248267.9633,
+          266486.9365,
+          6254061.0215
+        ],
         "homography": [
           [
             0.4767580218746545,
@@ -489,6 +543,17 @@
   {
     "id": "waalhaven-field",
     "date": "1920/1940",
+    "campaigns": [
+      "france1940"
+    ],
+    "operations": [],
+    "fields": [
+      "waalhaven"
+    ],
+    "rasterSize": [
+      1080,
+      720
+    ],
     "boundsWGS84": [
       4.437429699140541,
       51.87321115225497,
@@ -497,7 +562,7 @@
     ],
     "source": "https://commons.wikimedia.org/wiki/File:NIMH_-_2155_032315_-_Aerial_photograph_of_Waalhaven,_The_Netherlands.jpg",
     "reference": "https://www.arcgis.com/home/item.html?id=981e67cb4a5141eb816305cdaaa1f1b9",
-    "copyrightAndAdaptations": "Photograph and its Atlas-rectified viewing copy: CC BY-SA 4.0, Nederlands Instituut voor Militaire Historie, object 2155_032315. The separate map layer is credited to Kadaster under its historical map service terms.",
+    "copyrightAndAdaptations": "Photograph and its Atlas-rectified viewing copy: CC BY-SA 4.0, Nederlands Instituut voor Militaire Historie / Wikimedia Commons, object 2155_032315. The separate map layer is credited to Kadaster under its historical map service terms.",
     "projectCRS": "EPSG:3857",
     "photoSHA256": "ea30301d380ad43e5713037c57b8a6351f547ff3550b549f8a6b5e27390bcd38",
     "mapSHA256": "d80e4e2a2123859d4aa228a4b491a99c35ba428e426bb0112798781459659d75",
@@ -612,8 +677,141 @@
     }
   },
   {
+    "id": "schiphol-east",
+    "date": "1920/1940",
+    "campaigns": [
+      "france1940"
+    ],
+    "operations": [],
+    "fields": [
+      "schiphol"
+    ],
+    "rasterSize": [
+      1080,
+      720
+    ],
+    "boundsWGS84": [
+      4.793251436793915,
+      52.30953090504386,
+      4.809809184110808,
+      52.316279277798856
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:NIMH_-_2011_-_5223_-_Aerial_photograph_of_Schiphol,_The_Netherlands.jpg",
+    "reference": "https://www.arcgis.com/home/item.html?id=2ac815cfaff340bb8ea455eaf7b0a8e7",
+    "copyrightAndAdaptations": "Photograph and Atlas-rectified viewing copy: CC BY-SA 4.0, Nederlands Instituut voor Militaire Historie / Wikimedia Commons. Separate map: Kadaster, reuse with attribution.",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "6bae86170edbafdf003e0c43100e244deaba3f8337b4053f363f76fbe677efbd",
+    "mapSHA256": "a2b766b4938a938f371811a2db8905250a81d76170e34c17dff1e309f14a572e",
+    "registration": {
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NIMH_-_2011_-_5223_-_Aerial_photograph_of_Schiphol%2C_The_Netherlands.jpg",
+      "sourceSize": [
+        4000,
+        2856
+      ],
+      "referenceMap": "https://www.arcgis.com/home/item.html?id=2ac815cfaff340bb8ea455eaf7b0a8e7",
+      "referenceService": "https://tiles.arcgis.com/tiles/nSZVuSZjHpEZZbRo/arcgis/rest/services/Historische_tijdreis_1963/MapServer",
+      "referenceLevel": 11,
+      "referenceCRS": "EPSG:28992",
+      "outputCRS": "EPSG:3857",
+      "controlCoordinates": "Each row contains source pixel x/y from upper left and map x/y in EPSG:3857 metres; holdout distances are local ground metres.",
+      "controlObservations": [
+        [
+          2666.34,
+          1388.98,
+          533842.71,
+          6857158.48
+        ],
+        [
+          2546.64,
+          1539.83,
+          534322.71,
+          6857188.48
+        ],
+        [
+          2484.72,
+          1639.76,
+          534736.71,
+          6857206.48
+        ],
+        [
+          2385.34,
+          1383.93,
+          534364.71,
+          6856726.48
+        ],
+        [
+          2057.17,
+          1110.6,
+          534382.71,
+          6855772.48
+        ],
+        [
+          2356.61,
+          1072.76,
+          533884.71,
+          6856240.48
+        ],
+        [
+          2513.86,
+          1894.33,
+          534976.71,
+          6857590.48
+        ]
+      ],
+      "fittedRowsZeroBased": [
+        0,
+        2,
+        4,
+        5,
+        6
+      ],
+      "reservedRowsZeroBased": [
+        1,
+        3
+      ],
+      "groundResidualsM": [
+        31.2,
+        22.4,
+        64.2,
+        22.4,
+        21.3,
+        20.1,
+        31.5
+      ],
+      "affinePixelToFinalDisplay": [
+        [
+          -0.9716116298478874,
+          1.0233883202627996,
+          1351.0672750690455
+        ],
+        [
+          -0.9770451852809269,
+          -0.7838640686454398,
+          3897.663989038301
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "scope": "The map depicts a later version of the original airfield. Extra-screen canal features have substantial shifts and fall outside this viewing comparison.",
+      "adaptationLicense": "CC BY-SA 4.0"
+    }
+  },
+  {
     "id": "dresden-altstadt",
     "date": "1945-04-19",
+    "campaigns": [
+      "bomber-command",
+      "reichdefense"
+    ],
+    "operations": [],
+    "fields": [],
+    "rasterSize": [
+      1080,
+      720
+    ],
     "boundsWGS84": [
       13.730375986747973,
       51.04951270307353,
@@ -662,6 +860,15 @@
   {
     "id": "lublin-old-town",
     "date": "1944",
+    "campaigns": [
+      "bagration"
+    ],
+    "operations": [],
+    "fields": [],
+    "rasterSize": [
+      1080,
+      720
+    ],
     "boundsWGS84": [
       22.55900859832764,
       51.24356939182242,
@@ -709,6 +916,17 @@
   {
     "id": "cardonville-1942",
     "date": "1942-08-18",
+    "campaigns": [
+      "normandy"
+    ],
+    "operations": [],
+    "fields": [
+      "a-3"
+    ],
+    "rasterSize": [
+      960,
+      640
+    ],
     "boundsWGS84": [
       -1.0874015255017777,
       49.34374038731667,
@@ -743,7 +961,12 @@
           1800,
           2331
         ],
-        "referenceBounds3857": 6685,
+        "referenceBounds3857": [
+          -124366.1653,
+          6330673.9574,
+          -113646.3697,
+          6344555.3678
+        ],
         "homography": [
           [
             -0.0938916679281095,
@@ -895,6 +1118,518 @@
         ]
       },
       "independentReference": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=normal&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&CRS=EPSG%3A3857&BBOX=-124366.1653%2C6330673.9574%2C-113646.3697%2C6344555.3678&WIDTH=1800&HEIGHT=2331&FORMAT=image%2Fpng"
+    }
+  },
+  {
+    "id": "barcelona-eixample",
+    "date": "1938-03-17",
+    "campaigns": [
+      "spain"
+    ],
+    "operations": [],
+    "fields": [],
+    "rasterSize": [
+      1080,
+      720
+    ],
+    "boundsWGS84": [
+      2.1626269554540882,
+      41.380843124320734,
+      2.186342478954843,
+      41.39270505526959
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Barcelona_bombing_(1938).jpg",
+    "reference": "https://www.scne.es",
+    "copyrightAndAdaptations": "Italian reconnaissance photograph, public domain; modern map CC BY 4.0 scne.es.",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "01d75ad03ed413463a4b26fdffc59037906aac9235b312867647e51d9de5efbb",
+    "mapSHA256": "06b6a41fcf2c99f4329394096da460823008546a5bbac23d9426712b5a42577a",
+    "registration": {
+      "photoLayerRequest": "https://upload.wikimedia.org/wikipedia/commons/3/31/Barcelona_bombing_%281938%29.jpg",
+      "referenceLayerRequest": "https://www.ign.es/wms-inspire/ign-base?service=WMS&request=GetMap&version=1.1.1&styles=&layers=IGNBaseTodo&srs=EPSG%3A3857&bbox=240742.5315%2C5068679.2731%2C243382.5315%2C5070439.2731&width=1080&height=720&format=image%2Fpng",
+      "checks": [
+        [
+          "Plaça de Catalunya",
+          2.16996,
+          41.387
+        ],
+        [
+          "Arc de Triomf",
+          2.1807,
+          41.39106
+        ],
+        [
+          "Barcelona Cathedral",
+          2.1762,
+          41.38394
+        ]
+      ],
+      "method": "The 17 March photograph shows smoke above Barcelona during the Italian raids of 16–18 March. The atlas registered the photograph against Spain’s georeferenced 1956–57 Army Map Service orthophoto and cropped within the control points. Of 145 spatially spaced matches, 29 reserved checks had a median offset of about two metres. The displayed IGN street map is present-day.",
+      "reuseAndDating": [
+        [
+          "Museu d’Història de Barcelona · Gran Via / Balmes damage on 17 March 1938",
+          "https://www.barcelona.cat/museuhistoria/sites/default/files/activitats_pdf/2022-09/diari_ING.pdf#page=9"
+        ],
+        [
+          "Registration source · PNOA historical flights",
+          "https://pnoa.ign.es/pnoa-imagen/fotogramas-y-ortofotos-historicas"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "london-west-end",
+    "date": "1945-08",
+    "campaigns": [
+      "blitz"
+    ],
+    "operations": [],
+    "fields": [],
+    "rasterSize": [
+      1080,
+      720
+    ],
+    "boundsWGS84": [
+      -0.13496130866913927,
+      51.5094602296921,
+      -0.12835869133086075,
+      51.5121997291244
+    ],
+    "source": "https://digitalcollections.library.tamu.edu/do/04343092-c396-40b9-9b9e-14e1612a9bc6",
+    "reference": "https://www.openstreetmap.org/copyright",
+    "copyrightAndAdaptations": "Historical sheet: Texas A&M No Copyright – United States; UK Ordnance Survey historical mapping copyright term expired. Present-day map drawn from © OpenStreetMap contributors, ODbL 1.0.",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "ec8670432a22275d1a82a7d3ebcffa22fc85641f8886d8c1575b3cf81d08525d",
+    "mapSHA256": "6159d206429d48878f0b732f3de74e87bdc4d77fcfb417ccffcb17857019bc46",
+    "registration": {
+      "photoLayerRequest": "https://digitalcollections.library.tamu.edu/iiif/2/a41%2Fimage-londonmaps-4026191-10-4b4d617f-0631-4a77-a97b-acc5a708ed76.jp2/full/2200,/0/default.jpg",
+      "referenceLayerRequest": "https://api.openstreetmap.org/api/0.6/map?bbox=-0.139,51.509,-0.127,51.515",
+      "checks": [
+        [
+          "Piccadilly Circus",
+          -0.13446,
+          51.51014
+        ],
+        [
+          "Leicester Square",
+          -0.13007,
+          51.510401
+        ],
+        [
+          "Wardour Street at Gerrard Street",
+          -0.1321188,
+          51.5114061
+        ]
+      ],
+      "method": "The RAF took the photographs in August 1945, after the war in Europe. The view shows the West End several years after the Blitz. Four labelled British National Grid intersections on the published mosaic locate the photograph. The independent present-day street map uses the same extent. Leicester Square and the junctions of Coventry Street, Rupert Street and Shaftesbury Avenue provide checks at street-block scale. Shadows and roof displacement affect individual buildings.",
+      "reuseAndDating": [
+        [
+          "IIIF catalogue · image 10 of 16",
+          "https://digitalcollections.library.tamu.edu/do/04343092-c396-40b9-9b9e-14e1612a9bc6/metadata/iiifmanifest/default.jsonld"
+        ],
+        [
+          "Texas A&M catalogue of Greater London air photo mosaics",
+          "https://spotlight.library.tamu.edu/spotlight/london-collection/feature/aerial-photographs"
+        ],
+        [
+          "Rights statement · archival scan",
+          "http://rightsstatements.org/vocab/NoC-US/1.0/"
+        ],
+        [
+          "Contemporary street and building data · OpenStreetMap contributors",
+          "https://www.openstreetmap.org/copyright"
+        ],
+        [
+          "Blitz context · Museum of Soho, West End at War, preserved Westminster City Archives material",
+          "https://www.themuseumofsoho.org.uk/west-end-at-war.html"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "malta-ta-qali",
+    "date": "1942-04-29",
+    "campaigns": [
+      "malta"
+    ],
+    "operations": [],
+    "fields": [
+      "ta-kali"
+    ],
+    "rasterSize": [
+      1080,
+      720
+    ],
+    "boundsWGS84": [
+      14.407864259908678,
+      35.89238016914921,
+      14.422955956681886,
+      35.900530469311875
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:RAF_Ta_Kali_aerial_photo_1942.jpg",
+    "reference": "https://www.bkg.bund.de",
+    "copyrightAndAdaptations": "RAF photograph, public domain (expired UK Crown copyright); map dl-de/by-2-0 (BKG).",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "4d87f90ca9ff11949c5365f02cdb07484c0c5068ee46439cf03a2c97d0b8910e",
+    "mapSHA256": "9f6947fcfcaa485eda9981afca2ebfee7e24e3e92bae82cccc4e6951d6eb3a3d",
+    "registration": {
+      "photoLayerRequest": "https://upload.wikimedia.org/wikipedia/commons/2/25/RAF_Ta_Kali_aerial_photo_1942.jpg",
+      "referenceLayerRequest": "https://sgx.geodatenzentrum.de/wms_topplus_open?service=WMS&request=GetMap&version=1.1.1&styles=&layers=web&srs=EPSG%3A3857&bbox=1603876.1128%2C4285823.1357%2C1605556.1128%2C4286943.1357&width=360&height=240&format=image%2Fpng",
+      "checks": [
+        [
+          "National Stadium (present-day)",
+          14.415134,
+          35.894845
+        ],
+        [
+          "Aviation Museum (present-day)",
+          14.4161,
+          35.893402
+        ]
+      ],
+      "method": "RAF reconnaissance shows craters around Ta’ Qali after the April 1942 raids. The main field and its perimeter can be compared with the roads and later recreational development. The atlas aligned surrounding roads, then checked against the Maltese Planning Authority’s 2012 orthophotography. The median offset across 7 reserved check points was about 7 metres.",
+      "reuseAndDating": [
+        [
+          "Map data sources · BKG",
+          "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen_04.12.2026.pdf"
+        ],
+        [
+          "Field alignment · Malta Planning Authority",
+          "https://portal.data.gov.mt/en_GB/dataset/orthoimagery-2012"
+        ],
+        [
+          "Road geometry reference · OpenStreetMap contributors",
+          "https://www.openstreetmap.org/copyright"
+        ],
+        [
+          "April 1942 site condition · Australian War Memorial",
+          "https://www.awm.gov.au/collection/C219761"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "malta-hal-far",
+    "date": "1941",
+    "campaigns": [
+      "malta"
+    ],
+    "operations": [],
+    "fields": [
+      "hal-far"
+    ],
+    "rasterSize": [
+      1080,
+      720
+    ],
+    "boundsWGS84": [
+      14.501452466897517,
+      35.813049102595315,
+      14.515466185329782,
+      35.8206248429819
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:RAF_Hal_Far_under_attack_1941.jpg",
+    "reference": "https://www.bkg.bund.de",
+    "copyrightAndAdaptations": "Italian Air Force photograph, public domain; map dl-de/by-2-0 (BKG).",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "e82e3b17ceca5b34b3a95e52e1b37c02a62ff049a1bacf401d80a284bf82dfb5",
+    "mapSHA256": "52ad75184d256ef622ab52a6a6ded54b464c4b367cfb4cd14cf3808f2a51a6f4",
+    "registration": {
+      "photoLayerRequest": "https://upload.wikimedia.org/wikipedia/commons/0/07/RAF_Hal_Far_under_attack_1941.jpg",
+      "referenceLayerRequest": "https://sgx.geodatenzentrum.de/wms_topplus_open?service=WMS&request=GetMap&version=1.1.1&styles=&layers=web&srs=EPSG%3A3857&bbox=1614294.3044%2C4274927.6146%2C1615854.3044%2C4275967.6146&width=360&height=240&format=image%2Fpng",
+      "checks": [
+        [
+          "Later drag strip on the airfield site",
+          14.508423,
+          35.816811
+        ]
+      ],
+      "method": "An Italian photograph shows bomb bursts at Ħal Far. The source identifies the year only. The modern industrial estate and drag strip postdate this wartime view. The atlas aligned surrounding roads, then checked against the Maltese Planning Authority’s 2018 orthophotography. The median offset across 9 reserved check points was about 6 metres.",
+      "reuseAndDating": [
+        [
+          "Map data sources · BKG",
+          "https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_topplusopen_04.12.2026.pdf"
+        ],
+        [
+          "Field alignment · Malta Planning Authority",
+          "https://portal.data.gov.mt/en_GB/dataset/orthoimagery-2018"
+        ],
+        [
+          "Road geometry reference · OpenStreetMap contributors",
+          "https://www.openstreetmap.org/copyright"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "warsaw-old-town",
+    "date": "1945",
+    "campaigns": [
+      "vistula-oder"
+    ],
+    "operations": [],
+    "fields": [],
+    "rasterSize": [
+      1080,
+      720
+    ],
+    "boundsWGS84": [
+      21.00903165462773,
+      52.247151691756315,
+      21.016128345372273,
+      52.25004826096519
+    ],
+    "source": "https://kolekcje.muzeumwarszawy.pl/en/objects/3759/",
+    "reference": "https://www.openstreetmap.org/copyright",
+    "copyrightAndAdaptations": "Photograph: public domain, photographer unknown, Museum of Warsaw AF 18238/35. Map data © OpenStreetMap contributors, ODbL 1.0; map drawn by the Atlas.",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "3111f0ddec146e8bbcb4a736627db70336d7d001b5516c2ca76ebdf01a5f1a97",
+    "mapSHA256": "1b4934123d776afebfb918f4e9540e331c9c223ec81a8bd37aff7b65f614223e",
+    "registration": {
+      "photoLayerRequest": "https://mw-prod.s3.amazonaws.com/exhibits/images/9bc99fc4-bd32-4520-aa88-5cd4db87c14b.jpg",
+      "referenceLayerRequest": "https://api.openstreetmap.org/api/0.6/map?bbox=21.008,52.2468,21.017,52.2509",
+      "checks": [
+        [
+          "Old Town Market Square",
+          21.0120341,
+          52.249844
+        ],
+        [
+          "Site of St John’s Cathedral",
+          21.0136696,
+          52.2488701
+        ],
+        [
+          "Castle Square",
+          21.0138862,
+          52.2479735
+        ]
+      ],
+      "method": "The museum dates the print to 1945 without a month or day. It documents the ruined Old Town after the 1944 uprising and supplies aftermath context for the 1945 Warsaw advance. The museum scan was aligned to Warsaw’s municipal 1945 orthophoto. Of 147 spatially separated matches, 28 were held back from the validation fit; median disagreement was 1.2 metres (90th percentile 2.1 metres). The comparison map uses present-day outlines, including reconstructed buildings.",
+      "reuseAndDating": [
+        [
+          "Warsaw’s municipal map portal · 1945 orthophoto used to register the museum scan",
+          "https://mapa.um.warszawa.pl/"
+        ],
+        [
+          "Museum’s public-domain notice and inventory AF 18238/35",
+          "https://kolekcje.muzeumwarszawy.pl/en/objects/3759/"
+        ],
+        [
+          "OpenStreetMap contributors · underlying map data and reuse",
+          "https://www.openstreetmap.org/copyright"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mondeville-goodwood",
+    "date": "1944-07-17",
+    "campaigns": [
+      "normandy"
+    ],
+    "operations": [
+      "goodwood"
+    ],
+    "fields": [],
+    "rasterSize": [
+      960,
+      640
+    ],
+    "boundsWGS84": [
+      -0.32063524302222224,
+      49.17774088111103,
+      -0.3103627001066667,
+      49.18220744686006
+    ],
+    "source": "https://remonterletemps.ign.fr/telecharger/?lon=-0.3206&lat=49.1777&z=14&layer=pva&year=1944&mission=1512-0331&image=IGNF_PVA_1-0__1944-07-17__C1512-0331_1944_106G1443_4059",
+    "reference": "https://geoservices.ign.fr/planign",
+    "copyrightAndAdaptations": "Licence Ouverte / Open Licence 2.0; IGN, aerial frame and reference map. Atlas crop, registration and WebP conversion.",
+    "projectCRS": "EPSG:3857",
+    "photoSHA256": "4c3c1bf0e738f9454e4bb67f1efefb698b5cf74078daefdfdaa8286a5c89755b",
+    "mapSHA256": "0874c41af5c416621ebbb7b93d9a4e98a2a5bd242b94f70646c099bff43d3c1b",
+    "registration": {
+      "photoLayerRequest": "https://data.geopf.fr/telechargement/download/pva/1512-0331/IGNF_PVA_1-0__1944-07-17__C1512-0331_1944_106G1443_4059.tif",
+      "referenceLayerRequest": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=normal&LAYERS=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&CRS=EPSG%3A3857&BBOX=-35692.9520%2C6305074.2927%2C-34549.4177%2C6305834.9277&WIDTH=960&HEIGHT=640&FORMAT=image%2Fpng",
+      "checks": [],
+      "method": "The Atlas matched the photographic frame to IGN’s 1950–65 orthophotography. Six spatially reserved checks among 27 matches yielded a median difference of 2.3 m and a 90th percentile of 4.9 m. The crop stays within the ground control points. The companion street map is present-day.",
+      "reuseAndDating": [
+        [
+          "Imperial War Museums · Canadian troops in Mondeville",
+          "https://film.iwmcollections.org.uk/record/32783"
+        ],
+        [
+          "Canadian Army · plan of Goodwood and Atlantic",
+          "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/reports/ahq-reports/ahq058.pdf#page=178"
+        ]
+      ],
+      "capture": {
+        "sourceThumbnailDimensions": [
+          1900,
+          1590
+        ],
+        "orientation": 49,
+        "referenceDimensions": [
+          1800,
+          1874
+        ],
+        "referenceBounds3857": [
+          -37526.92200160176,
+          6303682.492426005,
+          -32672.295483391732,
+          6308737.208944553
+        ],
+        "homography": [
+          [
+            0.43233784465415204,
+            0.518365561788983,
+            90.1451717476014
+          ],
+          [
+            -0.5309777836980112,
+            0.43681920449809025,
+            1086.9291458978764
+          ],
+          [
+            -7.726251322294502e-06,
+            2.9529806214058718e-06,
+            1.0
+          ]
+        ],
+        "cropInReference": [
+          680,
+          1076,
+          424,
+          282
+        ],
+        "inliers": 27,
+        "holdout": 6,
+        "medianGroundM": 2.3,
+        "p90GroundM": 4.95,
+        "checkPoints": [
+          [
+            [
+              285.6819763183594,
+              1388.9974365234375
+            ],
+            [
+              930.7997436523438,
+              1536.6517333984375
+            ]
+          ],
+          [
+            [
+              1017.5042724609375,
+              1124.8072509765625
+            ],
+            [
+              1117.9979248046875,
+              1043.4727783203125
+            ]
+          ],
+          [
+            [
+              1009.0615844726562,
+              1137.9779052734375
+            ],
+            [
+              1120.934814453125,
+              1053.3780517578125
+            ]
+          ],
+          [
+            [
+              248.25779724121094,
+              907.6773681640625
+            ],
+            [
+              666.3500366210938,
+              1351.38525390625
+            ]
+          ],
+          [
+            [
+              1022.3934936523438,
+              1124.8223876953125
+            ],
+            [
+              1120.0911865234375,
+              1040.468505859375
+            ]
+          ],
+          [
+            [
+              1053.0648193359375,
+              1054.117431640625
+            ],
+            [
+              1097.2723388671875,
+              993.4252319335938
+            ]
+          ],
+          [
+            [
+              1011.1515502929688,
+              1132.00244140625
+            ],
+            [
+              1119.121337890625,
+              1049.4605712890625
+            ]
+          ],
+          [
+            [
+              780.7724609375,
+              944.6463623046875
+            ],
+            [
+              920.1358032226562,
+              1088.3870849609375
+            ]
+          ],
+          [
+            [
+              352.84234619140625,
+              729.5364990234375
+            ],
+            [
+              620.7728271484375,
+              1219.670654296875
+            ]
+          ],
+          [
+            [
+              248.25779724121094,
+              907.6773681640625
+            ],
+            [
+              666.3500366210938,
+              1351.38525390625
+            ]
+          ],
+          [
+            [
+              563.6199340820312,
+              1450.068603515625
+            ],
+            [
+              1087.7864990234375,
+              1421.9300537109375
+            ]
+          ],
+          [
+            [
+              1150.49755859375,
+              1177.4512939453125
+            ],
+            [
+              1204.0667724609375,
+              995.5170288085938
+            ]
+          ]
+        ]
+      },
+      "independentReference": "https://data.geopf.fr/wms-r/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=normal&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&CRS=EPSG%3A3857&BBOX=-37526.9220%2C6303682.4924%2C-32672.2955%2C6308737.2089&WIDTH=1800&HEIGHT=1874&FORMAT=image%2Fpng"
     }
   }
 ]
