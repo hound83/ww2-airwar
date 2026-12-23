@@ -20,6 +20,7 @@ const check=async()=>{
  const base=process.env.ATLAS_BASE_URL||"http://127.0.0.1:"+server.address().port+"/grand-air-war-v80.html";
  const browser=await chromium.launch({headless:true,args:["--no-sandbox"],...(process.env.ATLAS_CHROMIUM_PATH?{executablePath:process.env.ATLAS_CHROMIUM_PATH}:{})});
  try{
+  await require("./learning-browser.cjs")(browser,base);
   await require("./campaign-expansion-browser.cjs")(browser,base);
   await require("./campaign-playback-browser.cjs")(browser,base);
   await require("./airfield-comparison-browser.cjs")(browser,base);
@@ -44,8 +45,8 @@ const check=async()=>{
    const routePage=await browser.newPage({viewport,deviceScaleFactor:1});
    const rootUrl=base.slice(0,-"grand-air-war-v80.html".length);
    await routePage.goto(rootUrl,{waitUntil:"domcontentloaded",timeout:45000});
-   await routePage.waitForURL(/grand-air-war-v80\.html/,{timeout:15000});
-   assert.match(await routePage.title(),/Grand Air War Atlas/,"public root must open the current campaign explorer");
+   await routePage.getByRole("link",{name:"Read the story"}).waitFor();
+   assert.match(await routePage.title(),/European Air War Atlas/,"public root must open the learning atlas");
    await routePage.goto(rootUrl+"?legacy=1",{waitUntil:"domcontentloaded",timeout:45000});
    assert.ok(!routePage.url().includes("grand-air-war-v80.html"),"legacy pilot/aircraft route must remain accessible");
    await routePage.goto(base+'?loss-scope=normandy-campaign&loss-series=normandy-german#claim-loss-calculator',{waitUntil:'domcontentloaded',timeout:45000});

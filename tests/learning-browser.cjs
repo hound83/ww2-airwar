@@ -1,0 +1,64 @@
+'use strict';
+const assert = require('node:assert/strict');
+const path = require('node:path');
+module.exports = async function learningJourneys(browser, base) {
+  const root = new URL('./',base).href;
+  for (const width of [390,1440]) {
+    const page=await browser.newPage({viewport:{width,height:844},deviceScaleFactor:width===390?3:1,hasTouch:width===390,isMobile:width===390});
+    const errors=[];
+    page.on('pageerror',err=>errors.push(err.message));
+    try {
+      await page.goto(root);
+      await page.getByRole('link',{name:'Read the story'}).waitFor();
+      assert.equal(await page.locator('.hero img').evaluate(img=>img.complete && img.naturalWidth>=1080),true);
+      assert.equal(await page.locator('.nav-search').isVisible(),true);
+      if (process.env.ATLAS_LEARNING_SCREENSHOTS) await page.screenshot({path:path.join(process.env.ATLAS_LEARNING_SCREENSHOTS,'learning-home-'+width+'.png')});
+      await page.getByRole('link',{name:'Read the story'}).click();
+      await page.locator('#scene-label').getByText(/Northolt/i).waitFor();
+      assert.match(await page.locator('#scene-text').innerText(),/nine|9/i);
+      await page.locator('#balance-chart summary').first().click();
+      await page.locator('#balance-chart .balance-bars:visible').waitFor();
+      await page.locator('#scene-evidence summary').click();
+      assert.ok(await page.locator('#scene-evidence a[href*="rafmuseum"]').count());
+      await page.locator('.nav-search').click();
+      await page.locator('.region-picker summary').click();
+      await page.locator('.lm-overview svg a').first().waitFor();
+      await page.locator('#query').fill('Stalingrad');
+      await page.locator('#results a[href*="story=stalingrad"]').first().click();
+      await page.getByRole('link',{name:'Next moment'}).click();
+      await page.locator('#scene-label').getByText(/departure field/i).waitFor();
+      await page.getByRole('link',{name:'Next moment'}).click();
+      await page.locator('#scene-label').getByText(/Pitomnik/i).waitFor();
+      const sceneUrl=page.url();
+      assert.match(sceneUrl,/moment=2/);
+      await page.reload();await page.locator('#scene-label').getByText(/Pitomnik/i).waitFor();
+      assert.ok(await page.locator('#story-map svg').count());
+      if (process.env.ATLAS_LEARNING_SCREENSHOTS) await page.screenshot({path:path.join(process.env.ATLAS_LEARNING_SCREENSHOTS,'learning-stalingrad-'+width+'.png')});
+      await page.getByRole('link',{name:/losses and replacements/i,exact:true}).click();
+      assert.equal(new URL(page.url()).searchParams.get('campaign'),'stalingrad');
+      await page.locator('#audit-campaign h2').getByText(/Stalingrad/).waitFor();
+      assert.equal(await page.locator('#audit-campaign .audit-force').count(),2);
+      await page.goBack();await page.locator('#scene-label').getByText(/Pitomnik/i).waitFor();
+      await page.goto(root+'?q=Cobra');await page.locator('#results a[href*="op=cobra"]').first().click();
+      await page.locator('#scene-label').waitFor();
+      assert.match(await page.locator('h1').innerText(),/breakout/i);
+      await page.goto(root+'?q=Saint-Pierre-du-Mont');
+      await page.locator('#results a[href*="field=a-1"]').first().click();
+      await page.locator('#scene-evidence summary').click();assert.ok(await page.locator('#scene-evidence a').count());
+      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
+      await page.goto(root+'?story=normandy&moment=1');
+      await page.locator('#scene-label').getByText(/Caen/i).waitFor();
+      await page.goto(root+'?story=malta&moment=1');
+      await page.locator('#scene-label').getByText(/Ohio/i).waitFor();
+      await page.goto(root+'?story=not-a-campaign');
+      await page.getByRole('heading',{name:'Campaign not found'}).waitFor();
+      await page.goto(new URL('pilot-lab.html',root).href);
+      await page.waitForFunction(()=>window.AirWarAtlasQA?.view()==='pilot');
+      assert.ok(await page.locator('#v4-navigation').isVisible());
+      await page.locator('[data-v4-tab="pilothistory"]').click();await page.locator('#v4-body').getByText(/pilot/i).first().waitFor();
+      await page.goto(root+'?legacy=1');await page.waitForFunction(()=>window.AirWarAtlasQA?.view()==='home');
+      assert.deepEqual(errors,[]);
+    } finally {await page.close();}
+  }
+  console.log('PASS learning journeys, search, dated scenes, map, sources, balance links, airfield, pilot calculator and old links at 390 and 1440 CSS pixels');
+};

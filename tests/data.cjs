@@ -87,7 +87,7 @@ for(const row of d.theaterLosses){
     assert.ok(theatre.all>0&&theatre.strength>0);
   }
 }
-const site=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const site=fs.readFileSync(path.join(root,'pilot-lab.html'),'utf8');
 assert.ok(site.includes('European Air War Atlas'));
 assert.ok(site.includes('./dist/atlas-v5.js'));
 assert.ok(site.includes('./dist/model-v4-data.js'));

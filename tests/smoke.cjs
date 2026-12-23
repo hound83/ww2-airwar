@@ -10,8 +10,8 @@ const {chromium}=require('playwright');
   const errors=[];
   page.on('pageerror',e=>errors.push(e.message));
   try{
-    const entry=pathToFileURL(path.join(__dirname,'../index.html')).href;
-    await page.goto(entry,{waitUntil:'load'});
+    const entry=pathToFileURL(path.join(__dirname,'../pilot-lab.html')).href;
+    await page.goto(entry+'?legacy=1',{waitUntil:'load'});
     await page.waitForTimeout(1100);
     assert.deepEqual(errors,[],'No uncaught startup errors');
     assert.equal(await page.title(),'European Air War Atlas · Pilots, Aircraft and Operations 1936–1945');

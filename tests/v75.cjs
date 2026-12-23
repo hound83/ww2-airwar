@@ -38,7 +38,7 @@ assert.ok(A.render('industry',rc)===null,'unrecognized internal route does not r
 rc.ui.theater='east';
 assert.ok(A.render('losses',rc).includes('Eastern Front source gap'),'West return must not be mislabelled East');
 assert.ok(!A.render('losses',rc).includes('German aircraft destroyed</span>'),'no synthetic East loss total');
-const page=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const page=fs.readFileSync(path.join(root,'pilot-lab.html'),'utf8');
 assert.ok(page.includes('atlas-v75-production.js?v=7.5-preview'));
 assert.ok(page.indexOf('atlas-v75-production.js')<page.indexOf('atlas-v75.js'));
 assert.ok(page.indexOf('atlas-v75.js')<page.indexOf('model-v4.js'));

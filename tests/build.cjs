@@ -17,7 +17,7 @@ try{
  for(const file of files)fs.writeFileSync(path.join(tmp,file),fs.readFileSync(path.join(root,file),'utf8').replace(/\r\n/g,'\n'));
  build();
  const histories=fs.readFileSync(path.join(tmp,'formations.html'),'utf8');
- const balanceFiles=[...mapOutputs,...expansionOutputs,'operational-effects.html','dossier-audit.html','research/exports/operational-effects.csv','research/exports/dossier-audit.csv','research/exports/campaign-coverage.csv','research/exports/campaign-missions.csv','dist/force-rosters-data.js','research/exports/force-rosters.csv','europe.html','dist/europe-index.js','operational-balance.html','dist/operational-balance-index.js',...fs.readdirSync(path.join(tmp,'research/exports')).filter(n=>n.startsWith('operational-balance')).map(n=>'research/exports/'+n)];
+ const balanceFiles=['pilot-lab.html','dist/learning-search.json','dist/learning-stories.js','dist/learning-balance-charts.js','research/exports/campaign-balance-audit.json',...mapOutputs,...expansionOutputs,'operational-effects.html','dossier-audit.html','research/exports/operational-effects.csv','research/exports/dossier-audit.csv','research/exports/campaign-coverage.csv','research/exports/campaign-missions.csv','dist/force-rosters-data.js','research/exports/force-rosters.csv','europe.html','dist/europe-index.js','operational-balance.html','dist/operational-balance-index.js',...fs.readdirSync(path.join(tmp,'research/exports')).filter(n=>n.startsWith('operational-balance')).map(n=>'research/exports/'+n)];
  const balanceOutputs=balanceFiles.map(p=>fs.readFileSync(path.join(tmp,p),'utf8'));
  const narvik=fs.readFileSync(path.join(tmp,'narvik.html'),'utf8');
  const lf=fs.readFileSync(path.join(tmp,'index.html'),'utf8'),data=fs.readFileSync(path.join(tmp,'dist/atlas-v75-performance-data.js'),'utf8');
@@ -90,3 +90,7 @@ require("./airfield-comparison.cjs");
 require("./archive-airfields.cjs");
 require("./aerial-comparison.cjs");
 require("./historical-map-coverage.cjs");
+
+require('./learning-stories.cjs');
+require('./learning-map.cjs');
+require('./learning-balances.cjs');

@@ -1,0 +1,1040 @@
+{
+  "sources": {
+    "northolt": {
+      "label": "RAF Museum · The Polish No. 303 Squadron",
+      "url": "https://www.rafmuseum.org.uk/blog/polish-no-303-squadron-and-the-hurricane-80k/",
+      "locator": "Ground personnel and the night after 15 September"
+    },
+    "caen": {
+      "label": "C. P. Stacey · The Victory Campaign",
+      "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/official/book-1960-army-ww2-3-en.pdf#page=182",
+      "locator": "The attack on Caen, 7–8 July. The Canadian brigade messages and differing accounts of the German defence."
+    },
+    "ohio": {
+      "label": "Royal Museums Greenwich · Ohio in the Malta convoy",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-13081",
+      "locator": "Collection BHC1593, account of the tanker and its cargo"
+    },
+    "dieppeArmy": {
+      "label": "C. P. Stacey · Six Years of War",
+      "url": "https://www.ibiblio.org/hyperwar/UN/Canada/CA/SixYears/SixYears-11.html",
+      "locator": "Chapter XI, No. 4 Commando at Varengeville and the withdrawal from Dieppe"
+    },
+    "dieppeAir": {
+      "label": "RAF Air Historical Branch · Air Defence of Great Britain V",
+      "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/air-defence-of-great-britain-vol-v-the-struggle-for-air-supremacy-jan-42-may-45/",
+      "locator": "The Dieppe raid, pp. 121–122. Allied cover over the beaches and shipping."
+    },
+    "berlinCorps": {
+      "label": "History of the 16th Air Army",
+      "url": "https://militera.lib.ru/h/16va/05.html",
+      "locator": "Chapter 5, printed pp. 349–352, the reported local breakthrough on 19 April."
+    },
+    "pitomnik": {
+      "label": "H. L. de Zeng IV · Luftwaffe Airfields, Russia and Ukraine",
+      "url": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=677",
+      "locator": "Pitomnik, entry for Soviet occupation on 16 January 1943."
+    },
+    "ziemke": {
+      "label": "Earl F. Ziemke · Stalingrad to Berlin",
+      "url": "https://history.army.mil/portals/143/Images/Publications/catalog/30-5-1.pdf#page=89",
+      "locator": "US Army account dating the loss of Pitomnik to 12 January."
+    },
+    "tatsinskaya": {
+      "label": "H. L. de Zeng IV · Tatsinskaya airfield complex",
+      "url": "https://ww2.dk/Airfields%20-%20Russia%20and%20Ukraine.pdf#page=718",
+      "locator": "Tatsinskaya entry and occupation of the complex on 24 December 1942."
+    }
+  },
+  "campaigns": {
+    "spain": {
+      "question": "What could aircraft change before Spain's armies met in battle?",
+      "answer": "The insurgents had troops in Spanish Morocco and much of the navy opposed them. Transport aircraft helped bring those troops to Andalusia. Months later a Basque town experienced the German and Italian intervention from the ground.",
+      "moments": [
+        {
+          "date": "1936-07-26",
+          "label": "An army across the water",
+          "text": "German leaders agreed to supply transport aircraft. By early August German and Italian crews were ferrying troops across the strait, reinforcing the insurgents’ foothold in southern Spain.",
+          "refs": [
+            "chapter.airlift"
+          ]
+        },
+        {
+          "date": "1937-04-26",
+          "label": "Gernika burns",
+          "text": "German and Italian aircraft bombed Gernika during the offensive in the Basque country. The centre burned. Ground troops entered three days later, and in May children were evacuated from the region.",
+          "refs": [
+            "chapter.gernika"
+          ]
+        }
+      ]
+    },
+    "poland": {
+      "question": "How did Polish aircrews keep flying after their bases were attacked?",
+      "answer": "Polish crews had moved to field strips before the invasion. Aircraft survived to contest the German advance. When the land campaign ended, some of the most valuable survivors were the airmen who escaped to fight again.",
+      "moments": [
+        {
+          "date": "1939-09-01",
+          "label": "The aircraft had dispersed",
+          "text": "German raids struck established bases. Polish units could still take off from dispersed landing grounds and challenged formations approaching Kraków.",
+          "match": "121st Fighter Squadron intercepts"
+        },
+        {
+          "date": "1939-09-03",
+          "label": "A flight from a field strip",
+          "text": "Three Polish Karaś aircraft flew from Klimontów and attacked a German column near Orawka. The crew account establishes that they reached the column. How long it was held up remains unclear."
+        },
+        {
+          "date": "1939-09-28",
+          "label": "The capital surrenders",
+          "text": "After bombardment and siege, Warsaw surrendered. Surviving Polish airmen continued through France and many eventually reached Britain, where their experience carried over into another campaign.",
+          "refs": [
+            "chapter.poles"
+          ]
+        }
+      ]
+    },
+    "norway": {
+      "question": "Why did fighters matter during an Allied withdrawal?",
+      "answer": "The expedition depended on ships. Fighters based in Norway helped keep the northern anchorages usable even as the Allies prepared to leave. Getting the surviving aircraft off the mainland did not guarantee their crews a safe passage home.",
+      "moments": [
+        {
+          "date": "1940-04-25",
+          "label": "A lake proves a vulnerable airfield",
+          "text": "German attacks caught No. 263 Squadron’s Gladiators on the frozen lake at Lesjaskog. The loss of the aircraft brought that attempt to provide local fighter cover to an end."
+        },
+        {
+          "date": "1940-06-02",
+          "label": "Ships could still use the anchorage",
+          "text": "RAF fighters and anti-aircraft guns defended the Harstad anchorage. The ability to unload and move shipping mattered to the expedition right up to the withdrawal."
+        },
+        {
+          "date": "1940-06-08",
+          "label": "Getting off the mainland",
+          "text": "Surviving fighters reached HMS Glorious. German warships sank the carrier on the return passage, bringing disaster to the airmen after their evacuation from Norway."
+        }
+      ]
+    },
+    "france1940": {
+      "question": "What could the RAF still protect as the Allied armies retreated?",
+      "answer": "At Sedan the RAF tried to cut the river crossings sustaining the German advance. At Dunkirk the priority was keeping an escape route open long enough for ships to carry troops home.",
+      "moments": [
+        {
+          "date": "1940-05-14",
+          "label": "The crossings at Sedan stay open",
+          "text": "British bombers attacked the crossings of the Meuse and suffered heavy losses. German forces could still bring men and equipment across the river."
+        },
+        {
+          "date": "1940-05-26",
+          "label": "The ships begin taking troops off",
+          "text": "Operation Dynamo began. Fighter cover protected part of the evacuation, while German bombing restricted the use of Dunkirk harbour. The East Mole became especially important for embarkation.",
+          "refs": [
+            "chapter.dunkirk"
+          ]
+        },
+        {
+          "date": "1940-05-31",
+          "label": "A pause on the perimeter",
+          "text": "At Nieuport, British ground fire checked an attack. When German reserves moved up, RAF Blenheims struck and the movement stopped. The local action helped hold a section of the evacuation perimeter.",
+          "place": "Nieuport (Nieuwpoort), Belgium",
+          "refs": [
+            "chapter.dunkirk"
+          ],
+          "recordUrl": "./europe.html#early-campaigns",
+          "lat": 51.13,
+          "lon": 2.751,
+          "geoSource": "https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=&subjectid=7007965"
+        }
+      ]
+    },
+    "britain": {
+      "question": "How did the RAF get its damaged fighters back into the air?",
+      "answer": "Fighter Command had to meet the next raid as well as survive the last one. Warning stations helped direct the fighters. Ground crews restored damaged machines at a time when the ready reserve was under pressure.",
+      "moments": [
+        {
+          "date": "1940-08-18",
+          "label": "The airfields come under attack",
+          "text": "German raids struck Fighter Command stations across southern England. The day put the workshops, airfields and crews needed for the next interception under attack as well as the fighters in the air.",
+          "refs": [
+            "chapter.britain"
+          ]
+        },
+        {
+          "date": "1940-09-07",
+          "label": "The raids reach London",
+          "text": "The Luftwaffe struck the London docks. Fighter Command still had to defend its bases while meeting raids threatening people, shipping and homes in the capital."
+        },
+        {
+          "date": "1940-09-15",
+          "label": "A night in the Northolt workshops",
+          "text": "After the day’s fighting, Flying Officer Wiorkiewicz’s ground crew restored nine damaged Hurricanes of the Polish No. 303 Squadron overnight. The squadron had those aircraft available for the next day’s operations.",
+          "fieldId": "northolt",
+          "refs": [
+            "custom.northolt"
+          ],
+          "period": "Night of 15–16 September 1940",
+          "recordUrl": "./europe.html#island-defence"
+        }
+      ]
+    },
+    "malta": {
+      "question": "What did the island need to keep its fighters flying?",
+      "answer": "Fighters could arrive from carriers. Keeping them in action also required mechanics, fuel and ships that could reach the harbour. The survival of a tanker mattered to an island under prolonged air attack.",
+      "moments": [
+        {
+          "date": "1942-05-09",
+          "label": "From the carriers to the island",
+          "text": "Spitfires reached Malta from HMS Eagle and USS Wasp. Teams on the ground were ready to service them on arrival, shortening the interval before the fighters could defend the island.",
+          "place": "Ta’ Qali, Malta",
+          "lat": 35.894,
+          "lon": 14.413,
+          "refs": [
+            "malta.ahb",
+            "malta.wasp"
+          ],
+          "recordUrl": "./malta.html?case=bowery#campaign"
+        },
+        {
+          "date": "1942-08-15",
+          "label": "The tanker Ohio reaches Grand Harbour",
+          "text": "Five of the fourteen merchant ships in Operation Pedestal reached Malta. The damaged tanker Ohio was towed into Grand Harbour with fuel at a time when shortages threatened the island’s ability to hold out.",
+          "place": "Grand Harbour, Malta",
+          "lat": 35.89,
+          "lon": 14.52,
+          "refs": [
+            "custom.ohio",
+            "malta.ahbSea"
+          ]
+        },
+        {
+          "date": "1942-11-20",
+          "label": "A convoy arrives from the east",
+          "text": "The arrival of the Stoneage convoy restored a supply route from Egypt. Malta could now count on more regular deliveries than the isolated successes of the summer."
+        }
+      ]
+    },
+    "barbarossa": {
+      "question": "Why did the destruction of Soviet aircraft on the ground fail to settle the air war?",
+      "answer": "Surprise at the frontier gave the Luftwaffe freedom to support the initial invasion. Soviet air forces farther east survived, reorganised and continued to support their armies as the front moved toward Moscow.",
+      "moments": [
+        {
+          "date": "1941-06-22",
+          "label": "The frontier bases are hit",
+          "text": "German aircraft surprised Soviet formations at forward bases. Destruction there gave the invaders an immediate advantage, while leaving Soviet aircraft and crews beyond the frontier battle available for later fighting.",
+          "refs": [
+            "chapter.eastAir"
+          ]
+        },
+        {
+          "date": "1941-10-02",
+          "label": "The campaign moves east",
+          "text": "The Germans began their autumn drive on Moscow. Air forces now had to sustain operations over much longer distances than in the fighting at the frontier."
+        },
+        {
+          "date": "1941-12-05",
+          "label": "The Soviets counterattack",
+          "text": "As Soviet forces counterattacked near Moscow, Soviet aircraft continued to operate. The extraordinary losses of the opening days had failed to remove Soviet air power from the campaign.",
+          "refs": [
+            "chapter.eastAir"
+          ]
+        }
+      ]
+    },
+    "dieppe": {
+      "question": "What could fighter cover do for the troops on the beaches?",
+      "answer": "Aircraft helped a commando assault west of Dieppe and protected ships taking survivors home. On the main beaches, men trying to reach the boats were still exposed to German fire.",
+      "moments": [
+        {
+          "date": "1942-08-19",
+          "label": "The battery west of the port",
+          "text": "No. 129 Squadron’s Spitfires supported No. 4 Commando near Varengeville. The commandos reached the battery and destroyed its guns. Accounts disagree about what caused an earlier explosion.",
+          "place": "Varengeville sector, west of Dieppe",
+          "refs": [
+            "custom.dieppeArmy",
+            "custom.dieppeAir"
+          ],
+          "recordUrl": "./dieppe.html",
+          "localityId": "2970725"
+        },
+        {
+          "date": "1942-08-19",
+          "label": "Covering the withdrawal",
+          "text": "Canadian fighter patrols covered the homeward convoy. The men still on the beaches had a different experience. Landing craft close to shore continued to come under fire.",
+          "place": "Dieppe",
+          "refs": [
+            "custom.dieppeAir",
+            "custom.dieppeArmy"
+          ],
+          "recordUrl": "./dieppe.html"
+        }
+      ]
+    },
+    "stalingrad": {
+      "question": "Why could the airlift buy time but never sustain the encircled army?",
+      "answer": "Transports flew supplies in and brought wounded men out. As the Soviets advanced, some departure fields lay farther away and the Germans lost places to land inside the pocket. The army’s need continued while its connections to the outside contracted.",
+      "moments": [
+        {
+          "date": "1942-11-23",
+          "label": "An army cut off from the roads",
+          "text": "The encirclement closed. Sixth Army now depended on aircraft for much of its food, ammunition and other supplies. Wounded men waited for seats on the return flights.",
+          "refs": [
+            "chapter.stalingrad"
+          ]
+        },
+        {
+          "date": "1942-12-24",
+          "label": "A departure field falls",
+          "text": "Soviet troops overran the Tatsinskaya airfield complex outside the pocket. The transports had lost one of the bases from which they carried supplies to the encircled army.",
+          "fieldId": "tatsinskaya",
+          "refs": [
+            "custom.tatsinskaya",
+            "chapter.stalingrad"
+          ],
+          "recordUrl": "./europe.html#eastern-front"
+        },
+        {
+          "date": "1943-01-16",
+          "label": "Pitomnik is lost",
+          "text": "With the loss of Pitomnik, fewer transports could unload supplies or carry wounded men out. De Zeng dates Soviet occupation to 16 January. The US Army history places the loss of the field four days earlier.",
+          "fieldId": "stalingrad-pitomnik",
+          "refs": [
+            "custom.pitomnik",
+            "custom.ziemke",
+            "chapter.stalingrad"
+          ],
+          "period": "Mid-January 1943"
+        },
+        {
+          "date": "1943-02-02",
+          "label": "The air bridge reaches its limit",
+          "text": "The last organised German resistance in Stalingrad ended. The deliveries had prolonged resistance while the pocket survived, but could never sustain the army that remained inside.",
+          "refs": [
+            "chapter.stalingrad"
+          ]
+        }
+      ]
+    },
+    "reichdefense": {
+      "question": "Why could Germany build fighters and still struggle to defend its cities?",
+      "answer": "Longer-range escorts forced the German fighter arm to fight farther into Germany. Replacing aircraft was only part of the problem. Trained pilots and fuel for flying and instruction also had to be available.",
+      "moments": [
+        {
+          "date": "1943-08-17",
+          "label": "Beyond fighter escort",
+          "text": "American bombers attacking Regensburg and Schweinfurt spent part of their flight beyond fighter cover. German interceptors could engage them deep over Germany."
+        },
+        {
+          "date": "1944-02-20",
+          "label": "Escorts follow farther inland",
+          "text": "During Big Week, longer-range Allied escorts accompanied bombers farther into Germany. The German fighter force now faced heavy fighting while defending the aircraft plants."
+        },
+        {
+          "date": "1944-05-16",
+          "label": "Aircraft and pilots could not be replaced at the same rate",
+          "text": "At a May conference, Adolf Galland reported that fighter-pilot losses in April exceeded replacements. Production returns alone could give an optimistic picture of the fighter force Germany could actually put in the air.",
+          "place": "German fighter force, command-wide return",
+          "period": "Conference of 15–16 May 1944",
+          "refs": [
+            "balance.galland"
+          ],
+          "recordUrl": "./europe.html#last-winter"
+        }
+      ]
+    },
+    "sicily": {
+      "question": "What changed when Allied fighters could land on Sicily?",
+      "answer": "Fighters initially covered the landings from across the sea. Moving squadrons ashore brought them closer to the beaches and shipping they protected. Even with that advantage the Allies could not close the Strait of Messina to the evacuating Axis army.",
+      "moments": [
+        {
+          "date": "1943-07-10",
+          "label": "The ships need cover",
+          "text": "Allied troops landed in Sicily, dependent on the ships bringing reinforcements and stores. Fighters patrolled above the beaches, but Axis aircraft still reached parts of the fleet."
+        },
+        {
+          "date": "1943-07-13",
+          "label": "The patrol ends on Sicily",
+          "text": "Pilots of No. 92 Squadron took off from Malta, patrolled the beaches and landed at Pachino. Three days later aircraft of the squadron were covering warships off Syracuse.",
+          "place": "Pachino, Sicily",
+          "refs": [
+            "balance.orb"
+          ],
+          "recordUrl": "./europe.html#reach",
+          "localityId": "pachino"
+        },
+        {
+          "date": "1943-08-17",
+          "label": "The last troops cross from Messina",
+          "text": "Axis forces evacuated across the strait before the Allies completed the capture of Sicily. The Allied advantage in the air had not sealed this short sea crossing."
+        }
+      ]
+    },
+    "kursk": {
+      "question": "Why could Soviet aircraft keep returning to the battle over Kursk?",
+      "answer": "The Soviet air force had learned to disperse aircraft and replace machines lost or worn out. German units faced simultaneous demands on several fronts. Soviet aviation could remain in action as the ground fighting turned from defence to counterattack.",
+      "moments": [
+        {
+          "date": "1943-07-05",
+          "label": "The German offensive begins",
+          "text": "German and Soviet aircraft contested the approaches to the salient as Operation Citadel opened. Soviet crews and airfields had prepared for a sustained battle.",
+          "refs": [
+            "chapter.eastAir"
+          ]
+        },
+        {
+          "date": "1943-07-12",
+          "label": "The fighting spreads",
+          "text": "Soviet counterattacks around Prokhorovka and Orel widened the battle. Both air forces had to shift support between the German thrusts and the Soviet response."
+        },
+        {
+          "date": "1943-08-23",
+          "label": "The front moves past Kharkov",
+          "text": "The Soviet capture of Kharkov followed the defeat of Citadel and the Soviet counteroffensives. Soviet air formations had kept flying as the initiative on the ground changed hands.",
+          "refs": [
+            "chapter.eastAir"
+          ]
+        }
+      ]
+    },
+    "schweinfurt": {
+      "question": "What did a raid beyond fighter range cost the bomber crews?",
+      "answer": "The heavy bombers could reach the ball-bearing factories at Schweinfurt before their fighters could escort them there and back. Losing experienced crews and aircraft on two deep raids limited the scale of the daylight offensive until better escort became available.",
+      "moments": [
+        {
+          "date": "1943-08-17",
+          "label": "The escorts turn back",
+          "text": "American formations attacked Regensburg and Schweinfurt. Crews spent much of the journey beyond the range of their escorts, leaving the bombers exposed to German interceptors."
+        },
+        {
+          "date": "1943-10-14",
+          "label": "The price of a return visit",
+          "text": "Sixty B-17s were shot down on the second Schweinfurt raid. The Eighth Air Force curtailed deep daylight raids on this scale until stronger escort became available."
+        }
+      ]
+    },
+    "italy": {
+      "question": "Why did heavy bombing at Cassino make the ground battle harder in places?",
+      "answer": "The bombardment wrecked streets and buildings. The rubble obstructed Allied tanks and gave surviving German defenders cover. The fighting showed how differently destruction looked from a bomber and from the street below.",
+      "moments": [
+        {
+          "date": "1944-01-22",
+          "label": "A second coastal front opens",
+          "text": "The Anzio landings created another Allied beachhead dependent on ships. Air units were called on to protect it while the main armies fought farther south."
+        },
+        {
+          "date": "1944-03-15",
+          "label": "A ruined town still bars the way",
+          "text": "Bombers struck Cassino before a ground assault. German survivors fought from the ruins. Rubble obstructed the tanks accompanying the infantry, and the expected breakthrough failed."
+        },
+        {
+          "date": "1944-06-04",
+          "label": "The campaign moves beyond Rome",
+          "text": "Allied troops entered Rome after the May offensive broke the southern defences. German forces withdrew north and the fighting on the peninsula continued."
+        }
+      ]
+    },
+    "bigweek": {
+      "question": "What happened to the bomber groups that attacked the German aircraft industry?",
+      "answer": "Escorts took the air battle deeper into Germany, but their presence did not make each bomber formation safe. The missions of one American group show how quickly it had to put another formation together after a costly raid.",
+      "moments": [
+        {
+          "date": "1944-02-20",
+          "label": "The attacks on the aircraft plants begin",
+          "text": "American bomber formations, protected by longer-range fighters, struck aviation industry targets in Germany. The Germans had to defend those plants in the air as well as repair or disperse their production."
+        },
+        {
+          "date": "1944-02-24",
+          "label": "A group loses half its formation",
+          "text": "At Gotha the 445th Bomb Group lost thirteen of its twenty-five dispatched Liberators. That group’s losses show what one formation experienced inside a much wider offensive.",
+          "place": "Gotha, Germany",
+          "refs": [
+            "balance.gotha"
+          ],
+          "recordUrl": "./europe.html#reach",
+          "localityId": "2918752"
+        },
+        {
+          "date": "1944-02-25",
+          "label": "The surviving group flies again",
+          "text": "The next day the same group dispatched seventeen Liberators to Fürth. Twelve reached the primary target. A formation that had lost over half its dispatched aircraft at Gotha was back in action within a day.",
+          "place": "Fürth, Germany",
+          "refs": [
+            "balance.furth"
+          ],
+          "recordUrl": "./europe.html#reach",
+          "lat": 49.476,
+          "lon": 10.989,
+          "geoSource": "https://www.geonames.org/2923544/fuerth.html"
+        }
+      ]
+    },
+    "normandy": {
+      "question": "When did bombing help the troops advance in Normandy?",
+      "answer": "Air power protected the landings and could disrupt defenders before an advance. At Caen troops welcomed the sight of the bombers, while reports disagreed about the damage to the German defence. West of Saint-Lô, American troops exploited gaps after the Cobra attack and also suffered from bombs falling short.",
+      "moments": [
+        {
+          "date": "1944-06-06",
+          "label": "Keeping the beachhead supplied",
+          "text": "Aircraft supported the landings and covered the Channel crossing. That cover mattered beyond the first waves: ships and landing craft had to keep bringing men and stores ashore."
+        },
+        {
+          "date": "1944-07-07",
+          "label": "Did the Caen bombardment open the way?",
+          "text": "Heavy bombers struck northern Caen before Operation Charnwood. Canadian infantry reported a lift in morale. German and Allied accounts disagreed about how far the bombardment weakened the defenders.",
+          "place": "Caen, Normandy",
+          "lat": 49.183,
+          "lon": -0.37,
+          "refs": [
+            "custom.caen"
+          ],
+          "recordUrl": "./operations-1944.html?from=1944-07-07&to=1944-07-08"
+        },
+        {
+          "date": "1944-07-25",
+          "label": "American infantry find openings west of Saint-Lô",
+          "text": "The Cobra bombardment disrupted German positions and also killed American troops. The following ground attack exploited openings, but the infantry still had to fight for the roads through Marigny and Saint-Gilles.",
+          "refs": [
+            "balance.army",
+            "balance.army13"
+          ]
+        }
+      ]
+    },
+    "bagration": {
+      "question": "Had aircraft closed the pocket at Bobruisk before Soviet troops arrived?",
+      "answer": "Soviet tank forces joined up around German troops first. The subsequent air strike increased the pressure on those already trapped. The order of events helps distinguish what the aircraft contributed from what the ground forces had accomplished.",
+      "moments": [
+        {
+          "date": "1944-06-23",
+          "label": "The offensive opens in Belarus",
+          "text": "Soviet armies attacked Army Group Centre. Aircraft supported several breakthroughs, so the record of a single air army covers just one part of Bagration."
+        },
+        {
+          "date": "1944-06-27",
+          "label": "The ground link-up comes first",
+          "text": "Soviet tank units joined up near Bobruisk before the evening strike by the 16th Air Army. The aircraft attacked troops already encircled. Some German soldiers still managed to get out.",
+          "place": "Bobruisk, Belarus",
+          "refs": [
+            "chapter.bagration",
+            "balance.v16"
+          ],
+          "recordUrl": "./europe.html#offensives",
+          "localityId": "630468"
+        },
+        {
+          "date": "1944-07-03",
+          "label": "Minsk falls",
+          "text": "Soviet forces took Minsk and trapped further German formations east of the city. The advance continued westward, taking the air forces well beyond their starting bases."
+        }
+      ]
+    },
+    "marketgarden": {
+      "question": "Why did supplies dropped near Arnhem fail to reach the men who needed them?",
+      "answer": "Air transports carried supplies to assigned zones. As German troops gained control of those zones, crews could complete their flights and drop their loads while the British troops below went short of food, ammunition and medicine.",
+      "moments": [
+        {
+          "date": "1944-09-17",
+          "label": "Airborne troops land in the Netherlands",
+          "text": "Gliders landed near Wolfheze as Allied airborne troops sought crossings in the Netherlands. The northernmost force needed the ground column to reach it, and depended meanwhile on supplies flown across the front.",
+          "photoId": "wolfheze-gliders",
+          "place": "Wolfheze landing area, west of Arnhem",
+          "lat": 52.005,
+          "lon": 5.777
+        },
+        {
+          "date": "1944-09-20",
+          "label": "The supply zones have changed hands",
+          "text": "Crews reached designated zones around Arnhem and Oosterbeek after German troops had overrun some of them. Cargo leaving an aircraft counted for little if the division could not collect it."
+        },
+        {
+          "date": "1944-09-25",
+          "label": "The survivors cross the river",
+          "text": "The surviving airborne troops withdrew across the Lower Rhine from Oosterbeek. The Allies retained gains farther south, while the intended bridgehead across the river was lost."
+        }
+      ]
+    },
+    "bodenplatte": {
+      "question": "Why did losing an aircraft mean different things to the two sides on New Year’s Day?",
+      "answer": "German attacks caught Allied aircraft on their airfields. Many Allied pilots survived to fly other machines. German pilots killed or captured during the operation were also lost to their units, at a time when experience was especially difficult to replace.",
+      "moments": [
+        {
+          "date": "1945-01-01",
+          "label": "Aircraft on the ground at Eindhoven",
+          "text": "Canadian Typhoons were caught at Eindhoven as crews prepared to take off. Damage to parked aircraft and installations gives a picture of the blow to this field, while the pilots who survived could fly again.",
+          "place": "Eindhoven airfield, Netherlands",
+          "lat": 51.45,
+          "lon": 5.38,
+          "refs": [
+            "bodenplatte.canada",
+            "chapter.airfields"
+          ],
+          "recordUrl": "./bodenplatte.html"
+        },
+        {
+          "date": "1945-01-01",
+          "label": "A different morning at Asch",
+          "text": "Some American fighters were already in the air at Asch and others took off during the attack. Two Allied airfields struck the same morning experienced very different losses and opportunities to recover.",
+          "place": "Asch, Belgium",
+          "lat": 50.95,
+          "lon": 5.6,
+          "refs": [
+            "bodenplatte.memorial",
+            "bodenplatte.asch",
+            "chapter.airfields"
+          ],
+          "recordUrl": "./bodenplatte.html"
+        }
+      ]
+    },
+    "berlin": {
+      "question": "What could Soviet air superiority do for troops fighting street by street?",
+      "answer": "Soviet aircraft supported the breakthrough to Berlin and attacked defenders. On city streets, rubble could shelter those defenders. Infantry and artillery still had to reach and take each position.",
+      "moments": [
+        {
+          "date": "1945-04-16",
+          "label": "The fight begins east of Berlin",
+          "text": "The Soviet offensive opened from the Oder bridgeheads. Air formations supported attacks against the German positions between the river and the capital."
+        },
+        {
+          "date": "1945-04-19",
+          "label": "A local advance resumes",
+          "text": "The Soviet 16th Air Army’s account credits an air attack near Alt-Malisch with helping the 25th Rifle Corps resume its advance. The report describes one engagement from the air force’s perspective.",
+          "refs": [
+            "custom.berlinCorps"
+          ],
+          "place": "Alt-Malisch sector, east of Berlin",
+          "omitCoordinates": true
+        },
+        {
+          "date": "1945-05-02",
+          "label": "The city garrison surrenders",
+          "text": "Soviet troops held Berlin after intense ground fighting. German aircraft had continued flying on a limited scale into the final days, even as Soviet air forces predominated over the city.",
+          "refs": [
+            "chapter.berlin"
+          ]
+        }
+      ]
+    },
+    "atlantic": {
+      "answer": "Long-range aircraft and escort carriers extended protection across the Atlantic. Convoy ONS 5 still lost ships, while every merchant ship in SC 130 crossed safely under air and surface cover. The change is visible in what reached port.",
+      "moments": [
+        {
+          "date": "1939-09-16",
+          "label": "A convoy sails from Halifax",
+          "text": "Canadian warships accompanied HX 1 on the opening leg of its passage. Bringing ships together made organised defence possible, although shore-based aircraft could not cover the whole crossing."
+        },
+        {
+          "date": "1943-05-06",
+          "label": "ONS 5 survives a costly passage",
+          "text": "A hard-fought convoy action took place beyond dependable shore-based air cover. Merchant vessels were sunk, but the escorts also inflicted costly losses on German submarines."
+        },
+        {
+          "date": "1943-05-19",
+          "label": "All of SC 130 gets through",
+          "text": "Shore-based Liberators flew over SC 130 while surface escorts guarded the convoy. Every merchant vessel survived the passage. Both the ships and the aircraft contributed to that result."
+        }
+      ]
+    },
+    "arctic-convoys": {
+      "answer": "PQ 17 scattered in response to a feared surface attack, leaving its ships dangerously isolated. PQ 18 stayed together and had fighters from the carrier Avenger. Even with that protection some ships were sunk on the way to Soviet ports.",
+      "moments": [
+        {
+          "date": "1942-07-04",
+          "label": "PQ 17 scatters",
+          "text": "An Admiralty order dispersed the convoy. Aircraft and submarines found isolated ships, and only eleven merchant vessels eventually reached Soviet ports."
+        },
+        {
+          "date": "1942-09-13",
+          "label": "Fighters fly from the next convoy",
+          "text": "HMS Avenger sent Hurricanes up to protect PQ 18. German aircraft still sank merchant ships, but the carrier remained with the convoy and flew again the next day."
+        }
+      ]
+    },
+    "bomber-command": {
+      "answer": "City after city suffered heavy damage, with very different consequences. Hamburg lost whole residential districts. Berlin continued to function through the winter offensive, which also took a heavy toll on British bomber crews.",
+      "moments": [
+        {
+          "date": "1943-07-24",
+          "label": "Hamburg’s neighbourhoods burn",
+          "text": "Operation Gomorrah opened a series of raids on Hamburg. Fires devastated residential districts, leaving survivors to look for shelter and relatives.",
+          "period": "24 July–early August 1943"
+        },
+        {
+          "date": "1943-11-18",
+          "label": "Berlin survives the winter offensive",
+          "text": "The RAF began sustained attacks on Berlin. Aircrew losses mounted through the winter and the German state survived the offensive.",
+          "period": "November 1943–March 1944"
+        },
+        {
+          "date": "1945-02-13",
+          "label": "The raids reach Dresden",
+          "text": "British and American attacks in February devastated Dresden. Recovery and burial records show how the destruction was experienced on the ground.",
+          "period": "13–15 February 1945"
+        }
+      ]
+    },
+    "blitz": {
+      "answer": "Bombing London and other cities brought docks, factories, homes and emergency services into the same battle. Fire, damaged utilities and the loss of housing disrupted everyday life long after individual raids ended.",
+      "moments": [
+        {
+          "date": "1940-09-07",
+          "label": "The London docks and their neighbours",
+          "text": "German aircraft attacked the docks by daylight and returned after dark. Fires spread into East End residential districts, bringing Londoners into the front line of the air war."
+        },
+        {
+          "date": "1940-11-14",
+          "label": "Coventry loses essential services",
+          "text": "A night raid hit engineering works, public buildings and homes. Damage to utilities and transport made relief harder even for people whose houses were still standing.",
+          "period": "Night of 14–15 November 1940"
+        },
+        {
+          "date": "1941-05-10",
+          "label": "Recovery outlasts the bombing campaign",
+          "text": "A final major raid in the main Blitz struck London and destroyed the Commons chamber. The work of rehousing people and rebuilding damaged districts continued.",
+          "period": "Night of 10–11 May 1941"
+        }
+      ]
+    },
+    "channel-offensive": {
+      "answer": "RAF fighters crossed the Channel hoping to bring German fighters into combat. A heavily escorted raid might meet few opponents, while an exposed naval squadron could lose every aircraft in a single attempt to stop German ships.",
+      "moments": [
+        {
+          "date": "1941-01-10",
+          "label": "Escorts seek an engagement",
+          "text": "Circus No. 1 sent bombers and their escorts over occupied France. A large escort could offer battle, but German fighters could decide whether to engage."
+        },
+        {
+          "date": "1942-02-12",
+          "label": "The German ships run the Channel",
+          "text": "During the Channel Dash all six Swordfish of 825 Naval Air Squadron were lost. The German ships reached home waters. Air activity alone had been insufficient to stop them."
+        }
+      ]
+    },
+    "v-weapons": {
+      "answer": "Bombing interrupted development, but launches went ahead. Fighters, guns and balloons could intercept V-1 flying bombs. The V-2 rocket brought a different threat to civilians, including those in Antwerp after liberation.",
+      "moments": [
+        {
+          "date": "1943-08-17",
+          "label": "Development is interrupted",
+          "text": "The RAF attacked Peenemünde. Work was disrupted and dispersed, but the weapons programme continued.",
+          "period": "Night of 17–18 August 1943"
+        },
+        {
+          "date": "1944-06-13",
+          "label": "Flying bombs reach Britain",
+          "text": "The first V-1 attacks brought a new danger to London. Fighters and ground defences intercepted some flying bombs, while impacts and falling debris continued to threaten civilians."
+        },
+        {
+          "date": "1944-12-16",
+          "label": "A liberated city remains under attack",
+          "text": "A V-2 struck a crowded cinema in Antwerp. The destruction showed that liberation had put the city beyond German ground control but had not removed it from the air war."
+        }
+      ]
+    },
+    "scheldt": {
+      "answer": "The Allies held the docks in Antwerp, but ships still had to pass German-held positions and mines in the estuary. After bombing and amphibious landings around Walcheren, minesweepers could finally open the channel to merchant shipping.",
+      "moments": [
+        {
+          "date": "1944-10-03",
+          "label": "The sea reaches Walcheren",
+          "text": "Bombing breached the dyke at Westkapelle. The resulting flood restricted movement for both armies and inundated homes. Civilian families lived with its effects long after the battle."
+        },
+        {
+          "date": "1944-11-01",
+          "label": "Troops land on Walcheren",
+          "text": "Allied amphibious forces landed on the island. With the defenders overcome, minesweeping could proceed along the shipping channel."
+        },
+        {
+          "date": "1944-11-28",
+          "label": "The first convoy reaches Antwerp",
+          "text": "A seagoing convoy reached the docks. For the Allied armies, the practical result of the Scheldt campaign was now visible in supplies arriving by ship."
+        }
+      ]
+    },
+    "ardennes": {
+      "answer": "Bad weather left the defenders of encircled Bastogne waiting for supplies. When flying became possible, transport aircraft dropped urgently needed stores. The drops bought time until American ground forces reached the perimeter.",
+      "moments": [
+        {
+          "date": "1944-12-22",
+          "label": "Supplies wait for flying weather",
+          "text": "The defenders of Bastogne faced worsening shortages as weather kept large-scale air supply from reaching them."
+        },
+        {
+          "date": "1944-12-23",
+          "label": "The drops reach Bastogne",
+          "text": "Troop carriers delivered supplies when the weather cleared. The drops eased immediate shortages until American ground troops reached the perimeter on 26 December."
+        }
+      ]
+    },
+    "rhineland": {
+      "answer": "At Remagen the Allies gained a crossing by taking a bridge intact. At the later Plunder crossing, airborne forces landed on the far bank and joined the ground advance. Their transport crews and troops suffered heavy losses in the process.",
+      "moments": [
+        {
+          "date": "1945-03-07",
+          "label": "A bridge is captured intact",
+          "text": "American ground troops captured the bridge at Remagen. The bridgehead endured while engineers added crossings as the original structure deteriorated."
+        },
+        {
+          "date": "1945-03-24",
+          "label": "An airborne landing across the Rhine",
+          "text": "In Operation Varsity, parachute and glider troops landed east of the river and secured ground for the Plunder crossing. The airborne and river forces linked up despite heavy losses on the landing grounds."
+        }
+      ]
+    },
+    "balkans": {
+      "answer": "After the retreat from Greece in 1941, Allied aircraft later reached partisan forces across difficult terrain. Flights that brought support in could take wounded people out, linking scattered fighting forces with medical help.",
+      "moments": [
+        {
+          "date": "1941-04-24",
+          "label": "The evacuation from Greece",
+          "text": "British and Commonwealth troops embarked from southern Greek ports under threat of air attack. Thousands reached Crete or Egypt, while others were killed or captured and equipment was left behind."
+        },
+        {
+          "date": "1944-09-01",
+          "label": "Air units support the partisans",
+          "text": "During Operation Ratweek, the Balkan Air Force worked alongside partisans as German troops withdrew. The combined fighting disrupted routes across Yugoslavia."
+        },
+        {
+          "date": "1944-11-30",
+          "label": "The return flights bring out the wounded",
+          "text": "Allied aircraft linked isolated forces to transport and medical services. Monthly returns record wounded evacuees alongside other passengers, including flights connected to Greece.",
+          "period": "August–November 1944"
+        }
+      ]
+    },
+    "crete": {
+      "answer": "The German airborne assault was costly, but troops gained access to Maleme airfield. Reinforcements could now fly straight onto the island. The Allied retreat left thousands waiting for ships on Crete’s south coast.",
+      "moments": [
+        {
+          "date": "1941-05-20",
+          "label": "The first landings are contested",
+          "text": "Airborne troops landed around several airfields. The defenders inflicted heavy casualties, and the landing grounds remained contested as the day ended."
+        },
+        {
+          "date": "1941-05-21",
+          "label": "Reinforcements land at Maleme",
+          "text": "German transports began landing reinforcements at Maleme. With a continuing flow of troops into western Crete, the defenders elsewhere on the island faced a widening German foothold."
+        },
+        {
+          "date": "1941-05-28",
+          "label": "The retreat reaches the south coast",
+          "text": "Allied troops retreated toward Sphakia for evacuation by sea. Ships took thousands off the island, while others became prisoners or escaped later with Cretan help."
+        }
+      ]
+    },
+    "dragoon": {
+      "answer": "Parachute and glider forces reached inland approaches as the seaborne troops landed in Provence. The advance that followed secured Marseille and Toulon. Both ports still needed repairs and clearance before they could supply the armies.",
+      "moments": [
+        {
+          "date": "1944-08-15",
+          "label": "Troops assemble inland",
+          "text": "Airborne troops landed inland from the beaches and contested the approaches to the Allied beachhead as the main assault came ashore.",
+          "match": "Parachute landings"
+        },
+        {
+          "date": "1944-08-28",
+          "label": "Two ports become available",
+          "text": "French forces secured the southern ports. Marseille and Toulon offered major supply routes once damage and mines had been cleared."
+        }
+      ]
+    },
+    "north-africa": {
+      "answer": "The Western Desert campaign followed shifting ground fronts and ports. After Torch, Allied armies also advanced from the west. Axis troops in Tunisia came to depend on an increasingly costly air and sea connection across the Mediterranean.",
+      "moments": [
+        {
+          "date": "1941-04-10",
+          "label": "Tobruk becomes an isolated port",
+          "text": "The defenders retained Tobruk and its harbour during the siege. Supplying the garrison by sea took a sustained effort from both shipping and supporting aircraft."
+        },
+        {
+          "date": "1942-11-08",
+          "label": "Torch opens a western front",
+          "text": "The landings in Morocco and Algeria brought another Allied advance toward Tunisia. Axis aircraft and shipping carried reinforcements into the bridgehead from across the Mediterranean."
+        },
+        {
+          "date": "1943-04-18",
+          "label": "Transports are lost over the Mediterranean",
+          "text": "Heavy transport losses during Operation Flax put more pressure on the air bridge to Tunisia. The Axis forces there surrendered the following month."
+        }
+      ]
+    },
+    "leningrad": {
+      "answer": "Aircraft carried priority cargo into the besieged city and evacuated passengers on the return flights. Hunger continued on a scale the airlift could not relieve. A new land corridor changed what could be carried in before the siege itself ended.",
+      "moments": [
+        {
+          "date": "1941-09-13",
+          "label": "Supplies in, passengers out",
+          "text": "Transport crews brought high-priority supplies into Leningrad and flew people and industrial items east. The surviving return follows operations over the autumn, rather than one flight.",
+          "period": "13 September–31 December 1941",
+          "dating": "period-anchor"
+        },
+        {
+          "date": "1943-01-18",
+          "label": "A corridor opens beside Lake Ladoga",
+          "text": "Two Soviet fronts linked up south of the lake. The narrow land corridor allowed a railway to be built, giving the city a supply route with a capacity aircraft could never match."
+        },
+        {
+          "date": "1944-01-27",
+          "label": "The siege is lifted",
+          "text": "The Soviet advance ended the immediate siege. Years of hunger, bombardment and loss had already changed the city and its population."
+        }
+      ]
+    },
+    "finland": {
+      "answer": "The first Soviet attacks reached Finnish cities in 1939. Helsinki again faced night raids in 1944 while a separate ground campaign developed on the Karelian Isthmus. The armistice then changed who Finnish troops fought.",
+      "moments": [
+        {
+          "date": "1939-11-30",
+          "label": "The Winter War reaches Helsinki",
+          "text": "Soviet aircraft attacked Helsinki as ground forces crossed the frontier. Finnish fighters and anti-aircraft units contested raids throughout the winter."
+        },
+        {
+          "date": "1944-02-06",
+          "label": "Three nights over Helsinki",
+          "text": "Soviet long-range aircraft attacked in three February raids. Helsinki’s municipal record distinguishes bombs dropped across the operation from the impacts recorded inside built-up parts of the city.",
+          "period": "6–27 February 1944, three raids"
+        },
+        {
+          "date": "1944-09-19",
+          "label": "An armistice changes the war",
+          "text": "Finland signed the Moscow Armistice and had to remove German troops. Finnish airmen subsequently faced a different opponent in the north."
+        }
+      ]
+    },
+    "crimea-kuban": {
+      "answer": "Ports and bridgeheads on either side of the Kerch Strait had to be supplied or evacuated. Changing possession of those shores repeatedly gave transport aircraft, shipping and air forces a new task around the same stretch of water.",
+      "moments": [
+        {
+          "date": "1943-01-24",
+          "label": "A bridgehead needs supplies",
+          "text": "As German forces withdrew from the Caucasus, transport aircraft and flying boats supplemented the limited crossing capacity to the Kuban bridgehead.",
+          "period": "Winter 1943"
+        },
+        {
+          "date": "1943-10-09",
+          "label": "Axis troops leave Taman",
+          "text": "Axis troops completed their staged withdrawal into Crimea. The strait became the front line again."
+        },
+        {
+          "date": "1944-05-09",
+          "label": "Sevastopol changes hands",
+          "text": "Soviet forces recovered Sevastopol while Axis forces attempted to leave by sea and air. The Axis hold on the remaining Crimean positions collapsed in the following days."
+        }
+      ]
+    },
+    "dnieper-korsun": {
+      "answer": "Soviet airborne troops scattered on landing west of the Dnieper. Months later German transports attempted to sustain troops trapped at Korsun. In both cases the outcome depended heavily on what people could do after the aircraft had gone.",
+      "moments": [
+        {
+          "date": "1943-09-24",
+          "label": "Parachutists regroup away from their landing sites",
+          "text": "The Soviet airborne operation west of the Dnieper scattered its troops. Some survivors joined partisans and regrouped for later operations."
+        },
+        {
+          "date": "1944-01-28",
+          "label": "The pocket at Korsun closes",
+          "text": "German forces cut off west of the Dnieper came to rely on air supply. Deteriorating conditions increasingly limited the use of their landing strip."
+        },
+        {
+          "date": "1944-02-08",
+          "label": "Some supplies can still be landed",
+          "text": "A temporary improvement allowed German transports to land or drop supplies. Crews recorded what they delivered, while the amount recovered on the ground remained uncertain. Surviving troops later attempted a ground breakout."
+        }
+      ]
+    },
+    "romania": {
+      "answer": "Bombing interrupted production around Ploiești, yet repairs restored part of the refining capacity. Germany ultimately lost access to Romanian oil as the Soviet advance and Romania’s change of sides transformed the ground war.",
+      "moments": [
+        {
+          "date": "1943-08-01",
+          "label": "Tidal Wave strikes the refineries",
+          "text": "American bombers damaged refineries around Ploiești at heavy cost to their crews. Repairs restored much of the capacity, and the oil region remained a target."
+        },
+        {
+          "date": "1944-08-19",
+          "label": "American bombers make their final raid",
+          "text": "The Fifteenth Air Force’s campaign against the region ended after repeated attacks from Italian bases. Within days the military and political situation in Romania changed."
+        },
+        {
+          "date": "1944-08-23",
+          "label": "Romania changes sides",
+          "text": "Romania broke with Germany. German access to the oil region was lost and Romanian airmen subsequently fought their former allies."
+        }
+      ]
+    },
+    "hungary": {
+      "answer": "Transports and air drops prolonged resistance in Budapest, but supplies did not always land where the defenders could recover them. Soviet forces took the city in February and the fighting moved west.",
+      "moments": [
+        {
+          "date": "1944-12-26",
+          "label": "An airlift into Budapest",
+          "text": "Cut off by land, German and Hungarian troops in Budapest depended on supplies by air. Supply staff recorded deliveries while ground fighting consumed the city."
+        },
+        {
+          "date": "1945-02-13",
+          "label": "The garrison collapses",
+          "text": "As the defensive perimeter shrank, supplies increasingly fell outside it. Organised resistance ended after a failed breakout, despite the continuing effort to move cargo by air."
+        }
+      ]
+    },
+    "baltic-courland": {
+      "answer": "For Tallinn’s civilians the air war included a devastating night of bombing. Later, as German troops withdrew toward the Baltic, transport and evacuation by sea became vital. German forces cut off in Courland retained a maritime connection until surrender.",
+      "moments": [
+        {
+          "date": "1944-03-09",
+          "label": "A raid devastates Tallinn",
+          "text": "A Soviet night attack set residential districts and cultural buildings alight. For people living in Tallinn, the destruction of homes was one of the most immediate effects of the air war."
+        },
+        {
+          "date": "1944-09-22",
+          "label": "Ships carry evacuees west",
+          "text": "During the German withdrawal, ships carried troops, wounded people and civilians. The sinking of Moero showed the danger that also followed people aboard the evacuation ships."
+        },
+        {
+          "date": "1944-10-10",
+          "label": "The land route closes",
+          "text": "The Soviet advance cut Army Group North off in Courland. The Baltic remained a route for supplies and evacuation until the German forces surrendered."
+        }
+      ]
+    },
+    "vistula-oder": {
+      "answer": "Poor weather restricted Soviet flying during the opening breakthrough. The ground forces advanced so quickly that air units then had to move their bases and supplies forward to keep up. An aircraft carried on a unit’s books was not necessarily able to support that day’s advance.",
+      "moments": [
+        {
+          "date": "1945-01-14",
+          "label": "Weather limits support from the air",
+          "text": "As the 1st Belorussian Front attacked, flying conditions restricted the use of the 16th Air Army. Reconnaissance became more productive two days later."
+        },
+        {
+          "date": "1945-01-17",
+          "label": "The front passes Warsaw",
+          "text": "Soviet and Polish forces entered a devastated city. The westward advance continued rapidly and supporting air units had to operate farther from their starting fields."
+        },
+        {
+          "date": "1945-01-31",
+          "label": "The armies reach the Oder",
+          "text": "The river now defined a new battle for bridgeheads. Airfields and the supplies needed to operate from them had to move forward before the attack on Berlin."
+        }
+      ]
+    },
+    "east-prussia": {
+      "answer": "During the assault on Königsberg, Soviet long-range bombers joined front-line and naval aviation in supporting the ground forces. The garrison surrendered, but fighting continued around the ports through which soldiers and refugees had been leaving.",
+      "moments": [
+        {
+          "date": "1945-01-13",
+          "label": "Cloud and snow restrict flying",
+          "text": "The Soviet offensive opened in poor visibility. Ground advances isolated pockets of defenders and pushed refugees toward the Baltic."
+        },
+        {
+          "date": "1945-04-07",
+          "label": "Long-range bombers fly in daylight",
+          "text": "The Soviet 18th Air Army undertook a mass daylight attack during the assault on Königsberg. Ground forces, artillery and other air formations were also involved."
+        },
+        {
+          "date": "1945-04-25",
+          "label": "The battle reaches the port of Pillau",
+          "text": "Königsberg had surrendered earlier in April. Soviet troops now took Pillau, closing a port used in the evacuation of troops and civilians."
+        }
+      ]
+    }
+  }
+}
