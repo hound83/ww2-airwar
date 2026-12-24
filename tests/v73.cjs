@@ -49,6 +49,6 @@ assert.ok(model.includes('data-v73-theater'));
 assert.ok(model.includes('periodOverview()'));
 assert.ok(!model.includes('id="v4-month"'),'one selected period, no redundant month dropdown');
 assert.ok(model.includes('easternFrontLens()'),'east front has explicit, front-specific view');
-const page=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const page=fs.readFileSync(path.join(root,'pilot-lab.html'),'utf8');
 assert.ok(page.indexOf('atlas-v73-data.js?v=7.4')<page.indexOf('model-v4.js?v=7.4'));
 console.log('PASS v7.3: Soviet sourced checkpoints, gap discipline, event-weighted estimates reconcile to quarter totals, model-only fighter variants, theater controls and period-first UX');

@@ -34,9 +34,11 @@ for(const asset of assets){
   if(!fs.existsSync(path.join(root,'dist',asset)))throw Error('Missing dependency '+asset);
   html=html.replace(old,next);
 }
-if(/(?:src|href)="\.\/(?!dist\/)/.test(html))throw Error('Unexpected unresolved relative dependency');
-fs.writeFileSync(path.join(root,'index.html'),html,'utf8');
-console.log('Built GitHub Pages index.html ('+Buffer.byteLength(html)+' bytes; '+assets.length+' modular assets).');
+if(/(?:src)="\.\/(?!dist\/)/.test(html))throw Error('Unexpected unresolved relative dependency');
+fs.writeFileSync(path.join(root,'pilot-lab.html'),html,'utf8');
+const learningHome=fs.readFileSync(path.join(root,'dist/learning-home.html'),'utf8').replace(/\r\n/g,'\n');
+fs.writeFileSync(path.join(root,'index.html'),learningHome,'utf8');
+console.log('Built learning homepage and pilot lab ('+Buffer.byteLength(html)+' bytes; '+assets.length+' modular assets).');
 
 // The visual coverage report uses the generated operations, station register and playback evidence.
 require('./build-playback-evidence.cjs');
@@ -48,3 +50,7 @@ fs.writeFileSync(path.join(root,'research/exports/playback-coverage.csv'),covera
 fs.writeFileSync(path.join(root,'research/exports/playback-archive-coverage.json'),JSON.stringify(archiveCoverage(),null,2)+'\n');
 require('./build-historical-coverage.cjs');
 require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'build-historical-coverage.cjs'),'--dutch',path.join(root,'dekkingsrapport.html')]);
+
+require('./build-learning-search.cjs');
+require('./build-learning-stories.cjs');
+require('./build-learning-balances.cjs');

@@ -56,7 +56,7 @@ assert.equal(allied.reduce((n,p)=>n+p.total,0),X.september44Allied.reportedTotal
 assert.equal(allied.reduce((n,p)=>n+p.operational,0),X.september44Allied.reportedTotal.operational);
 assert.equal(X.september44Allied.germanWest.fightersOnStrength,431);
 assert.equal(new Set(X.historyChapters.map(p=>p.url)).size,22);
-const rootHtml=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const rootHtml=fs.readFileSync(path.join(root,'pilot-lab.html'),'utf8');
 for(const asset of ['atlas-v6-data.js','atlas-v6.js','model-v3.js','model-v4.js','atlas.css'])
   assert.ok(rootHtml.includes('./dist/'+asset+'?v=7.4'));
 assert.ok(rootHtml.indexOf('atlas-v6-data.js')<rootHtml.indexOf('model-v4.js'));

@@ -42,7 +42,7 @@ assert.equal(QA.get(D.idx(1944,8),'Western Front').destroyed,240,'post-rename co
 assert.equal(QA.get(D.idx(1944,7),'Reich').destroyed,656);
 assert.equal(QA.get(D.idx(1944,7),'Western Front').destroyed,868);
 assert.equal(QA.get(D.idx(1944,10),'Reich').destroyed,672);
-const rootPage=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const rootPage=fs.readFileSync(path.join(root,'pilot-lab.html'),'utf8');
 assert.ok(rootPage.includes('./dist/atlas-v72-data.js?v=7.4'));
 assert.ok(rootPage.indexOf('atlas-v71-data.js')<rootPage.indexOf('atlas-v72-data.js'));
 assert.ok(rootPage.indexOf('atlas-v72-data.js')<rootPage.indexOf('model-v4.js'));

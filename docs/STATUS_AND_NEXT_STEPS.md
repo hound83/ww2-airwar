@@ -2,6 +2,10 @@
 
 [Active milestone roadmap after v10.1](ATLAS_ROADMAP_AFTER_V10_1.md) · [Completed roadmap through v10](ATLAS_ROADMAP_TO_V10.md) · [Latest evidence and open source work](LATEST_INSIGHTS.md)
 
+## 24 December 2026 · Learning atlas and campaign balance review
+
+The [public homepage](../index.html) opens directly with a historical question. Forty-two campaign stories link 117 dated turning points to geography and primary or specialist sources. Explore searches campaigns, named operations, stations and dated records. The [pilot-loss calculator](../pilot-lab.html) retains its original model, settings, exports and share links. The [balance review](../balance-audit.html) describes what can be reconstructed for each side and names the outstanding returns. The earlier [research explorer](../grand-air-war-v80.html) remains directly accessible.
+
 ## 4 December 2026 · v13.0, historical map playback and comparisons
 
 All 42 campaigns have a playable chronology. The operation and dossier sequences preserve reporting dates, speaker and map precision. The separate 1944 ledger plays the reports that pass its active filters. The airfield comparison distinguishes observations on a day, reports covering a period, and locations without a verified position. Each published aerial comparison uses an identified photograph and an independently aligned map.

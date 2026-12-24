@@ -1,0 +1,88 @@
+.lm {
+  --lm-paper: #f9f7ee;
+  --lm-ink: #213e39;
+  --lm-sea: #c9dedb;
+  --lm-land: #e6e5d4;
+  background: var(--lm-paper);
+  color: var(--lm-ink);
+  font: normal 1rem/1.45 system-ui, sans-serif;
+  isolation: isolate;
+}
+.lm *, .lm *::before, .lm *::after { box-sizing: border-box; }
+.lm-board {
+  position: relative; overflow: hidden;
+  height: clamp(14.5rem, 34vh, 26rem);
+  min-width: 0; background: var(--lm-sea);
+}
+.lm-canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; }
+.lm-canvas:active { cursor: grabbing; }
+.lm-water { fill: var(--lm-sea); stroke: none; }
+.lm-land { fill: var(--lm-land); stroke: none; }
+.lm-river { fill: none; stroke: #77a6ae; stroke-width: 1.45; }
+.lm-town { fill: #5c7066; }
+.lm-label {
+  font: 500 13px/1 system-ui, sans-serif; fill: #29413e;
+  stroke: var(--lm-land); stroke-width: 3px; stroke-linejoin: round; paint-order: stroke;
+}
+.lm-river-label { fill: #325f70; font: italic 14px/1 Georgia, serif; stroke-width: 2.5px; }
+.lm-focus-label { font-weight: 730; font-size: 15px; fill: #3a3025; stroke-width: 4px; }
+.lm-field-label { fill: #254f4a; }
+.lm-hit { fill: transparent; }
+.lm-point[role=button] { cursor: pointer; }
+.lm-symbol { fill: #ae4c27; stroke: #fffaf0; stroke-width: 2; }
+.lm-field .lm-symbol { fill: #47746b; stroke-width: 1.4; }
+.lm-scene .lm-symbol { fill: #344f47; }
+.lm-halo { fill: #af552a; opacity: .18; }
+.lm-changed .lm-symbol { fill: #fcefd6; stroke: #8d3c25; }
+.lm-change-mark { stroke: #8d3c25; stroke-width: 2.2; }
+.lm-point:focus .lm-hit { stroke: #242d23; stroke-width: 2; }
+.lm-control {
+  appearance: none; display: inline-grid; place-items: center;
+  width: 43px; height: 43px; min-height: 43px; min-width: 43px;
+  border: 0; border-radius: 0; margin: 0; padding: 0;
+  background: #fffcf2; color: #173c36; font: 500 23px/1 system-ui, sans-serif;
+  cursor: pointer; box-shadow: none; letter-spacing: normal;
+}
+.lm-control:hover { background: #f1e9d8; }
+.lm-control:disabled { opacity: .55; cursor: default; }
+.lm :focus-visible { outline: 3px solid #a34a24; outline-offset: -3px; }
+.lm-full,.lm-tools {
+  position: absolute; z-index: 1; border: 1px solid #95a69a; overflow: hidden;
+  border-radius: 6px; box-shadow: 0 2px 6px #24372d22;
+}
+.lm-full { top: 8px; right: 8px; }
+.lm-tools { bottom: 8px; left: 8px; display: flex; }
+.lm-tools > button + button { border-left: 1px solid #cdd2c6; }
+.lm-scale {
+  position: absolute; right: 10px; bottom: 13px; border-bottom: 2px solid #3b5853;
+  color: #234541; text-align: center; white-space: nowrap; line-height: 1.4;
+  font-size: 12px; font-weight: 650; text-shadow: 0 0 4px #fff,0 0 2px #fff; pointer-events: none;
+}
+.lm-detail { font-size: .94rem; line-height: 1.45; padding: .65rem .85rem 0; }
+.lm-field-note { margin: .3rem 0 0; }
+.lm-refs { display: flex; align-items: center; flex-wrap: wrap; column-gap: 1rem; padding: 0 .85rem; }
+.lm-refs:empty,.lm-detail:empty { display: none; }
+.lm-link { color: #22564c; text-decoration: underline; text-underline-offset: .15em; }
+.lm-refs a { display: inline-flex; align-items: center; min-height: 42px; font-size: .88rem; font-weight: 550; }
+.lm-credit { padding: .16rem .85rem .42rem; text-align: right; font-size: .72rem; color: #535e52; }
+.lm-credit .lm-link { color: inherit; }
+.lm-expanded {
+  position: fixed !important; z-index: 2147483500; inset: 0 !important;
+  width: 100%; height: 100%; height: 100dvh; max-width: none !important;
+  display: flex; flex-direction: column; padding: 0; margin: 0; overflow: auto;
+}
+.lm-expanded .lm-board { flex: 1 1 auto; height: auto; min-height: 150px; }
+.lm-expanded .lm-canvas { touch-action: none; }
+.lm-expanded .lm-full { top: max(10px,env(safe-area-inset-top)); right: max(10px,env(safe-area-inset-right)); }
+.lm-expanded .lm-credit { padding-bottom: max(.45rem,env(safe-area-inset-bottom)); }
+.lm-overview { background: #c9dedb; overflow: hidden; border-radius: 6px; }
+.lm-overview svg { display: block; width: 100%; max-height: 370px; }
+.lm-overview svg a { cursor: pointer; }
+.lm-overview line { stroke: #536e64; stroke-width: 1.4; }
+.lm-overview circle { fill: #a64b29; stroke: #fffaf0; stroke-width: 1.7; }
+.lm-overview .lm-region-label { fill: #fbf8ee; stroke: #8e9b87; stroke-width: .8px; }
+.lm-overview svg text { fill: #23453d; font: 550 14px/1 system-ui, sans-serif; }
+.lm-overview a:hover .lm-region-label,.lm-overview a:focus .lm-region-label { fill: #fff; stroke: #ad4c23; stroke-width: 2px; }
+@media (max-width: 600px) {
+  .lm-board { height: clamp(13rem, 29vh, 17rem); }
+}

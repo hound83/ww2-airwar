@@ -1,0 +1,14 @@
+.learning-balance-chart{--bar-fill:#427a72;--bar-track:#d9e3dc;color:inherit;max-width:48rem}
+.learning-balance-chart h3{margin:.8rem 0 .4rem;color:inherit}
+.learning-balance-chart p{margin:.55rem 0;line-height:1.55}
+.learning-balance-chart .balance-unit{font-weight:600;font-size:.9rem}
+.learning-balance-chart select{max-width:100%;font:inherit;margin:.3rem 0}
+.learning-balance-chart .balance-bars{list-style:none;padding:0;margin:.8rem 0}
+.learning-balance-chart .balance-bars li{display:grid;grid-template-columns:minmax(5.5rem,10rem) minmax(2rem,1fr) 3rem;align-items:center;gap:.45rem;margin:.5rem 0;font-variant-numeric:tabular-nums}
+.learning-balance-chart .balance-bars strong{text-align:right}
+.learning-balance-chart .balance-track,.learning-balance-chart .balance-fill{display:block;height:.7rem;border-radius:.2rem}
+.learning-balance-chart .balance-track{background:var(--bar-track)}
+.learning-balance-chart .balance-fill{background:var(--bar-fill)}
+.learning-balance-chart details{padding:.5rem 0}
+.learning-balance-chart summary{cursor:pointer;font-weight:600}
+@media(max-width:450px){.learning-balance-chart .balance-bars li{grid-template-columns:minmax(5.4rem,8rem) minmax(1.7rem,1fr) 2.8rem}}

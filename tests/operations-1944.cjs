@@ -150,7 +150,7 @@ assert.deepEqual(byId.get("us9-1944-07-25-406fg-lisieux").metrics, {claimed: 4, 
 assert.equal(byId.get("us9-1944-07-25-cobra-ninth-study").metrics.lost, 1);
 
 const targetFile = path.join(__dirname, "../research/transcriptions/davis-western-targets-may-july-1944.csv");
-const targetLines = fs.readFileSync(targetFile, "utf8").trimEnd().split("\n");
+const targetLines = fs.readFileSync(targetFile, "utf8").trimEnd().split(/\r?\n/);
 const targetRows = targetLines.slice(1).map(line => [...line.matchAll(/"((?:[^"]|"")*)"(?:,|$)/g)]
   .map(match => match[1].replaceAll('""', '"')));
 assert.equal(targetRows.length, 635);

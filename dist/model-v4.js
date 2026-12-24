@@ -1092,5 +1092,9 @@
     sovietEarly:()=>W.sovietEarly,
     historicalMilestones:()=>V.milestones.length};
   // Opening view aligns with saved period without hiding any legacy capabilities.
-  ui.focus=QA.inspect().end;render();
+  ui.focus=QA.inspect().end;
+  const labPage=String(window.location?.pathname||'').replace(/\.html$/, '').endsWith('/pilot-lab');
+  const labMode=labPage ? new URLSearchParams(window.location.search) : null;
+  if(labMode && !labMode.has('legacy') && !labMode.has('preview')) setView(QA.inspect().view==='equipment'?'equipment':'pilot');
+  else render();
 })();

@@ -58,6 +58,6 @@ for(const value of ['NaN','Infinity','-1','45001',''])assert.equal(V.change('v75
 const historical=V.render({});assert.ok(historical.includes('reported points')&&historical.includes('Exact reported points only'));
 V.change('v75-performance-left','pending-vvs-yak-3-vk-105pf2');
 assert.ok(V.render({}).includes('Research placeholder: no numbers'));
-const page=fs.readFileSync(path.join(root,'index.html'),'utf8');
+const page=fs.readFileSync(path.join(root,'pilot-lab.html'),'utf8');
 for(const [a,b] of [['performance-data','aircraft.js'],['aircraft.js','aircraft-view'],['aircraft.js','lab.js']])assert.ok(page.indexOf('atlas-v75-'+a)<page.indexOf('atlas-v75-'+b),'dependency order');
 console.log('PASS aircraft registry: '+R.entries.length+' configurations, '+R.entries.reduce((n,e)=>n+e.observations.length,0)+' source points, provenance, missing-data and reconstruction boundaries, physical power balance');

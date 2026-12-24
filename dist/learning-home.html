@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#19372f"><meta name="description" content="Explore the European air war through the people, places and turning points that shaped its campaigns.">
+<title>European Air War Atlas · Campaign stories</title>
+<script>
+(() => {
+  const params = new URLSearchParams(location.search);
+  const oldLab = params.has("legacy") || params.has("preview") || /^#(?:v3|s)=/.test(location.hash);
+  if (oldLab) location.replace("./pilot-lab.html" + location.search + location.hash);
+  else if (params.has("campaign") || /^#(?:campaigns|campaign-dossier|claim-loss-calculator|campaign-playback|moment-detail|research-sources)$/.test(location.hash)) location.replace("./grand-air-war-v80.html" + location.search + location.hash);
+})();
+</script>
+<link rel="stylesheet" href="./dist/learning.css">
+<link rel="stylesheet" href="./dist/learning-map.css">
+<link rel="stylesheet" href="./dist/learning-balance-chart.css">
+<script defer src="./dist/learning-stories.js"></script>
+<script defer src="./dist/learning-map.js"></script>
+<script defer src="./dist/learning-balance-charts.js"></script>
+<script defer src="./dist/learning-balance-chart.js"></script>
+<script defer src="./dist/learning.js"></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><nav class="bar" aria-label="Atlas navigation">
+<a class="brand" href="./">European Air War Atlas</a>
+<a href="./?explore=all" class="nav-search">Explore</a>
+<details class="toolmenu"><summary>Research</summary><div>
+<a href="./pilot-lab.html">Pilot-loss calculator</a><a href="./balance-audit.html">Losses &amp; replacements</a><a href="./grand-air-war-v80.html">Research explorer</a><a href="./map-coverage.html">Map &amp; photo coverage</a>
+</div></details></nav></header>
+<main id="main" tabindex="-1">
+<section class="hero">
+<div class="hero-copy"><p class="eyebrow">Battle of Britain · Northolt, 1940</p>
+<h1>How did the RAF get its damaged fighters back in the air?</h1>
+<p>On the evening of 15 September, some of No. 303 Squadron’s Hurricanes looked beyond repair. What happened before the next day’s flying?</p>
+<a class="action" href="./?story=britain&amp;focus=northolt">Read the story <span aria-hidden="true">→</span></a>
+</div>
+<figure><img src="./dist/assets/northolt-303.jpg" width="2399" height="1772" fetchpriority="high" alt="Pilots of No. 303 Polish Fighter Squadron leaning on their aircraft at RAF Northolt."><figcaption>Northolt, October 1940. <a href="https://commons.wikimedia.org/wiki/File:303_Squadron_pilots.jpg">IWM CH 1533</a></figcaption></figure>
+</section>
+<section class="home-more"><h2>Other questions to explore</h2><div class="story-links">
+<a href="./?story=stalingrad"><small>Eastern Front</small><strong>Why did the Stalingrad airlift fail?</strong><span aria-hidden="true">→</span></a>
+<a href="./?story=malta"><small>Mediterranean</small><strong>What kept Malta flying when fuel ran short?</strong><span aria-hidden="true">→</span></a>
+<a href="./?story=normandy"><small>Normandy</small><strong>What difference did air power make on the ground?</strong><span aria-hidden="true">→</span></a>
+</div></section>
+<form action="./" class="home-search"><label for="home-q">Find a campaign, operation or airfield</label><div><input id="home-q" name="q" type="search" placeholder="Try Malta, Cobra or Northolt"><button class="action" type="submit">Search</button></div></form>
+<noscript><p class="content">Read the <a href="./europe.html">seven illustrated chapters</a> or open the <a href="./campaign-expansion.html">campaign studies</a>.</p></noscript>
+</main>
+<footer><span>European Air War Atlas</span><nav aria-label="Further reading"><a href="./europe.html">Read the seven chapters</a><a href="./balance-audit.html">Evidence &amp; gaps</a><a href="./pilot-lab.html">Pilot-loss calculator</a></nav></footer>
+</body></html>
